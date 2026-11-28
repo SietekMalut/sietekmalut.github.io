@@ -5,11 +5,19 @@
     <link>https://www.ternatehariini.com</link>
     <description>Feed RSS otomatis untuk Ternate Hari ini.</description>
     <language>id</language>
-    <lastBuildDate>Sat, 28 Nov 2026 12:06:35 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 19:58:41 GMT</lastBuildDate>
     <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
     <ttl>30</ttl>
     <generator>SietekMalut RSS Feed Generator</generator>
     <atom:link href="https://sietekmalut.github.io/feeds/ternate-hari-ini.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>APBD Malut 2027 Defisit, Pemprov Siapkan Pinjaman Rp500 Miliar</title>
+      <link>https://www.ternatehariini.com/2026/11/28/apbd-malut-2027-defisit-pemprov-siapkan-pinjaman-rp500-miliar/</link>
+      <guid isPermaLink="false">https://www.ternatehariini.com/2026/11/28/apbd-malut-2027-defisit-pemprov-siapkan-pinjaman-rp500-miliar/</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Maluku Utara APBD Malut 2027 Defisit, Pemprov Siapkan Pinjaman Rp500 Miliar</description>
+      <enclosure url="https://www.ternatehariini.com/wp-content/uploads/2026/11/IMG-20261128-WA0029.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>JPIK: 1,34 Juta Hektare Daratan Maluku Utara Dikuasai Korporasi</title>
       <link>https://www.ternatehariini.com/2026/11/28/jpik-134-juta-hektare-daratan-maluku-utara-dikuasai-korporasi/</link>
@@ -39,7 +47,7 @@
       <link>https://www.ternatehariini.com/2026/11/26/bupati-ubaid-ajak-guru-lindungi-generasi-muda-dari-narkoba-dan-kekerasan/</link>
       <guid isPermaLink="false">https://www.ternatehariini.com/2026/11/26/bupati-ubaid-ajak-guru-lindungi-generasi-muda-dari-narkoba-dan-kekerasan/</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Parlementaria Bupati Ubaid Ajak Guru Lindungi Generasi Muda dari Narkoba dan Kekerasan</description>
+      <description>Parlementaria Bupati Ubaid Ajak Guru Lindungi Generasi Muda dari Narkoba dan Kekerasan November 26, 2026</description>
       <enclosure url="https://www.ternatehariini.com/wp-content/uploads/2026/11/IMG-20261126-WA0020-scaled.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
@@ -47,7 +55,7 @@
       <link>https://www.ternatehariini.com/2026/11/26/sarbin-sehe-nahkodai-makayoa-program-musyawarah-jadi-acuan/</link>
       <guid isPermaLink="false">https://www.ternatehariini.com/2026/11/26/sarbin-sehe-nahkodai-makayoa-program-musyawarah-jadi-acuan/</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Publik Sarbin Sehe Nahkodai Makayoa, Program Musyawarah Jadi Acuan November 26, 2026</description>
+      <description>Publik Sarbin Sehe Nahkodai Makayoa, Program Musyawarah Jadi Acuan redaksi|November 26, 2026</description>
       <enclosure url="https://www.ternatehariini.com/wp-content/uploads/2026/11/IMG-20261126-WA0024.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
@@ -88,7 +96,6 @@
       <guid isPermaLink="false">https://www.ternatehariini.com/2026/11/25/wagub-malut-guru-penentu-sdm-unggul-generasi-emas-2045/</guid>
       <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
       <description>Maluku Utara Wagub Malut: Guru Penentu SDM Unggul Generasi Emas 2045 redaksi|November 25, 2026</description>
-      <enclosure url="https://www.ternatehariini.com/wp-content/uploads/2026/11/IMG-20261125-WA0019.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Bupati Ubaid Yakub Pimpin Upacara HGN 2026 di Haltim</title>
@@ -222,13 +229,6 @@
       <guid isPermaLink="false">https://www.ternatehariini.com/2026/11/21/sempat-dilaporkan-hilang-motor-warga-di-pt-fht-ternyata-tertukar/</guid>
       <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
       <description>Peradilan Sempat Dilaporkan Hilang, Motor Warga di PT FHT Ternyata Tertukar</description>
-    </item>
-    <item>
-      <title>Halmahera Timur Raih Penghargaan Pertumbuhan Ekonomi, Dapat Bantuan Rp500 Juta</title>
-      <link>https://www.ternatehariini.com/2026/11/21/halmahera-timur-raih-penghargaan-pertumbuhan-ekonomi-dapat-bantuan-rp500-juta/</link>
-      <guid isPermaLink="false">https://www.ternatehariini.com/2026/11/21/halmahera-timur-raih-penghargaan-pertumbuhan-ekonomi-dapat-bantuan-rp500-juta/</guid>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Parlementaria Halmahera Timur Raih Penghargaan Pertumbuhan Ekonomi, Dapat Bantuan Rp500 Juta redaksi|November 21, 2026</description>
     </item>
   </channel>
 </rss>
