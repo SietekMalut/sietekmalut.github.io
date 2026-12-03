@@ -5,16 +5,23 @@
     <link>https://corongpublik.id</link>
     <description>Corong Publik adalah media independen dan terpercaya yang fokus pada isu korupsi, ketidakadilan, lingkungan, tambang, dan politik</description>
     <language>id</language>
-    <lastBuildDate>Wed, 02 Dec 2026 02:19:08 GMT</lastBuildDate>
-    <pubDate>Tue, 01 Dec 2026 07:14:23 GMT</pubDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:51:04 GMT</lastBuildDate>
+    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
     <ttl>30</ttl>
     <generator>SietekMalut RSS Feed Generator</generator>
     <atom:link href="https://sietekmalut.github.io/feeds/corong-publik.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>EN-LMND Adukan PT Position ke Satgas PKH soal Dugaan Pembongkaran 7,3 Hektare Lahan di Haltim</title>
+      <link>https://corongpublik.id/en-lmnd-adukan-pt-position-ke-satgas-pkh-soal-dugaan-pembongkaran-73-hektare-lahan-di-haltim/</link>
+      <guid isPermaLink="false">https://corongpublik.id/en-lmnd-adukan-pt-position-ke-satgas-pkh-soal-dugaan-pembongkaran-73-hektare-lahan-di-haltim/</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description>02 Des 2026• Jang Bantah, Inovasi BKAD Halbar untuk Benahi Tata Kelola Aset Tanah Daerah 01 Des 2026• Kinerja Musrifah Alhadar Berbuah Apresiasi, Perkim Malut Jadi Contoh Daerah Lain 01 Des 2026• Sanksi Etik Tak Puaskan Korban, Kasus Dugaan KDRT Bripda Savero Berlanjut 01 Des 2026• IMS Ambil Alih Kemudi Golkar Halteng, Dua Kontestasi Politik Jadi Target Utama 30 Nov 2026• EN-LMND Adukan PT Position ke Satgas PKH soal</description>
+    </item>
+    <item>
       <title>Kinerja Musrifah Alhadar Berbuah Apresiasi, Perkim Malut Jadi Contoh Daerah Lain</title>
       <link>https://corongpublik.id/kinerja-musrifah-alhadar-berbuah-apresiasi-perkim-malut-jadi-contoh-daerah-lain/</link>
       <guid isPermaLink="false">https://corongpublik.id/kinerja-musrifah-alhadar-berbuah-apresiasi-perkim-malut-jadi-contoh-daerah-lain/</guid>
-      <pubDate>Tue, 01 Dec 2026 07:14:23 GMT</pubDate>
+      <pubDate>Tue, 01 Dec 2026 07:14:00 GMT</pubDate>
       <description>MALUKU UTARA Kinerja Musrifah Alhadar Berbuah Apresiasi, Perkim Malut Jadi Contoh Daerah Lain Corong Publik-Desember 1, 2026</description>
     </item>
     <item>
@@ -212,13 +219,6 @@
       <guid isPermaLink="false">https://corongpublik.id/category/maluku-utara/haltim</guid>
       <pubDate>Fri, 20 Nov 2026 11:56:00 GMT</pubDate>
       <description>HALTIM</description>
-    </item>
-    <item>
-      <title>HALBAR</title>
-      <link>https://corongpublik.id/category/maluku-utara/halbar</link>
-      <guid isPermaLink="false">https://corongpublik.id/category/maluku-utara/halbar</guid>
-      <pubDate>Fri, 20 Nov 2026 11:56:00 GMT</pubDate>
-      <description>HALBAR</description>
     </item>
   </channel>
 </rss>
