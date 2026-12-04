@@ -7,111 +7,183 @@
   "language": "id",
   "items": [
     {
+      "id": "https://www.antaranews.com/berita/5900087/skk-migas-catat-lifting-minyak-dan-kondensat-600-ribu-barel-per-hari",
+      "url": "https://www.antaranews.com/berita/5900087/skk-migas-catat-lifting-minyak-dan-kondensat-600-ribu-barel-per-hari",
+      "title": "SKK Migas catat lifting minyak dan kondensat 600 ribu barel per hari",
+      "summary": "2 jam lalu",
+      "content_text": "2 jam lalu",
+      "date_published": "2026-12-04T19:39:09Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/06/24/IMG_4926.jpg"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5900035/distan-cirebon-awasi-keamanan-bahan-pangan-program-mbg",
+      "url": "https://www.antaranews.com/berita/5900035/distan-cirebon-awasi-keamanan-bahan-pangan-program-mbg",
+      "title": "Distan Cirebon awasi keamanan bahan pangan program MBG",
+      "summary": "5 jam lalu",
+      "content_text": "5 jam lalu",
+      "date_published": "2026-12-04T16:39:09Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/04/1001705095.jpg"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5899999/bakn-dpr-minta-pemerintah-menjamin-alokasi-gas-bagi-industri-pupuk",
+      "url": "https://www.antaranews.com/berita/5899999/bakn-dpr-minta-pemerintah-menjamin-alokasi-gas-bagi-industri-pupuk",
+      "title": "BAKN DPR minta pemerintah menjamin alokasi gas bagi industri pupuk",
+      "summary": "5 jam lalu",
+      "content_text": "5 jam lalu",
+      "date_published": "2026-12-04T16:39:09Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/04/IMG_20261204_225827.jpg"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5899983/kepala-bgn-setahun-hampir-rp145-triliun-untuk-membeli-bahan-baku",
+      "url": "https://www.antaranews.com/berita/5899983/kepala-bgn-setahun-hampir-rp145-triliun-untuk-membeli-bahan-baku",
+      "title": "Kepala BGN: Setahun hampir Rp145 triliun untuk membeli bahan baku",
+      "summary": "5 jam lalu",
+      "content_text": "5 jam lalu",
+      "date_published": "2026-12-04T16:39:09Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/04/1002217406.jpg"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5899815/phr-zona-4-tingkatkan-produksi-minyak-hingga-30478-bopd",
+      "url": "https://www.antaranews.com/berita/5899815/phr-zona-4-tingkatkan-produksi-minyak-hingga-30478-bopd",
+      "title": "PHR Zona 4 tingkatkan produksi minyak hingga 30.478 BOPD",
+      "summary": "6 jam lalu",
+      "content_text": "6 jam lalu",
+      "date_published": "2026-12-04T15:39:09Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/04/IMG_5795.jpeg"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5899695/kementan-targetkan-kao-barat-jadi-lumbung-padi-di-malut",
+      "url": "https://www.antaranews.com/berita/5899695/kementan-targetkan-kao-barat-jadi-lumbung-padi-di-malut",
+      "title": "Kementan targetkan Kao Barat jadi lumbung padi di Malut",
+      "summary": "7 jam lalu",
+      "content_text": "7 jam lalu",
+      "date_published": "2026-12-04T14:39:09Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/04/PHOTO-2026-12-04-13-54-05.jpg"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5899679/menteri-koperasi-30000-gerai-kdmp-selesai-dibangun-7000-beroperasi",
+      "url": "https://www.antaranews.com/berita/5899679/menteri-koperasi-30000-gerai-kdmp-selesai-dibangun-7000-beroperasi",
+      "title": "Menteri Koperasi: 30.000 gerai KDMP selesai dibangun, 7.000 beroperasi",
+      "summary": "7 jam lalu",
+      "content_text": "7 jam lalu",
+      "date_published": "2026-12-04T14:39:09Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/04/271229_1.jpg"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5899651/dispertan-garut-dorong-percepatan-tanam-padi-awal-musim-hujan",
+      "url": "https://www.antaranews.com/berita/5899651/dispertan-garut-dorong-percepatan-tanam-padi-awal-musim-hujan",
+      "title": "Dispertan Garut dorong percepatan tanam padi awal musim hujan",
+      "summary": "7 jam lalu",
+      "content_text": "7 jam lalu",
+      "date_published": "2026-12-04T14:39:09Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/04/IMG_20261204_203642.jpg"
+    },
+    {
       "id": "https://www.antaranews.com/berita/5899551/pusat-data-pengungkit-kemandirian-industri-digital-indonesia",
       "url": "https://www.antaranews.com/berita/5899551/pusat-data-pengungkit-kemandirian-industri-digital-indonesia",
       "title": "Pusat data, pengungkit kemandirian industri digital Indonesia",
-      "summary": "18 menit lalu",
-      "content_text": "18 menit lalu",
-      "date_published": "2026-12-04T13:19:41Z",
+      "summary": "8 jam lalu",
+      "content_text": "8 jam lalu",
+      "date_published": "2026-12-04T13:19:00Z",
       "image": "https://cdn.antaranews.com/cache/180x120/2026/12/03/1433.jpg"
     },
     {
       "id": "https://www.antaranews.com/berita/5899507/pemprov-percepat-verifikasi-61-kdkmp-di-malut",
       "url": "https://www.antaranews.com/berita/5899507/pemprov-percepat-verifikasi-61-kdkmp-di-malut",
       "title": "Pemprov percepat verifikasi 61 KDKMP di Malut",
-      "summary": "33 menit lalu",
-      "content_text": "33 menit lalu",
-      "date_published": "2026-12-04T13:04:41Z",
+      "summary": "8 jam lalu",
+      "content_text": "8 jam lalu",
+      "date_published": "2026-12-04T13:04:00Z",
       "image": "https://cdn.antaranews.com/cache/180x120/2026/12/04/IMG_5868.jpeg"
     },
     {
       "id": "https://www.antaranews.com/berita/5899487/pertamina-pasok-elpiji-ke-2994-kdkmp-di-jateng-dan-diy",
       "url": "https://www.antaranews.com/berita/5899487/pertamina-pasok-elpiji-ke-2994-kdkmp-di-jateng-dan-diy",
       "title": "Pertamina pasok elpiji ke 2.994 KDKMP di Jateng dan DIY",
-      "summary": "39 menit lalu",
-      "content_text": "39 menit lalu",
-      "date_published": "2026-12-04T12:58:41Z",
+      "summary": "8 jam lalu",
+      "content_text": "8 jam lalu",
+      "date_published": "2026-12-04T12:58:00Z",
       "image": "https://cdn.antaranews.com/cache/180x120/2026/12/04/1002433577.jpg"
     },
     {
       "id": "https://www.antaranews.com/video/5899451/new-asia-forum-hasilkan-sejumlah-kerja-sama-bidang-kesehatan",
       "url": "https://www.antaranews.com/video/5899451/new-asia-forum-hasilkan-sejumlah-kerja-sama-bidang-kesehatan",
       "title": "New Asia Forum hasilkan sejumlah kerja sama bidang kesehatan",
-      "summary": "43 menit lalu",
-      "content_text": "43 menit lalu",
-      "date_published": "2026-12-04T12:54:41Z",
+      "summary": "8 jam lalu",
+      "content_text": "8 jam lalu",
+      "date_published": "2026-12-04T12:54:00Z",
       "image": "https://cdn.antaranews.com/cache/180x120/2026/12/AB_NEW-ASIA-FORUM-HASILKAN-SEJUMLAH-KERJA-SAMA-BIDANG-KESEHATAN.jpg"
     },
     {
       "id": "https://www.antaranews.com/berita/5899415/lapas-narkotika-jambi-budidaya-lele-dan-ayam-untuk-ketahanan-pangan",
       "url": "https://www.antaranews.com/berita/5899415/lapas-narkotika-jambi-budidaya-lele-dan-ayam-untuk-ketahanan-pangan",
       "title": "Lapas Narkotika Jambi budidaya lele dan ayam untuk ketahanan pangan",
-      "summary": "57 menit lalu",
-      "content_text": "57 menit lalu",
-      "date_published": "2026-12-04T12:40:41Z",
+      "summary": "8 jam lalu",
+      "content_text": "8 jam lalu",
+      "date_published": "2026-12-04T12:40:00Z",
       "image": "https://cdn.antaranews.com/cache/180x120/2026/12/04/850820.jpg"
     },
     {
       "id": "https://www.antaranews.com/berita/5899371/pemkot-banjarmasin-evaluasi-14-indikator-kelayakan-operasional-sppg",
       "url": "https://www.antaranews.com/berita/5899371/pemkot-banjarmasin-evaluasi-14-indikator-kelayakan-operasional-sppg",
       "title": "Pemkot Banjarmasin evaluasi 14 indikator kelayakan operasional SPPG",
-      "summary": "1 jam lalu",
-      "content_text": "1 jam lalu",
-      "date_published": "2026-12-04T12:37:41Z",
+      "summary": "9 jam lalu",
+      "content_text": "9 jam lalu",
+      "date_published": "2026-12-04T12:37:00Z",
       "image": "https://cdn.antaranews.com/cache/180x120/2026/12/04/1000613723.jpg"
     },
     {
       "id": "https://www.antaranews.com/berita/5899327/bgn-siapkan-skema-pembiayaan-untuk-aktivasi-sppg-di-wilayah-3t",
       "url": "https://www.antaranews.com/berita/5899327/bgn-siapkan-skema-pembiayaan-untuk-aktivasi-sppg-di-wilayah-3t",
       "title": "BGN siapkan skema pembiayaan untuk aktivasi SPPG di wilayah 3T",
-      "summary": "1 jam lalu",
-      "content_text": "1 jam lalu",
-      "date_published": "2026-12-04T12:37:41Z",
+      "summary": "9 jam lalu",
+      "content_text": "9 jam lalu",
+      "date_published": "2026-12-04T12:37:00Z",
       "image": "https://cdn.antaranews.com/cache/180x120/2026/11/17/Program-MBG-jangkau-Daerah-3T-gec-2.jpg"
     },
     {
       "id": "https://www.antaranews.com/berita/5899255/menteri-pkp-cek-implementasi-kur-perumahan-melalui-btn-di-bali",
       "url": "https://www.antaranews.com/berita/5899255/menteri-pkp-cek-implementasi-kur-perumahan-melalui-btn-di-bali",
       "title": "Menteri PKP cek implementasi KUR Perumahan melalui BTN di Bali",
-      "summary": "1 jam lalu",
-      "content_text": "1 jam lalu",
-      "date_published": "2026-12-04T12:37:41Z",
+      "summary": "9 jam lalu",
+      "content_text": "9 jam lalu",
+      "date_published": "2026-12-04T12:37:00Z",
       "image": "https://cdn.antaranews.com/cache/180x120/2026/12/04/IMG_6397.jpeg"
     },
     {
       "id": "https://www.antaranews.com/berita/5899187/menkop-ingin-koperasi-kembali-punya-bank-sendiri",
       "url": "https://www.antaranews.com/berita/5899187/menkop-ingin-koperasi-kembali-punya-bank-sendiri",
       "title": "Menkop ingin koperasi kembali punya bank sendiri",
-      "summary": "2 jam lalu",
-      "content_text": "2 jam lalu",
-      "date_published": "2026-12-04T11:37:41Z",
-      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/04/WhatsApp-Image-2026-12-04-at-18.13.24.jpeg"
+      "summary": "10 jam lalu",
+      "content_text": "10 jam lalu",
+      "date_published": "2026-12-04T11:37:00Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/04/WhatsApp-Image-2026-12-04-at-18.13.24_1.jpeg"
     },
     {
       "id": "https://www.antaranews.com/berita/5899151/pertamina-bantu-kembangkan-budi-daya-lebah-di-lembah-suhita",
       "url": "https://www.antaranews.com/berita/5899151/pertamina-bantu-kembangkan-budi-daya-lebah-di-lembah-suhita",
       "title": "Pertamina bantu kembangkan budi daya lebah di Lembah Suhita",
-      "summary": "2 jam lalu",
-      "content_text": "2 jam lalu",
-      "date_published": "2026-12-04T11:37:41Z",
+      "summary": "10 jam lalu",
+      "content_text": "10 jam lalu",
+      "date_published": "2026-12-04T11:37:00Z",
       "image": "https://cdn.antaranews.com/cache/180x120/2026/12/04/928509.jpg"
     },
     {
       "id": "https://www.antaranews.com/infografik/5899011/capaian-program-3-juta-rumah-2026",
       "url": "https://www.antaranews.com/infografik/5899011/capaian-program-3-juta-rumah-2026",
       "title": "Capaian program 3 juta rumah 2026",
-      "summary": "2 jam lalu",
-      "content_text": "2 jam lalu",
-      "date_published": "2026-12-04T11:37:41Z",
+      "summary": "10 jam lalu",
+      "content_text": "10 jam lalu",
+      "date_published": "2026-12-04T11:37:00Z",
       "image": "https://cdn.antaranews.com/cache/180x120/2026/12/04/20261204-Capaian-program-3-Juta-Rumah-2026.jpg"
     },
     {
       "id": "https://www.antaranews.com/berita/5899075/mendag-siapkan-pengaturan-impor-kedelai-untuk-jaga-stabilitas-harga",
       "url": "https://www.antaranews.com/berita/5899075/mendag-siapkan-pengaturan-impor-kedelai-untuk-jaga-stabilitas-harga",
       "title": "Mendag siapkan pengaturan impor kedelai untuk jaga stabilitas harga",
-      "summary": "3 jam lalu",
-      "content_text": "3 jam lalu",
-      "date_published": "2026-12-04T10:37:41Z",
+      "summary": "11 jam lalu",
+      "content_text": "11 jam lalu",
+      "date_published": "2026-12-04T10:37:00Z",
       "image": "https://cdn.antaranews.com/cache/180x120/2026/12/04/IMG_714F190748D2-1.jpeg"
     },
     {
@@ -120,8 +192,7 @@
       "title": "PLN Babel perkuat layanan kendaraan listrik selama libur akhir tahun",
       "summary": "3 jam lalu",
       "content_text": "3 jam lalu",
-      "date_published": "2026-12-04T10:37:41Z",
-      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/04/IMG_20261204_164738.jpg"
+      "date_published": "2026-12-04T10:37:00Z"
     },
     {
       "id": "https://www.antaranews.com/berita/5898955/pertamina-siapkan-fasilitas-distribusi-energi-untuk-periode-nataru",
@@ -129,8 +200,7 @@
       "title": "Pertamina siapkan fasilitas distribusi energi untuk periode Nataru",
       "summary": "3 jam lalu",
       "content_text": "3 jam lalu",
-      "date_published": "2026-12-04T10:37:41Z",
-      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/04/IMG_3740.jpg"
+      "date_published": "2026-12-04T10:37:00Z"
     },
     {
       "id": "https://www.antaranews.com/video/5898739/5-kdkmp-di-palangka-raya-beroperasi-peluang-umkm-perluas-akses-pasar",
@@ -138,8 +208,7 @@
       "title": "5 KDKMP di Palangka Raya beroperasi, peluang UMKM perluas akses pasar",
       "summary": "3 jam lalu",
       "content_text": "3 jam lalu",
-      "date_published": "2026-12-04T10:37:41Z",
-      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/AB_5-KDKMP-DI-PALANGKA-RAYA-BEROPERASI-PELUANG-UMKM-PERLUAS-AKSES-PASAR.jpg"
+      "date_published": "2026-12-04T10:37:00Z"
     },
     {
       "id": "https://www.antaranews.com/berita/5898711/pemerintah-percepat-hilirisasi-dan-transisi-energi-tekan-impor",
@@ -147,8 +216,7 @@
       "title": "Pemerintah percepat hilirisasi dan transisi energi tekan impor",
       "summary": "4 jam lalu",
       "content_text": "4 jam lalu",
-      "date_published": "2026-12-04T09:37:41Z",
-      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/04/1001274850_1.jpg"
+      "date_published": "2026-12-04T09:37:00Z"
     },
     {
       "id": "https://www.antaranews.com/berita/5898679/akademisi-dukung-pernyataan-ri1-soal-mbg-investasi-sdm-jangka-panjang",
@@ -156,8 +224,7 @@
       "title": "Akademisi dukung pernyataan RI1 soal MBG investasi SDM jangka panjang",
       "summary": "4 jam lalu",
       "content_text": "4 jam lalu",
-      "date_published": "2026-12-04T09:37:41Z",
-      "image": "https://cdn.antaranews.com/cache/180x120/2026/11/04/612157.jpg"
+      "date_published": "2026-12-04T09:37:00Z"
     },
     {
       "id": "https://www.antaranews.com/berita/5898647/pertamina-temui-gubernur-bali-pastikan-kelancaran-distribusi-bbm",
@@ -165,8 +232,7 @@
       "title": "Pertamina temui Gubernur Bali pastikan kelancaran distribusi BBM",
       "summary": "5 jam lalu",
       "content_text": "5 jam lalu",
-      "date_published": "2026-12-04T08:37:41Z",
-      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/04/IMG_2411.jpg"
+      "date_published": "2026-12-04T08:37:00Z"
     },
     {
       "id": "https://www.antaranews.com/berita/5898531/airlangga-pastikan-tak-ada-tambahan-anggaran-subsidi-energi-di-2026",
@@ -174,8 +240,7 @@
       "title": "Airlangga pastikan tak ada tambahan anggaran subsidi energi di 2026",
       "summary": "5 jam lalu",
       "content_text": "5 jam lalu",
-      "date_published": "2026-12-04T08:37:41Z",
-      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/04/konferensi-pers-pertemuan-tingkat-menteri-cpopc-ke-14-2921619.jpg"
+      "date_published": "2026-12-04T08:37:00Z"
     },
     {
       "id": "https://www.antaranews.com/berita/5898527/wamenkes-apresiasi-ckg-di-bengkulu-yang-mencapai-40-persen",
@@ -183,8 +248,7 @@
       "title": "Wamenkes apresiasi CKG di Bengkulu yang mencapai 40 persen",
       "summary": "6 jam lalu",
       "content_text": "6 jam lalu",
-      "date_published": "2026-12-04T07:37:41Z",
-      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/04/143721.jpg"
+      "date_published": "2026-12-04T07:37:00Z"
     },
     {
       "id": "https://www.antaranews.com/berita/5897543/lkbn-antara-sabet-tiga-penghargaan-dalam-apresiasi-media-skk-migas",
@@ -201,70 +265,6 @@
       "summary": "9 jam lalu",
       "content_text": "9 jam lalu",
       "date_published": "2026-12-03T16:41:00Z"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5897491/bulog-menyiapkan-150000-ton-beras-dari-makassar-untuk-wamena",
-      "url": "https://www.antaranews.com/berita/5897491/bulog-menyiapkan-150000-ton-beras-dari-makassar-untuk-wamena",
-      "title": "Bulog menyiapkan 150.000 ton beras dari Makassar untuk Wamena",
-      "summary": "10 jam lalu",
-      "content_text": "10 jam lalu",
-      "date_published": "2026-12-03T15:41:00Z"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5897435/menkop-dorong-kdkmp-pasok-barang-grosir-untuk-warung-kecil",
-      "url": "https://www.antaranews.com/berita/5897435/menkop-dorong-kdkmp-pasok-barang-grosir-untuk-warung-kecil",
-      "title": "Menkop dorong KDKMP pasok barang grosir untuk warung kecil",
-      "summary": "10 jam lalu",
-      "content_text": "10 jam lalu",
-      "date_published": "2026-12-03T15:41:00Z"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5897431/pln-berperan-jadi-pembeli-tunggal-pada-program-plts-100-gwp",
-      "url": "https://www.antaranews.com/berita/5897431/pln-berperan-jadi-pembeli-tunggal-pada-program-plts-100-gwp",
-      "title": "PLN berperan jadi pembeli tunggal pada program PLTS 100 GWp",
-      "summary": "10 jam lalu",
-      "content_text": "10 jam lalu",
-      "date_published": "2026-12-03T15:41:00Z"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5897355/ruu-perkoperasian-atur-lembaga-penjamin-simpanan-anggota-koperasi",
-      "url": "https://www.antaranews.com/berita/5897355/ruu-perkoperasian-atur-lembaga-penjamin-simpanan-anggota-koperasi",
-      "title": "RUU Perkoperasian atur lembaga penjamin simpanan anggota koperasi",
-      "summary": "10 jam lalu",
-      "content_text": "10 jam lalu",
-      "date_published": "2026-12-03T15:41:00Z"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5897311/pakar-sebut-residu-pestisida-perlu-dikendalikan-sejak-proses-pertanian",
-      "url": "https://www.antaranews.com/berita/5897311/pakar-sebut-residu-pestisida-perlu-dikendalikan-sejak-proses-pertanian",
-      "title": "Pakar sebut residu pestisida perlu dikendalikan sejak proses pertanian",
-      "summary": "11 jam lalu",
-      "content_text": "11 jam lalu",
-      "date_published": "2026-12-03T14:41:00Z"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5897283/polres-muara-enim-panen-raya-bawang-putih-di-semende",
-      "url": "https://www.antaranews.com/berita/5897283/polres-muara-enim-panen-raya-bawang-putih-di-semende",
-      "title": "Polres Muara Enim panen raya bawang putih di Semende",
-      "summary": "11 jam lalu",
-      "content_text": "11 jam lalu",
-      "date_published": "2026-12-03T14:41:00Z"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5897267/pln-perluas-layanan-transaksi-listrik-melalui-kdkmp-di-makassar-maros",
-      "url": "https://www.antaranews.com/berita/5897267/pln-perluas-layanan-transaksi-listrik-melalui-kdkmp-di-makassar-maros",
-      "title": "PLN perluas layanan transaksi listrik melalui KDKMP di Makassar-Maros",
-      "summary": "11 jam lalu",
-      "content_text": "11 jam lalu",
-      "date_published": "2026-12-03T14:41:00Z"
-    },
-    {
-      "id": "https://www.antaranews.com/video/5897179/tinjau-kdkmp-kepala-bappisus-desak-manajer-untuk-majukan-bisnis",
-      "url": "https://www.antaranews.com/video/5897179/tinjau-kdkmp-kepala-bappisus-desak-manajer-untuk-majukan-bisnis",
-      "title": "Tinjau KDKMP, Kepala Bappisus desak manajer untuk majukan bisnis",
-      "summary": "11 jam lalu",
-      "content_text": "11 jam lalu",
-      "date_published": "2026-12-03T14:41:00Z"
     }
   ]
 }
