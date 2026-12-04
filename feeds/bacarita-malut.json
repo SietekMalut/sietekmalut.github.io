@@ -1,91 +1,201 @@
 {
   "version": "https://jsonfeed.org/version/1.1",
-  "title": "Bacarita Malut » BACA BERITAMU",
+  "title": "Bacarita Malut",
   "home_page_url": "https://bacaritamalut.com",
   "feed_url": "https://sietekmalut.github.io/feeds/bacarita-malut.json",
   "description": "BACA BERITAMU",
   "language": "id",
   "items": [
     {
-      "id": "https://bacaritamalut.com/dibangun-rp16-miliar-atap-pasar-ikan-bersih-sula-rusak-parah/",
+      "id": "https://bacaritamalut.com/?p=4235",
+      "url": "https://bacaritamalut.com/pasangan-bukan-suami-istri-terjaring-razia-di-penginapan-sula/",
+      "title": "Pasangan Bukan Suami Istri Terjaring Razia di Penginapan Sula",
+      "summary": "BACARITAMALUT.COM – Sepasang laki-laki dan perempuan yang bukan pasangan suami istri terjaring razia Operasi Penyakit Masyarakat (Pekat) Kieraha II Tahun 2026 di Penginapan Cristy, Desa Fagudu, Kecamatan Sanana, Kabupaten Kepulauan Sula, Maluku Utara, Kamis (3/12/2026) malam. Keduanya diamankan personel Polres Kepulauan Sula saat melakukan pemeriksaan sekitar pukul 23.30 WIT. Selanjutnya, pasangan tersebut dibawa ke SPKT […] Artikel Pasangan Bukan Suami Istri Terjaring Razia di Penginapan Sula pertama kali tampil pada Bacarita Malut .",
+      "content_html": "<p><strong>BACARITAMALUT.COM –</strong> Sepasang laki-laki dan perempuan yang bukan pasangan suami istri terjaring razia Operasi Penyakit Masyarakat (Pekat) Kieraha II Tahun 2026 di Penginapan Cristy, Desa Fagudu, Kecamatan Sanana, Kabupaten Kepulauan Sula, Maluku Utara, Kamis (3/12/2026) malam.</p> <p>Keduanya diamankan personel Polres Kepulauan Sula saat melakukan pemeriksaan sekitar pukul 23.30 WIT. Selanjutnya, pasangan tersebut dibawa ke SPKT Polres setempat untuk dimintai keterangan lebih lanjut.</p> <p>Razia tersebut merupakan bagian dari upaya kepolisian menjaga keamanan dan ketertiban masyarakat menjelang Natal 2026 dan Tahun Baru 2027.</p> <p>Sebelum menyasar penginapan, petugas juga melakukan patroli di kawasan Taman Wansosa, Desa Fagudu. Di lokasi itu, polisi menemukan warga yang hendak mengonsumsi minuman keras (Miras) jenis cap tikus. Miras tersebut kemudian dimusnahkan di tempat.</p> <p>Kapolres Kepulauan Sula AKBP Handres melalui Kabag SDM AKP Mohtar Saniapon mengatakan, operasi tersebut difokuskan pada pencegahan berbagai penyakit masyarakat, termasuk peredaran miras, narkoba, perjudian, dan prostitusi.</p> <p>“Operasi Pekat ini bertujuan menekan berbagai bentuk penyakit masyarakat yang dapat mengganggu keamanan dan ketertiban. Kami mengarahkan seluruh personel agar bertugas secara profesional dan mengedepankan langkah preventif,” ujar Mohtar.</p> <p>Ia juga mengajak masyarakat ikut menjaga situasi kamtibmas dengan menghindari aktivitas yang melanggar hukum.</p> <p>Menurutnya, keamanan lingkungan membutuhkan keterlibatan semua pihak agar perayaan Natal dan Tahun Baru di Kepulauan Sula berlangsung aman dan kondusif. <strong>(RED)</strong></p> <p>Artikel <a rel=\"nofollow\" href=\"https://bacaritamalut.com/pasangan-bukan-suami-istri-terjaring-razia-di-penginapan-sula/\">Pasangan Bukan Suami Istri Terjaring Razia di Penginapan Sula</a> pertama kali tampil pada <a rel=\"nofollow\" href=\"https://bacaritamalut.com\">Bacarita Malut</a>.</p>",
+      "date_published": "2026-12-04T05:06:00Z",
+      "authors": [
+        {
+          "name": "Bacarita"
+        }
+      ],
+      "tags": [
+        "Hukrim",
+        "AKP Mohtar Saniapon",
+        "Kapolres AKBP Handres",
+        "kepulauan sula"
+      ]
+    },
+    {
+      "id": "https://bacaritamalut.com/?p=4232",
       "url": "https://bacaritamalut.com/dibangun-rp16-miliar-atap-pasar-ikan-bersih-sula-rusak-parah/",
       "title": "Dibangun Rp1,6 Miliar, Atap Pasar Ikan Bersih Sula Rusak Parah",
-      "summary": "BACARITAMALUT.COM – Kondisi atap Pasar Ikan Bersih yang berlokasi di Desa Fatce, Kecamatan Sanana, Kabupaten Kepulauan Sula, Maluku Utara, mengalami kerusakan cukup parah. Kerusakan tersebut mulai mengganggu aktivitas pedagang, terutama saat hujan turun. Pasar yang dibangun menggunakan Anggaran Pendapatan dan Belanja Negara (APBN) tahun 2023 senilai Rp1.679.944.000 itu diresmikan Bupati Kepulauan Sula, Fifian…",
-      "content_text": "BACARITAMALUT.COM – Kondisi atap Pasar Ikan Bersih yang berlokasi di Desa Fatce, Kecamatan Sanana, Kabupaten Kepulauan Sula, Maluku Utara, mengalami kerusakan cukup parah. Kerusakan tersebut mulai mengganggu aktivitas pedagang, terutama saat hujan turun. Pasar yang dibangun menggunakan Anggaran Pendapatan dan Belanja Negara (APBN) tahun 2023 senilai Rp1.679.944.000 itu diresmikan Bupati Kepulauan Sula, Fifian…",
-      "date_published": "2026-12-02T08:01:42Z",
-      "image": "https://bacaritamalut.com/wp-content/uploads/2026/12/IMG-20261202-WA0009-700x400.webp"
+      "summary": "BACARITAMALUT.COM – Kondisi atap Pasar Ikan Bersih yang berlokasi di Desa Fatce, Kecamatan Sanana, Kabupaten Kepulauan Sula, Maluku Utara, mengalami kerusakan cukup parah. Kerusakan tersebut mulai mengganggu aktivitas pedagang, terutama saat hujan turun. Pasar yang dibangun menggunakan Anggaran Pendapatan dan Belanja Negara (APBN) tahun 2023 senilai Rp1.679.944.000 itu diresmikan Bupati Kepulauan Sula, Fifian Adeningsi Mus, […] Artikel Dibangun Rp1,6 Miliar, Atap Pasar Ikan Bersih Sula Rusak Parah pertama kali tampil pada Bacarita Malut .",
+      "content_html": "<p><strong>BACARITAMALUT.COM –</strong> Kondisi atap Pasar Ikan Bersih yang berlokasi di Desa Fatce, Kecamatan Sanana, Kabupaten Kepulauan Sula, Maluku Utara, mengalami kerusakan cukup parah.</p> <p>Kerusakan tersebut mulai mengganggu aktivitas pedagang, terutama saat hujan turun.</p> <p>Pasar yang dibangun menggunakan Anggaran Pendapatan dan Belanja Negara (APBN) tahun 2023 senilai Rp1.679.944.000 itu diresmikan Bupati Kepulauan Sula, Fifian Adeningsi Mus, pada September 2024 lalu.</p> <p>Pantauan <em><a href=\"http://bacaritamalut.com\"><strong>BACARITAMALUT.COM</strong></a></em>, Rabu (2/12/2026), terlihat bagian atap depan pasar telah mengalami kerusakan. Bahkan, kondisi serupa mulai tampak pada sejumlah bagian atap di dalam bangunan.</p> <p>Kerusakan tersebut dikeluhkan para pedagang karena menyebabkan tempat berjualan menjadi basah ketika hujan. Akibatnya, mereka terpaksa mengamankan barang dagangan ke lokasi yang lebih aman.</p> <p>“Kalau hujan turun itu katong (kami, red) berjualan sangat setengah mati. Karena tempat jualan basah,” ungkap salah seorang pedagang.</p> <p>Pedagang juga berharap, apabila pemerintah melakukan perbaikan, material atap tidak lagi menggunakan baja ringan, melainkan kayu agar lebih mudah ditangani secara mandiri ketika mengalami kerusakan.</p> <p>“Kalau pakai itu, ketika atap rusak kita bisa perbaiki sendiri. Tapi kalau baja ringan ini kita tidak berani untuk naik ke atas atap,” bebernya.</p> <p>Mereka mendesak Pemerintah Daerah (Pemda) Kepulauan Sula agar segera mengambil langkah perbaikan. Sebab, kerusakan fasilitas pasar tersebut tidak hanya mengganggu kenyamanan, tetapi juga menyulitkan pedagang dalam menjalankan aktivitas ekonomi sehari-hari. <strong>(RED)</strong></p> <p>Artikel <a rel=\"nofollow\" href=\"https://bacaritamalut.com/dibangun-rp16-miliar-atap-pasar-ikan-bersih-sula-rusak-parah/\">Dibangun Rp1,6 Miliar, Atap Pasar Ikan Bersih Sula Rusak Parah</a> pertama kali tampil pada <a rel=\"nofollow\" href=\"https://bacaritamalut.com\">Bacarita Malut</a>.</p>",
+      "date_published": "2026-12-02T08:01:00Z",
+      "authors": [
+        {
+          "name": "Bacarita"
+        }
+      ],
+      "tags": [
+        "Ekonomi",
+        "Ekonomi/Bisnis",
+        "Kepsul",
+        "APBN 2023"
+      ]
     },
     {
-      "id": "https://bacaritamalut.com/cpns-2026-dibuka-kepulauan-sula-nihil-formasi/",
+      "id": "https://bacaritamalut.com/?p=4229",
       "url": "https://bacaritamalut.com/cpns-2026-dibuka-kepulauan-sula-nihil-formasi/",
       "title": "CPNS 2026 Dibuka, Kepulauan Sula Nihil Formasi",
-      "summary": "BACARITAMALUT.COM – Kabupaten Kepulauan Sula, Maluku Utara, belum mendapat jatah formasi Calon Pegawai Negeri Sipil (CPNS) 2026. Rekrutmen tahun ini sementara hanya diperuntukkan bagi instansi pemerintah pusat, sedangkan daerah belum mendapat kepastian penerimaan. Kepala Badan Kepegawaian dan Pengembangan Sumber Daya Manusia (BKPSDM) Kepulauan Sula, Siti Hawa Marasabessy, mengatakan hingga kini belum ada surat resmi…",
-      "content_text": "BACARITAMALUT.COM – Kabupaten Kepulauan Sula, Maluku Utara, belum mendapat jatah formasi Calon Pegawai Negeri Sipil (CPNS) 2026. Rekrutmen tahun ini sementara hanya diperuntukkan bagi instansi pemerintah pusat, sedangkan daerah belum mendapat kepastian penerimaan. Kepala Badan Kepegawaian dan Pengembangan Sumber Daya Manusia (BKPSDM) Kepulauan Sula, Siti Hawa Marasabessy, mengatakan hingga kini belum ada surat resmi…",
+      "summary": "BACARITAMALUT.COM – Kabupaten Kepulauan Sula, Maluku Utara, belum mendapat jatah formasi Calon Pegawai Negeri Sipil (CPNS) 2026. Rekrutmen tahun ini sementara hanya diperuntukkan bagi instansi pemerintah pusat, sedangkan daerah belum mendapat kepastian penerimaan. Kepala Badan Kepegawaian dan Pengembangan Sumber Daya Manusia (BKPSDM) Kepulauan Sula, Siti Hawa Marasabessy, mengatakan hingga kini belum ada surat resmi dari […] Artikel CPNS 2026 Dibuka, Kepulauan Sula Nihil Formasi pertama kali tampil pada Bacarita Malut .",
+      "content_html": "<p><strong>BACARITAMALUT.COM –</strong> Kabupaten Kepulauan Sula, Maluku Utara, belum mendapat jatah formasi Calon Pegawai Negeri Sipil (CPNS) 2026.</p> <p>Rekrutmen tahun ini sementara hanya diperuntukkan bagi instansi pemerintah pusat, sedangkan daerah belum mendapat kepastian penerimaan.</p> <p>Kepala Badan Kepegawaian dan Pengembangan Sumber Daya Manusia (BKPSDM) Kepulauan Sula, Siti Hawa Marasabessy, mengatakan hingga kini belum ada surat resmi dari Kementerian PAN-RB terkait pembukaan formasi CPNS untuk pemerintah daerah (Pemda).</p> <p>“Untuk Kepulauan Sula tahun 2026 ini belum ada. Kalau ada formasi dari pusat berarti pasti kita umumkan, tapi sampai saat ini belum ada,” kata Siti Hawa, Senin (30/11/2026).</p> <p>Hawa menjelaskan, informasi penerimaan yang tersedia saat ini hanya untuk instansi pusat. Pemda saat masih menunggu kebijakan kementerian terkait, sehingga belum dapat memastikan adanya rekrutmen CPNS di Sula tahun ini.</p> <p>“Jadi untuk Sula di tahun ini, kami juga masih menunggu. Kalau untuk surat resminya dari KemenPAN-RB belum ada,” ujarnya.</p> <p>Meski demikian, pihaknya belum bisa memberikan kepastian kepada masyarakat yang berharap mengikuti seleksi abdi negara. Pengumuman formasi daerah baru dapat dilakukan apabila sudah ada keputusan resmi dari pemerintah pusat.</p> <p>“Kalau yang ada saat ini hanya untuk PNS pusat, kalau untuk daerah belum ada informasi,” tutupnya. <strong>(RED)</strong></p> <p>Artikel <a rel=\"nofollow\" href=\"https://bacaritamalut.com/cpns-2026-dibuka-kepulauan-sula-nihil-formasi/\">CPNS 2026 Dibuka, Kepulauan Sula Nihil Formasi</a> pertama kali tampil pada <a rel=\"nofollow\" href=\"https://bacaritamalut.com\">Bacarita Malut</a>.</p>",
       "date_published": "2026-11-30T06:14:00Z",
-      "image": "https://bacaritamalut.com/wp-content/uploads/2026/11/IMG_20261130_151031-700x400.webp"
+      "authors": [
+        {
+          "name": "Bacarita"
+        }
+      ],
+      "tags": [
+        "Pemerintahan",
+        "CPNS 2026",
+        "Kaban BKPSDM",
+        "kepulauan sula"
+      ]
     },
     {
-      "id": "https://bacaritamalut.com/kedapatan-konsumsi-miras-10-remaja-di-sula-diamankan-polisi/",
+      "id": "https://bacaritamalut.com/?p=4225",
       "url": "https://bacaritamalut.com/kedapatan-konsumsi-miras-10-remaja-di-sula-diamankan-polisi/",
       "title": "Kedapatan Konsumsi Miras, 10 Remaja di Sula Diamankan Polisi",
-      "summary": "Hukrim Kedapatan Konsumsi Miras, 10 Remaja di Sula Diamankan Polisi 29 November 2026",
-      "content_text": "Hukrim Kedapatan Konsumsi Miras, 10 Remaja di Sula Diamankan Polisi 29 November 2026",
+      "summary": "BACARITAMALUT.COM – Sebanyak 10 orang, terdiri dari delapan laki-laki dan dua perempuan, diamankan polisi saat kedapatan konsumsi miras di Desa Fogi, Kecamatan Sanana, Kabupaten Kepulauan Sula, Maluku Utara, Sabtu malam (29/11/2026). Belasan remaja itu diamankan setelah warga melaporkan aktivitas tersebut melalui layanan Call Center 110. Personel Polres Sula langsung mendatangi lokasi, tepat di samping Lapas […] Artikel Kedapatan Konsumsi Miras, 10 Remaja di Sula Diamankan Polisi pertama kali tampil pada Bacarita Malut .",
+      "content_html": "<p><strong>BACARITAMALUT.COM –</strong> Sebanyak 10 orang, terdiri dari delapan laki-laki dan dua perempuan, diamankan polisi saat kedapatan konsumsi miras di Desa Fogi, Kecamatan Sanana, Kabupaten Kepulauan Sula, Maluku Utara, Sabtu malam (29/11/2026).</p> <p>Belasan remaja itu diamankan setelah warga melaporkan aktivitas tersebut melalui layanan Call Center 110. Personel Polres Sula langsung mendatangi lokasi, tepat di samping Lapas Kelas IIB Sanana, kemudian membawa seluruhnya ke Mapolres untuk didata dan diperiksa lebih lanjut.</p> <p>Kapolres Kepulauan Sula, AKBP Handres, menegaskan bahwa kebiasaan mengonsumsi miras harus dihentikan karena dapat merugikan diri sendiri maupun orang lain.</p> <p>“Kami mengimbau kepada para remaja agar tidak terlibat dalam aktivitas negatif, khususnya mengonsumsi minuman keras, karena dapat merugikan diri sendiri maupun orang lain,” tegas Handres.</p> <p>Ia juga meminta orang tua tidak lepas tangan dalam mengawasi pergaulan anak-anak, terutama ketika berada di luar rumah.</p> <p>“Kami juga mengajak para orang tua untuk lebih meningkatkan pengawasan terhadap pergaulan dan aktivitas anak-anaknya,” ujarnya.</p> <p>Handres mengapresiasi warga yang melaporkan kejadian tersebut. Ia mengajak masyarakat tidak membiarkan aktivitas yang berpotensi mengganggu keamanan lingkungan dan segera memanfaatkan layanan Call Center 110 untuk menyampaikan aduan. <strong>(RED)</strong></p> <p>Artikel <a rel=\"nofollow\" href=\"https://bacaritamalut.com/kedapatan-konsumsi-miras-10-remaja-di-sula-diamankan-polisi/\">Kedapatan Konsumsi Miras, 10 Remaja di Sula Diamankan Polisi</a> pertama kali tampil pada <a rel=\"nofollow\" href=\"https://bacaritamalut.com\">Bacarita Malut</a>.</p>",
       "date_published": "2026-11-29T04:45:00Z",
-      "image": "https://bacaritamalut.com/wp-content/uploads/2026/11/IMG_20261129_134024-700x400.webp"
+      "authors": [
+        {
+          "name": "Bacarita"
+        }
+      ],
+      "tags": [
+        "Hukrim",
+        "10 Remaja",
+        "AKBP Handres",
+        "kepulauan sula"
+      ]
     },
     {
-      "id": "https://bacaritamalut.com/pdam-sula-bentuk-tim-investigasi-pelanggan-tak-terdaftar-terancam-diputus/",
+      "id": "https://bacaritamalut.com/?p=4222",
       "url": "https://bacaritamalut.com/pdam-sula-bentuk-tim-investigasi-pelanggan-tak-terdaftar-terancam-diputus/",
       "title": "PDAM Sula Bentuk Tim Investigasi, Pelanggan Tak Terdaftar Terancam Diputus",
-      "summary": "Perusahaan PDAM Sula Bentuk Tim Investigasi, Pelanggan Tak Terdaftar Terancam Diputus 28 November 2026",
-      "content_text": "Perusahaan PDAM Sula Bentuk Tim Investigasi, Pelanggan Tak Terdaftar Terancam Diputus 28 November 2026",
+      "summary": "BACARITAMALUT.COM — Perusahaan Daerah Air Minum (PDAM) Kabupaten Kepulauan Sula, Maluku Utara, bakal melakukan investigasi dan registrasi ulang seluruh pelanggan mulai Desa Waiboga hingga Desa Mangon pada November hingga Desember 2026. Hal ini dilakukan untuk memastikan seluruh pengguna layanan air bersih tercatat secara resmi dalam database PDAM, sekaligus menertibkan penggunaan air yang selama ini tidak […] Artikel PDAM Sula Bentuk Tim Investigasi, Pelanggan Tak Terdaftar Terancam Diputus pertama kali tampil pada Bacarita Malut .",
+      "content_html": "<p class=\"p1\"><strong><span class=\"s2\">BACARITAMALUT.COM</span></strong><span class=\"s1\"><strong> —</strong> Perusahaan Daerah Air Minum (PDAM) Kabupaten Kepulauan Sula, Maluku Utara, bakal melakukan investigasi dan registrasi ulang seluruh pelanggan mulai Desa Waiboga hingga Desa Mangon pada November hingga Desember 2026.</span></p> <p class=\"p1\"><span class=\"s1\">Hal ini dilakukan untuk memastikan seluruh pengguna layanan air bersih tercatat secara resmi dalam database PDAM, sekaligus menertibkan penggunaan air yang selama ini tidak terdaftar.</span></p> <p class=\"p1\"><span class=\"s1\">Direktur Utama (Dirut) PDAM Kepulauan Sula, Burhanudin Buamona, Sabtu (28/11/2026), mengatakan tim investigasi telah dibentuk untuk turun langsung ke desa-desa, mulai dari Waiboga hingga Mangon, guna mencocokkan nomor rekening, identitas, dan data seluruh pelanggan.</span></p> <p class=\"p1\"><span class=\"s1\">Menurutnya, pendataan tersebut penting untuk memastikan jumlah pelanggan resmi sekaligus menertibkan penggunaan air yang tidak tercatat dalam administrasi perusahaan.</span></p> <p class=\"p1\"><span class=\"s1\">Burhanudin mengungkapkan, langkah ini juga berkaitan dengan dua kali surat teguran dari Pemerintah Provinsi Maluku Utara melalui UPTD Pengelolaan Pendapatan Daerah terkait tunggakan pajak air permukaan tahun 2024, 2025, dan 2026.</span></p> <p class=\"p1\"><span class=\"s1\">Selain itu, berdasarkan laporan BPKP Provinsi Maluku Utara, tingkat kehilangan air di Kepulauan Sula mencapai lebih dari 70 persen dari total air yang disiapkan PDAM.</span></p> <p class=\"p1\"><span class=\"s1\">“Kepada pengguna air yang namanya belum terdaftar, kami minta segera melakukan registrasi melalui tim investigasi di lapangan atau datang langsung ke kantor PDAM,” tegas Burhanudin.</span></p> <p class=\"p1\"><span class=\"s1\">Ia memperingatkan, pelanggan yang tidak melakukan registrasi terancam diputus sambungan airnya. Bahkan, penggunaan air yang tidak terdaftar secara resmi dapat dilaporkan kepada pihak berwajib.</span></p> <p class=\"p1\"><span class=\"s1\">PDAM juga akan melakukan penagihan terhadap pelanggan yang masih memiliki tunggakan rekening air. <strong>(RED)</strong></span></p> <p>Artikel <a rel=\"nofollow\" href=\"https://bacaritamalut.com/pdam-sula-bentuk-tim-investigasi-pelanggan-tak-terdaftar-terancam-diputus/\">PDAM Sula Bentuk Tim Investigasi, Pelanggan Tak Terdaftar Terancam Diputus</a> pertama kali tampil pada <a rel=\"nofollow\" href=\"https://bacaritamalut.com\">Bacarita Malut</a>.</p>",
       "date_published": "2026-11-28T05:00:00Z",
-      "image": "https://bacaritamalut.com/wp-content/uploads/2026/11/4462472A-01FA-4DBA-AA8A-7D24ECC8A4F0-700x400.webp"
+      "authors": [
+        {
+          "name": "Bacarita"
+        }
+      ],
+      "tags": [
+        "Perusahaan",
+        "Kepsul",
+        "Bentuk Tim Investigasi",
+        "Burhanudin Buamona"
+      ]
     },
     {
-      "id": "https://bacaritamalut.com/pppk-paruh-waktu-bakal-diangkat-penuh-waktu-disdik-sula-tunggu-petunjuk-menteri/",
+      "id": "https://bacaritamalut.com/?p=4219",
       "url": "https://bacaritamalut.com/pppk-paruh-waktu-bakal-diangkat-penuh-waktu-disdik-sula-tunggu-petunjuk-menteri/",
       "title": "PPPK Paruh Waktu Bakal Diangkat Penuh Waktu, Disdik Sula Tunggu Petunjuk Menteri",
-      "summary": "Pemerintahan PPPK Paruh Waktu Bakal Diangkat Penuh Waktu, Disdik Sula Tunggu Petunjuk Menteri 25 November 2026",
-      "content_text": "Pemerintahan PPPK Paruh Waktu Bakal Diangkat Penuh Waktu, Disdik Sula Tunggu Petunjuk Menteri 25 November 2026",
+      "summary": "BACARITAMALUT.COM — Kabar peningkatan status dan kesejahteraan guru menjadi perhatian dalam peringatan Hari Ulang Tahun (HUT) PGRI sekaligus Hari Guru Nasional (HGN) 2026. Pemerintah Pusat (Pempus) bakal mengubah status guru Pegawai Pemerintah dengan Perjanjian Kerja (PPPK) paruh waktu menjadi penuh waktu tanpa melalui tes. Selain itu, guru PPPK akan diberikan kesempatan mengikuti seleksi Calon Pegawai […] Artikel PPPK Paruh Waktu Bakal Diangkat Penuh Waktu, Disdik Sula Tunggu Petunjuk Menteri pertama kali tampil pada Bacarita Malut .",
+      "content_html": "<p><strong>BACARITAMALUT.COM —</strong> Kabar peningkatan status dan kesejahteraan guru menjadi perhatian dalam peringatan Hari Ulang Tahun (HUT) PGRI sekaligus Hari Guru Nasional (HGN) 2026. Pemerintah Pusat (Pempus) bakal mengubah status guru Pegawai Pemerintah dengan Perjanjian Kerja (PPPK) paruh waktu menjadi penuh waktu tanpa melalui tes.</p> <p>Selain itu, guru PPPK akan diberikan kesempatan mengikuti seleksi Calon Pegawai Negeri Sipil (CPNS) tanpa batasan usia. Sementara tenaga pendidik non-ASN berusia di bawah 35 tahun tetap berpeluang mengikuti seleksi tersebut. Bagi yang belum berhasil, pemerintah menjanjikan kesempatan untuk tetap bekerja hingga memasuki masa purna tugas.</p> <p>Kebijakan tersebut disampaikan Menteri Pendidikan Dasar dan Menengah (Mendikdasmen), Prof. Dr. Abdul Mu&#8217;ti, dalam sambutannya yang dibacakan Wakil Bupati Kepulauan Sula, H. M. Saleh Marasabessy, pada upacara peringatan HUT PGRI dan HGN di Isda Desa Fagudu, Kecamatan Sanana, Rabu (25/11/2026).</p> <p>Menindaklanjuti kebijakan tersebut, Kepala Dinas Pendidikan (Kadisdik) Kabupaten Kepulauan Sula, Marini Nur Ali, menegaskan pihaknya masih menunggu keputusan resmi serta petunjuk teknis dari kementerian.</p> <p>Menurutnya, penetapan PPPK paruh waktu menjadi penuh waktu maupun pengangkatan PPPK penuh waktu menjadi ASN merupakan kewenangan Menteri yang direncanakan berlaku pada 2027.</p> <p>&#8220;Untuk penetapan PPPK paruh waktu menjadi penuh waktu dan PPPK penuh waktu menjadi ASN, itu keputusan Menteri untuk tahun 2027. Jadi, kami di Disdik Kepulauan Sula akan menyesuaikan dengan edaran maupun petunjuk teknis yang dikeluarkan kementerian,&#8221; jelas Marini saat ditemui wartawan usai upacara.</p> <p>Ia mengakui, hingga akhir November 2026, pihaknya belum menerima surat edaran resmi terkait pelaksanaan kebijakan tersebut. Karena itu, Disdik masih menunggu kepastian aturan sebelum mengambil langkah lebih lanjut.</p> <p>&#8220;Untuk tahun 2026 sampai akhir tahun ini belum ada edaran apa-apa. Ini merupakan kejutan dari Pak Menteri bagi seluruh guru di Indonesia, khususnya terkait rencana pengangkatan PPPK paruh waktu menjadi PPPK penuh waktu. Kebijakan ini berlaku di seluruh Indonesia,&#8221; ungkapnya.</p> <p>Di sisi lain, Marini menyoroti persoalan perlindungan profesi tenaga pendidik yang dinilai tidak kalah penting dari peningkatan status kepegawaian. Ia meminta hak-hak guru mendapat perhatian serius, termasuk perlindungan hukum ketika menjalankan tugas di satuan pendidikan.</p> <p>&#8220;Harapan kami, peningkatan mutu pendidikan di Kepulauan Sula harus berjalan seiring dengan perlindungan terhadap hak-hak guru. Sebab, selama ini masih sering ditemukan adanya diskriminasi terhadap tenaga pendidik,&#8221; tegasnya.</p> <p>Ia menyebut, perlindungan guru akan menjadi salah satu fokus Disdik pada 2026 hingga tahun-tahun mendatang. Marini juga berharap aparat penegak hukum meningkatkan perhatian terhadap persoalan yang dihadapi tenaga pendidik.</p> <p>Terkait penanganan kasus, ia mengungkapkan terdapat tiga persoalan yang melibatkan guru sepanjang 2026. Namun, seluruhnya telah diselesaikan melalui jalur damai dengan dukungan berbagai pihak.</p> <p>&#8220;Untuk tahun 2026 ini ada tiga kasus dan Alhamdulillah semuanya sudah diselesaikan secara damai. Kami mengapresiasi penegak hukum di Kepulauan Sula yang banyak membantu PGRI maupun Dinas Pendidikan dalam memberikan perlindungan terhadap hak-hak guru,&#8221; tutupnya. <strong>(RED)</strong></p> <p>Artikel <a rel=\"nofollow\" href=\"https://bacaritamalut.com/pppk-paruh-waktu-bakal-diangkat-penuh-waktu-disdik-sula-tunggu-petunjuk-menteri/\">PPPK Paruh Waktu Bakal Diangkat Penuh Waktu, Disdik Sula Tunggu Petunjuk Menteri</a> pertama kali tampil pada <a rel=\"nofollow\" href=\"https://bacaritamalut.com\">Bacarita Malut</a>.</p>",
       "date_published": "2026-11-25T05:05:00Z",
-      "image": "https://bacaritamalut.com/wp-content/uploads/2026/11/IMG-20261125-WA0007-700x400.webp"
+      "authors": [
+        {
+          "name": "Bacarita"
+        }
+      ],
+      "tags": [
+        "Pemerintahan",
+        "Pendidikan",
+        "dinas pendidikan",
+        "H. M. Saleh Marasabessy"
+      ]
     },
     {
-      "id": "https://bacaritamalut.com/mou-diteken-pemekaran-dua-desa-persiapan-di-sula-masih-tertahan/",
+      "id": "https://bacaritamalut.com/?p=4214",
       "url": "https://bacaritamalut.com/mou-diteken-pemekaran-dua-desa-persiapan-di-sula-masih-tertahan/",
       "title": "MoU Diteken, Pemekaran Dua Desa Persiapan di Sula Masih Tertahan",
-      "summary": "Pemerintahan MoU Diteken, Pemekaran Dua Desa Persiapan di Sula Masih Tertahan 25 November 2026",
-      "content_text": "Pemerintahan MoU Diteken, Pemekaran Dua Desa Persiapan di Sula Masih Tertahan 25 November 2026",
+      "summary": "BACARITAMALUT.COM – Pemekaran dua desa persiapan di Kabupaten Kepulauan Sula, Maluku Utara, memasuki tahapan penyelesaian batas wilayah. Saat ini, proses tersebut tinggal menunggu kedatangan tim Badan Informasi Geospasial (BIG) dari pemerintah pusat. Kepala Bagian (Kabag) Tata Kelola Pemerintahan Setda Kepulauan Sula, Fitria Umasangadji, mengatakan koordinasi dengan BIG telah dilakukan. Bahkan, beberapa hari lalu dirinya bertolak […] Artikel MoU Diteken, Pemekaran Dua Desa Persiapan di Sula Masih Tertahan pertama kali tampil pada Bacarita Malut .",
+      "content_html": "<p><strong>BACARITAMALUT.COM –</strong> Pemekaran dua desa persiapan di Kabupaten Kepulauan Sula, Maluku Utara, memasuki tahapan penyelesaian batas wilayah. Saat ini, proses tersebut tinggal menunggu kedatangan tim Badan Informasi Geospasial (BIG) dari pemerintah pusat.</p> <p>Kepala Bagian (Kabag) Tata Kelola Pemerintahan Setda Kepulauan Sula, Fitria Umasangadji, mengatakan koordinasi dengan BIG telah dilakukan. Bahkan, beberapa hari lalu dirinya bertolak ke Jakarta untuk menandatangani nota kesepahaman (MoU) dengan lembaga tersebut.</p> <p>“Beberapa hari lalu saya sudah berangkat ke Jakarta dan kami juga telah melakukan MoU dengan pihak BIG,” ungkap Fitria, Rabu (25/11/2026).</p> <p>Fitria menjelaskan, kedatangan tim BIG masih menunggu pencairan anggaran untuk pelaksanaan kegiatan di lapangan.</p> <p>“Saya pastikan dalam waktu dekat, sebelum Januari, tim BIG sudah datang ke Sula. Saat ini tinggal menunggu anggaran cair dan masuk ke pihak mereka,” ujarnya.</p> <p>Menurutnya, setelah anggaran tersedia, tim BIG akan langsung turun ke Kepulauan Sula untuk menyelesaikan penegasan batas wilayah kedua desa persiapan sebagai salah satu tahapan menuju status definitif.</p> <p>“Begitu anggaran dicairkan, mereka langsung datang ke Sula untuk menyelesaikan batas kedua desa persiapan. Setelah itu, kita tinggal menunggu moratorium pemekaran desa dibuka,” pungkasnya.</p> <p>Untuk diketahui, kedua desa persiapan tersebut yakni, desa Umaga kecamatan Sulabesi Tengah dan desa Rawa Mangoli Kecamatan Mangoli Utara.<strong> (RED)</strong></p> <p>Artikel <a rel=\"nofollow\" href=\"https://bacaritamalut.com/mou-diteken-pemekaran-dua-desa-persiapan-di-sula-masih-tertahan/\">MoU Diteken, Pemekaran Dua Desa Persiapan di Sula Masih Tertahan</a> pertama kali tampil pada <a rel=\"nofollow\" href=\"https://bacaritamalut.com\">Bacarita Malut</a>.</p>",
       "date_published": "2026-11-25T03:04:00Z",
-      "image": "https://bacaritamalut.com/wp-content/uploads/2026/11/IMG_20261125_115738-700x400.webp"
+      "authors": [
+        {
+          "name": "Bacarita"
+        }
+      ],
+      "tags": [
+        "Pemerintahan",
+        "Fitria Umasangadji",
+        "Kabag Tata Kelola Pemerintahan",
+        "kepulauan sula"
+      ]
     },
     {
-      "id": "https://bacaritamalut.com/kapolres-sula-ancam-sikat-anggota-yang-konsumsi-miras/",
+      "id": "https://bacaritamalut.com/?p=4209",
       "url": "https://bacaritamalut.com/kapolres-sula-ancam-sikat-anggota-yang-konsumsi-miras/",
       "title": "Kapolres Sula Ancam Sikat Anggota yang Konsumsi Miras",
-      "summary": "Hukrim Kapolres Sula Ancam Sikat Anggota yang Konsumsi Miras 23 November 2026",
-      "content_text": "Hukrim Kapolres Sula Ancam Sikat Anggota yang Konsumsi Miras 23 November 2026",
+      "summary": "BACARITAMALUT.COM — Kapolres Kepulauan Sula, Maluku Utara, AKBP Handres, mengancam akan menjatuhkan tindakan tegas terhadap anggotanya yang kedapatan mengonsumsi minuman keras (miras). Peringatan keras itu disampaikan Handres saat menggelar Coffee Morning bersama sejumlah wartawan yang bertugas di wilayah Kepulauan Sula, Senin (23/11/2026). Ia menegaskan, setiap anggota Polri harus mampu menjaga sikap dan perilaku, serta menjadi […] Artikel Kapolres Sula Ancam Sikat Anggota yang Konsumsi Miras pertama kali tampil pada Bacarita Malut .",
+      "content_html": "<p><strong>BACARITAMALUT.COM —</strong> Kapolres Kepulauan Sula, Maluku Utara, AKBP Handres, mengancam akan menjatuhkan tindakan tegas terhadap anggotanya yang kedapatan mengonsumsi minuman keras (miras).</p> <p>Peringatan keras itu disampaikan Handres saat menggelar <em>Coffee Morning</em> bersama sejumlah wartawan yang bertugas di wilayah Kepulauan Sula, Senin (23/11/2026).</p> <p>Ia menegaskan, setiap anggota Polri harus mampu menjaga sikap dan perilaku, serta menjadi teladan bagi masyarakat. Karena itu, tidak ada toleransi bagi personel yang melanggar aturan dengan mengonsumsi miras.</p> <p>&#8220;Saya akan menindak tegas anggota yang terbukti mengonsumsi miras. Anggota Polri harus bisa menjadi contoh yang baik bagi masyarakat,&#8221; tegas Handres.</p> <figure id=\"attachment_4211\" aria-describedby=\"caption-attachment-4211\" style=\"width: 1070px\" class=\"wp-caption aligncenter\"><img fetchpriority=\"high\" decoding=\"async\" class=\"size-full wp-image-4211\" src=\"https://bacaritamalut.com/wp-content/uploads/2026/11/IMG_20261123_152108.webp\" alt=\"Kapolres Sula Ancam Sikat Anggota yang Konsumsi Miras\" width=\"1070\" height=\"647\" /><figcaption id=\"caption-attachment-4211\" class=\"wp-caption-text\"><em>Foto: Kapolres Kepulauan Sula saat melaksanakan Coffee Morning bersama Wartawan. (doc: istimewa)</em></figcaption></figure> <p>Tak hanya sanksi fisik, Kapolres juga menyiapkan pembinaan rohani bagi personel yang terbukti melanggar. Mereka akan diarahkan mengikuti kegiatan iktikaf bersama Jamaah Tabligh di masjid yang berlokasi di Desa Fatce, Kecamatan Sanana.</p> <p>&#8220;Selain hukuman fisik, anggota yang bermasalah juga akan kami titipkan untuk mengikuti pembinaan rohani bersama Jamaah Tabligh. Mereka akan menjalani iktikaf di masjid selama waktu yang telah ditentukan,&#8221; ujarnya.</p> <p>Handres juga meminta wartawan dan masyarakat tidak ragu melaporkan apabila menemukan anggota kepolisian yang mengonsumsi miras, terlebih jika sampai dalam kondisi mabuk.</p> <p>&#8220;Tolong laporkan kepada kami jika menemukan anggota yang mabuk. Kami akan menindaklanjuti laporan tersebut,&#8221; tandasnya. <strong>(RED)</strong></p> <p>Artikel <a rel=\"nofollow\" href=\"https://bacaritamalut.com/kapolres-sula-ancam-sikat-anggota-yang-konsumsi-miras/\">Kapolres Sula Ancam Sikat Anggota yang Konsumsi Miras</a> pertama kali tampil pada <a rel=\"nofollow\" href=\"https://bacaritamalut.com\">Bacarita Malut</a>.</p>",
       "date_published": "2026-11-23T06:46:00Z",
-      "image": "https://bacaritamalut.com/wp-content/uploads/2026/11/IMG_20261123_153125-1-700x400.webp"
+      "image": "https://bacaritamalut.com/wp-content/uploads/2026/11/IMG_20261123_152108.webp",
+      "authors": [
+        {
+          "name": "Bacarita"
+        }
+      ],
+      "tags": [
+        "Hukrim",
+        "AKBP Handres",
+        "Anggota Konsumsi Miras",
+        "Kapolres Kepulauan Sula"
+      ]
     },
     {
-      "id": "https://bacaritamalut.com/sk-dpp-ppp-bertabrakan-kubu-jauhar-tolak-penunjukan-bah-udin/",
+      "id": "https://bacaritamalut.com/?p=4205",
       "url": "https://bacaritamalut.com/sk-dpp-ppp-bertabrakan-kubu-jauhar-tolak-penunjukan-bah-udin/",
       "title": "SK DPP PPP Bertabrakan, Kubu Jauhar Tolak Penunjukan Bah Udin",
-      "summary": "BACARITAMALUT.COM — Perebutan kendali Partai Persatuan Pembangunan (PPP) di Kabupaten Kepulauan Sula, Maluku Utara, kembali memanas. Dua Surat Keputusan (SK) DPP PPP yang menetapkan kepengurusan berbeda kini menjadi sumber pertarungan. Kubu Jauhar Buamona secara terbuka menolak penunjukan Bah Udin Soamole sebagai Plt Ketua DPC dan mempertanyakan keabsahan keputusan tersebut. SK DPP PPP Nomor 027/SK/DPP/C/XI/2026…",
-      "content_text": "BACARITAMALUT.COM — Perebutan kendali Partai Persatuan Pembangunan (PPP) di Kabupaten Kepulauan Sula, Maluku Utara, kembali memanas. Dua Surat Keputusan (SK) DPP PPP yang menetapkan kepengurusan berbeda kini menjadi sumber pertarungan. Kubu Jauhar Buamona secara terbuka menolak penunjukan Bah Udin Soamole sebagai Plt Ketua DPC dan mempertanyakan keabsahan keputusan tersebut. SK DPP PPP Nomor 027/SK/DPP/C/XI/2026…",
+      "summary": "BACARITAMALUT.COM — Perebutan kendali Partai Persatuan Pembangunan (PPP) di Kabupaten Kepulauan Sula, Maluku Utara, kembali memanas. Dua Surat Keputusan (SK) DPP PPP yang menetapkan kepengurusan berbeda kini menjadi sumber pertarungan. Kubu Jauhar Buamona secara terbuka menolak penunjukan Bah Udin Soamole sebagai Plt Ketua DPC dan mempertanyakan keabsahan keputusan tersebut. SK DPP PPP Nomor 027/SK/DPP/C/XI/2026 tertanggal […] Artikel SK DPP PPP Bertabrakan, Kubu Jauhar Tolak Penunjukan Bah Udin pertama kali tampil pada Bacarita Malut .",
+      "content_html": "<p class=\"p1\"><strong><span class=\"s3\">BACARITAMALUT.COM —</span></strong><span class=\"s2\"> Perebutan kendali Partai Persatuan Pembangunan (PPP) di Kabupaten Kepulauan Sula, Maluku Utara, kembali memanas. Dua Surat Keputusan (SK) DPP PPP yang menetapkan kepengurusan berbeda kini menjadi sumber pertarungan</span><span class=\"s3\">.</span></p> <p class=\"p3\"><span class=\"s2\">Kubu Jauhar Buamona secara terbuka menolak penunjukan Bah Udin Soamole sebagai Plt Ketua DPC dan mempertanyakan keabsahan keputusan tersebut.</span></p> <p class=\"p3\"><span class=\"s2\">SK DPP PPP Nomor 027/SK/DPP/C/XI/2026 tertanggal 17 November 2026 menunjuk Bah Udin sebagai Plt Ketua DPC PPP Kepulauan Sula. Keputusan itu sekaligus membatalkan SK Nomor 0452/SK/DPP/C/V/2026 tertanggal 15 Juni 2026 yang mengesahkan kepengurusan definitif Jauhar Buamona periode 2026–2031.</span></p> <p class=\"p3\"><span class=\"s2\">Sekretaris DPC PPP Kepulauan Sula, Irfan Leko, menilai keputusan terbaru tersebut bermasalah. Pasalnya, SK penunjukan Bah Udin ditandatangani Agus Suparmanto dan Taj Yasin Maimoen yang, menurut Irfan, telah diberhentikan melalui rekomendasi Rakernas III PPP pada 27 Oktober 2026.</span></p> <p class=\"p3\"><span class=\"s2\">“Menurut saya SK tersebut tidak sah karena yang kami tahu SK itu ditandatangani oleh Saudara Agus Suparmanto dan Saudara Taj Yasin Maimoen yang sudah tidak lagi menjabat sebagai Wakil Ketua Umum dan Sekretaris Jenderal DPP PPP,” tegas Irfan, Minggu (22/11/2026).</span></p> <p class=\"p3\"><span class=\"s2\">Irfan mempertanyakan bagaimana keputusan pencabutan kepengurusan dapat diterbitkan oleh pihak yang status dan kewenangannya justru dipersoalkan. Terlebih, kepengurusan Jauhar disebut telah disahkan melalui SK yang ditandatangani langsung Ketua Umum PPP, Mardiono.</span></p> <p class=\"p3\"><span class=\"s2\">“Tidak mungkin Wakil Ketua Umum yang punya kewenangan lebih tinggi dari Ketua Umum. SK Plt yang diberikan kepada Bah Udin Soamole ditandatangani oleh Wakil Ketua Umum dan Sekretaris. Sementara SK yang ada pada Ketua DPC PPP Pak Jauhar Buamona dan saya sebagai sekretaris itu ditandatangani langsung oleh Pak Ketua Umum,” ujarnya.</span></p> <p class=\"p3\"><span class=\"s2\">Tak ingin polemik berhenti pada perdebatan, Irfan memastikan kubu Jauhar tetap menjalankan organisasi dan akan menyampaikan dokumen kepengurusan kepada instansi terkait di Kepulauan Sula.</span></p> <p class=\"p3\"><span class=\"s2\">“Kami berharap instansi-instansi terkait tidak terlalu fokus pada SK Plt yang diberikan kepada Saudara Bah Udin Soamole. Bagi kami, itu cacat hukum secara organisasi,” tandasnya.</span></p> <p class=\"p3\"><span class=\"s2\">Menurut Irfan, pertarungan legitimasi tersebut pada akhirnya akan terlihat dalam proses verifikasi partai politik oleh KPU. Pihak yang dinyatakan memenuhi ketentuan administrasi dan hukum yang akan diakui dalam tahapan kepemiluan.</span></p> <p class=\"p3\"><span class=\"s2\">“Mana yang diterima oleh KPU RI, itu yang menjadi peserta pemilu dan yang berhak mengelola partai,” katanya.</span></p> <p class=\"p3\"><span class=\"s2\">Irfan menegaskan, jajaran DPC di bawah kepemimpinan Jauhar tidak akan terpengaruh oleh polemik yang berkembang. Ia bahkan menuding persoalan tersebut ditunggangi kepentingan kelompok tertentu.</span></p> <p class=\"p3\"><span class=\"s2\">“Untuk PPP di pusat saat ini tidak ada dualisme, tidak ada dua kantor dan tidak ada dua kepengurusan. Ini hanya kepentingan kelompok dan orang-orang yang merasa sakit hati dan hanya oknum yang menjadikan hal ini sebagai isu politik di media sosial,” pungkasnya. <strong>(RED)</strong></span></p> <p>Artikel <a rel=\"nofollow\" href=\"https://bacaritamalut.com/sk-dpp-ppp-bertabrakan-kubu-jauhar-tolak-penunjukan-bah-udin/\">SK DPP PPP Bertabrakan, Kubu Jauhar Tolak Penunjukan Bah Udin</a> pertama kali tampil pada <a rel=\"nofollow\" href=\"https://bacaritamalut.com\">Bacarita Malut</a>.</p>",
       "date_published": "2026-11-22T23:10:00Z",
-      "image": "https://bacaritamalut.com/wp-content/uploads/2026/11/0C3C982A-C414-4151-8651-B6976F2ACE39-700x400.webp"
+      "authors": [
+        {
+          "name": "Bacarita"
+        }
+      ],
+      "tags": [
+        "Politik",
+        "Bah Udin Soamole",
+        "DPC PPP Sula",
+        "Irfan Leko"
+      ]
     },
     {
-      "id": "https://bacaritamalut.com/dua-kali-menang-muscab-jauhar-kembali-dihadang-keputusan-dpp-ppp/",
+      "id": "https://bacaritamalut.com/?p=4202",
       "url": "https://bacaritamalut.com/dua-kali-menang-muscab-jauhar-kembali-dihadang-keputusan-dpp-ppp/",
       "title": "Dua Kali Menang Muscab, Jauhar Kembali Dihadang Keputusan DPP PPP",
-      "summary": "Politik Dua Kali Menang Muscab, Jauhar Kembali Dihadang Keputusan DPP PPP 22 November 2026",
-      "content_text": "Politik Dua Kali Menang Muscab, Jauhar Kembali Dihadang Keputusan DPP PPP 22 November 2026",
+      "summary": "BACARITAMALUT.COM — Polemik kepengurusan Partai Persatuan Pembangunan (PPP) Kabupaten Kepulauan Sula, Maluku Utara, kembali memanas. Terbitnya Surat Keputusan (SK) DPP PPP yang menunjuk Bah Udin Soamole sebagai Pelaksana Tugas (Plt) Ketua DPC PPP setempat kembali memunculkan tanda tanya atas hasil Musyawarah Cabang (Muscab) yang memenangkan Jauhar Buamona. Penunjukan tersebut tertuang dalam SK DPP PPP Nomor […] Artikel Dua Kali Menang Muscab, Jauhar Kembali Dihadang Keputusan DPP PPP pertama kali tampil pada Bacarita Malut .",
+      "content_html": "<p><strong>BACARITAMALUT.COM —</strong> Polemik kepengurusan Partai Persatuan Pembangunan (PPP) Kabupaten Kepulauan Sula, Maluku Utara, kembali memanas. Terbitnya Surat Keputusan (SK) DPP PPP yang menunjuk Bah Udin Soamole sebagai Pelaksana Tugas (Plt) Ketua DPC PPP setempat kembali memunculkan tanda tanya atas hasil Musyawarah Cabang (Muscab) yang memenangkan Jauhar Buamona.</p> <p>Penunjukan tersebut tertuang dalam SK DPP PPP Nomor 027/SK/DPP/C/XI/2026 tertanggal 17 November 2026. Keputusan itu sekaligus menghidupkan kembali konflik internal yang sebelumnya mencuat akibat perbedaan antara hasil Muscab dan keputusan DPP.</p> <p>Padahal, Jauhar Buamona telah dua kali memenangkan forum Muscab. Pada Muscab V, 9 Desember 2021, ia terpilih secara aklamasi. Namun, DPP PPP saat itu justru menetapkan Bah Udin Soamole sebagai ketua definitif periode 2021–2026.</p> <p>Perselisihan kembali berlanjut pada Muscab VI, 17 April 2026. Jauhar kembali unggul dengan memperoleh tujuh suara PAC dari total 12 suara, sedangkan Bah Udin hanya mengantongi lima suara.</p> <p>Namun, hasil tersebut kembali dihadapkan dengan keputusan DPP yang kini menunjuk Bah Udin sebagai Plt Ketua DPC PPP Kepulauan Sula.</p> <p>Saat ditemui wartawan, Minggu (22/11/2026), Bah Udin membenarkan penunjukan tersebut. Ia menegaskan akan menjalankan mandat partai tanpa mempersoalkan polemik yang berkembang.</p> <p>“Beberapa hari lalu saya dikirim SK dari DPP PPP yang menugaskan saya sebagai Plt Ketua DPC PPP Kabupaten Kepulauan Sula. Sebagai kader, hukumnya wajib bagi saya untuk menerima dan menjalankan tugas serta tanggung jawab sebagaimana yang diamanatkan dalam SK tersebut,” ungkapnya.</p> <p>Ia mengatakan, SK tersebut segera disampaikan kepada Komisi Pemilihan Umum (KPU) dan Pemerintah Kabupaten (Pemkab) Kepulauan Sula sebelum menjalankan agenda organisasi.</p> <p>“Insha Allah, besok baru kami masukkan ke pihak-pihak terkait. Setelah itu, barulah kita melihat langkah dan program apa saja yang akan dilakukan,” ujarnya.</p> <p>Bah Udin menegaskan, penunjukan dirinya merupakan kewenangan DPP dan masa tugas Plt hanya berlaku hingga akhir 2026. Sementara mekanisme penetapan kepengurusan definitif pada 2027 sepenuhnya menunggu keputusan pusat.</p> <p>“Nanti di 2027 baru akan dilakukan, apakah melalui musyawarah ulang atau penunjukan seperti apa, saya juga tidak tahu. Itu menjadi keputusan DPP,” jelasnya.</p> <p>Ia juga mengaku tidak lagi mencampuri urusan internal DPC setelah kalah dalam Muscab sebelumnya. Bahkan, ia menyebut telah menerima hasil pemilihan tanpa melakukan upaya untuk mempersoalkannya.</p> <p>“Sejak Musyawarah Cabang yang lalu, Jauhar terpilih dengan kelebihan sekitar dua suara. Waktu itu saya kalah dan saya juga tidak mau mencampuri lagi urusan DPC PPP Sula. Itu semua urusan mereka,” tuturnya.</p> <p>Di tengah kembali mencuatnya perselisihan, Bah Udin meminta seluruh kader tidak memperkeruh keadaan dan tetap dewasa menyikapi dinamika politik.</p> <p>“Saya mau sampaikan bahwa mari dewasalah dalam berpolitik. Persoalan politik ini tiap detik bisa terjadi perubahan,” tegasnya.</p> <p>Ia secara khusus mengingatkan Jauhar Buamona agar berhati-hati menyikapi perkembangan tersebut, terlebih yang bersangkutan masih menjabat sebagai anggota DPRD.</p> <p>“Terutama kepada Abang Jauhar, lebih berhati-hati karena dia anggota DPRD aktif saat ini. Kalau kemudian seperti apa mereka lanjutkan, silakan. Tetapi jangan sampai keputusan berubah lain. Ini tanggung jawab berat, kita ini orang Sula semua keluarga,” pesannya.</p> <p>Bah Udin kembali menegaskan bahwa dirinya hanya menjalankan keputusan DPP, bukan mengambil keputusan atas kehendak pribadi.</p> <p>“Saya tidak mau bikin hal. Tetapi saya pertegas bahwa ini kewenangan DPP, bukan urusan saya. Silakan saja pihak mana yang mau bicara apa, terserah,” pungkasnya. <strong>(RED)</strong></p> <p>Artikel <a rel=\"nofollow\" href=\"https://bacaritamalut.com/dua-kali-menang-muscab-jauhar-kembali-dihadang-keputusan-dpp-ppp/\">Dua Kali Menang Muscab, Jauhar Kembali Dihadang Keputusan DPP PPP</a> pertama kali tampil pada <a rel=\"nofollow\" href=\"https://bacaritamalut.com\">Bacarita Malut</a>.</p>",
       "date_published": "2026-11-22T05:15:00Z",
-      "image": "https://bacaritamalut.com/wp-content/uploads/2026/11/IMG_20261122_140612-700x400.webp"
+      "authors": [
+        {
+          "name": "Bacarita"
+        }
+      ],
+      "tags": [
+        "Politik",
+        "Kepsul",
+        "Bah Udin Soamole",
+        "DPC PPP Sula"
+      ]
     },
     {
       "id": "https://bacaritamalut.com/sel-sempit-ammar-zoni-terancam-lumpuh-di-nusakambangan/",
@@ -93,8 +203,7 @@
       "title": "Sel Sempit, Ammar Zoni Terancam Lumpuh di Nusakambangan",
       "summary": "Kondisi ruang tahanan di Lembaga Pemasyarakatan (Lapas) Nusakambangan, Cilacap, Jawa Tengah, menjadi kekhawatiran serius bagi keluarga aktor Ammar Zoni. Dengan postur tubuh setinggi 190 sentimeter, Ammar disebut kesulitan beristirahat karena harus menempati sel berukuran 2×4 meter. Keluhan tersebut diungkapkan kuasa hukum keluarga, Jon Matias. Ia menyebut, kondisi ruang tahanan membuat Ammar tidak leluasa meluruskan…",
       "content_text": "Kondisi ruang tahanan di Lembaga Pemasyarakatan (Lapas) Nusakambangan, Cilacap, Jawa Tengah, menjadi kekhawatiran serius bagi keluarga aktor Ammar Zoni. Dengan postur tubuh setinggi 190 sentimeter, Ammar disebut kesulitan beristirahat karena harus menempati sel berukuran 2×4 meter. Keluhan tersebut diungkapkan kuasa hukum keluarga, Jon Matias. Ia menyebut, kondisi ruang tahanan membuat Ammar tidak leluasa meluruskan…",
-      "date_published": "2026-11-21T02:36:00Z",
-      "image": "https://bacaritamalut.com/wp-content/uploads/2026/11/IMG_20261121_112658-700x400.webp"
+      "date_published": "2026-11-21T02:36:00Z"
     },
     {
       "id": "https://bacaritamalut.com/puluhan-kasus-kekerasan-terungkap-akademisi-dukung-larangan-pesta-ronggeng-malam-di-sula/",
@@ -102,8 +211,7 @@
       "title": "Puluhan Kasus Kekerasan Terungkap, Akademisi Dukung Larangan Pesta Ronggeng Malam di Sula",
       "summary": "Hukrim Puluhan Kasus Kekerasan Terungkap, Akademisi Dukung Larangan Pesta Ronggeng Malam di Sula 20 November 2026",
       "content_text": "Hukrim Puluhan Kasus Kekerasan Terungkap, Akademisi Dukung Larangan Pesta Ronggeng Malam di Sula 20 November 2026",
-      "date_published": "2026-11-20T12:39:00Z",
-      "image": "https://bacaritamalut.com/wp-content/uploads/2026/11/Dr.-Sahrul-Takim-700x400.webp"
+      "date_published": "2026-11-20T12:39:00Z"
     },
     {
       "id": "https://bacaritamalut.com/pemkab-sula-pelajari-sistem-keuangan-digital-di-bogor-kkpd-hingga-e-bmd-jadi-sasaran/",
@@ -119,8 +227,7 @@
       "title": "Rotasi Besar-besaran di Polres Sula, Sejumlah Pejabat Berganti Posisi",
       "summary": "Hukrim Rotasi Besar-besaran di Polres Sula, Sejumlah Pejabat Berganti Posisi 18 November 2026",
       "content_text": "Hukrim Rotasi Besar-besaran di Polres Sula, Sejumlah Pejabat Berganti Posisi 18 November 2026",
-      "date_published": "2026-11-18T05:02:00Z",
-      "image": "https://bacaritamalut.com/wp-content/uploads/2026/11/9c6d2998-b8f7-4914-a9d0-35ade3dfefdf-700x400.webp"
+      "date_published": "2026-11-18T05:02:00Z"
     },
     {
       "id": "https://bacaritamalut.com/dprd-sula-bedah-perda-pajak-dan-retribusi-11-opd-dilibatkan/",
@@ -136,8 +243,7 @@
       "title": "Nekat Gelar Pesta Ronggeng Malam di Sula, Tuan Rumah Terancam Diproses Hukum",
       "summary": "Hukrim Nekat Gelar Pesta Ronggeng Malam di Sula, Tuan Rumah Terancam Diproses Hukum 16 November 2026",
       "content_text": "Hukrim Nekat Gelar Pesta Ronggeng Malam di Sula, Tuan Rumah Terancam Diproses Hukum 16 November 2026",
-      "date_published": "2026-11-16T09:46:00Z",
-      "image": "https://bacaritamalut.com/wp-content/uploads/2026/11/IMG-20261116-WA0039-700x400.webp"
+      "date_published": "2026-11-16T09:46:00Z"
     },
     {
       "id": "https://bacaritamalut.com/?p=4179",
@@ -153,8 +259,7 @@
       "title": "Sulit Ditemui, Kaban BKPSDM Sula Terkesan Abaikan Hak Publik",
       "summary": "Pemerintahan Sulit Ditemui, Kaban BKPSDM Sula Terkesan Abaikan Hak Publik 16 November 2026",
       "content_text": "Pemerintahan Sulit Ditemui, Kaban BKPSDM Sula Terkesan Abaikan Hak Publik 16 November 2026",
-      "date_published": "2026-11-16T04:06:00Z",
-      "image": "https://bacaritamalut.com/wp-content/uploads/2026/11/Kantor-BKPSDM-Kabupaten-Kepulauan-Sula-700x400.webp"
+      "date_published": "2026-11-16T04:06:00Z"
     },
     {
       "id": "https://bacaritamalut.com/musda-vi-golkar-sula-fifian-targetkan-8-kursi-dprd-pada-pemilu-mendatang/",
@@ -178,8 +283,7 @@
       "title": "Polisi Tunggu Sikap Keluarga, Penanganan Kematian MU Belum Berlanjut",
       "summary": "Hukrim Polisi Tunggu Sikap Keluarga, Penanganan Kematian MU Belum Berlanjut 12 November 2026",
       "content_text": "Hukrim Polisi Tunggu Sikap Keluarga, Penanganan Kematian MU Belum Berlanjut 12 November 2026",
-      "date_published": "2026-11-12T07:03:00Z",
-      "image": "https://bacaritamalut.com/wp-content/uploads/2026/11/IMG-20261112-WA0012-700x400.webp"
+      "date_published": "2026-11-12T07:03:00Z"
     },
     {
       "id": "https://bacaritamalut.com/karyawan-perusahaan-ditemukan-tewas-tergantung-di-kamar-kos/",
