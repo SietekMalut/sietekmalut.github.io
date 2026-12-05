@@ -241,6 +241,14 @@
       "language": "id",
       "enabled": true,
       "mode": "auto"
+    },
+    {
+      "slug": "radar-malut",
+      "name": "Radar Malut",
+      "url": "radarmalut.com",
+      "language": "id",
+      "enabled": true,
+      "mode": "auto"
     }
   ]
 }

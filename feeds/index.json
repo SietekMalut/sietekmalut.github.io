@@ -1,7 +1,7 @@
 {
   "site": "https://sietekmalut.github.io",
-  "generated": "2026-12-05T05:46:11Z",
-  "count": 30,
+  "generated": "2026-12-05T05:46:53Z",
+  "count": 31,
   "feeds": [
     {
       "slug": "cnn-indonesia",
@@ -539,6 +539,24 @@
       "items": 10,
       "latest": "2026-12-05T03:01:00Z",
       "updated": "2026-12-05T05:46:10Z",
+      "status": "ok",
+      "error": "",
+      "stale": false
+    },
+    {
+      "slug": "radar-malut",
+      "name": "Radar Malut",
+      "title": "Radar Malut",
+      "description": "Bacaan Nyindir",
+      "source_url": "radarmalut.com",
+      "site_url": "https://www.radarmalut.com",
+      "xml_url": "https://sietekmalut.github.io/feeds/radar-malut.xml",
+      "json_url": "https://sietekmalut.github.io/feeds/radar-malut.json",
+      "mode": "discovered-feed",
+      "language": "id",
+      "items": 10,
+      "latest": "2026-12-04T11:48:27Z",
+      "updated": "2026-12-05T05:46:53Z",
       "status": "ok",
       "error": "",
       "stale": false
