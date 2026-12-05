@@ -1,7 +1,7 @@
 {
   "site": "https://sietekmalut.github.io",
-  "generated": "2026-12-05T06:03:38Z",
-  "count": 38,
+  "generated": "2026-12-05T06:07:44Z",
+  "count": 39,
   "feeds": [
     {
       "slug": "cnn-indonesia",
@@ -686,6 +686,24 @@
       "status": "ok",
       "error": "tidak bisa menghubungi https://detik.com: _ssl.c:994: The handshake operation timed out (feed lama dipertahankan)",
       "stale": true
+    },
+    {
+      "slug": "usman-sergi",
+      "name": "Usman Sergi",
+      "title": "Usman Sergi",
+      "description": "Feed RSS untuk Usman Sergi",
+      "source_url": "https://www.facebook.com/usman.sergi.2025/",
+      "site_url": "https://www.facebook.com/usman.sergi.2025",
+      "xml_url": "https://sietekmalut.github.io/feeds/usman-sergi.xml",
+      "json_url": "https://sietekmalut.github.io/feeds/usman-sergi.json",
+      "mode": "rss-bridge",
+      "language": "id",
+      "items": 1,
+      "latest": "2026-12-05T06:07:42Z",
+      "updated": "2026-12-05T06:07:44Z",
+      "status": "ok",
+      "error": "",
+      "stale": false
     }
   ]
 }

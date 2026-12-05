@@ -305,6 +305,14 @@
       "language": "id",
       "enabled": true,
       "mode": "auto"
+    },
+    {
+      "slug": "usman-sergi",
+      "name": "Usman Sergi",
+      "url": "https://www.facebook.com/usman.sergi.2025/",
+      "language": "id",
+      "enabled": true,
+      "mode": "auto"
     }
   ]
 }

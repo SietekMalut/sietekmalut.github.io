@@ -1,0 +1,18 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Usman Sergi",
+  "home_page_url": "https://www.facebook.com/usman.sergi.2025",
+  "feed_url": "https://sietekmalut.github.io/feeds/usman-sergi.json",
+  "description": "Feed RSS untuk Usman Sergi",
+  "language": "id",
+  "items": [
+    {
+      "id": "urn:sha1:ccf51822b3604e5179dae038fdfae4016d67acec",
+      "url": "http://127.0.0.1:8080/?action=display&bridge=FacebookBridge&context=User&u=usman.sergi.2025&format=Atom",
+      "title": "Bridge returned error 0! (20792)",
+      "summary": "Details Type: Exception Code: 0 Message: Unable to find any post in https://www.facebook.com/usman.sergi.2025/ File: \\bridges\\FacebookBridge.php Line: 599 Trace #0 \\index.php(73): RssBridge->main() #1 \\lib\\RssBridge.php(39): RssBridge->{closure}() #2 \\lib\\RssBridge.php(37): BasicAuthMiddleware->__invoke() #3 \\middlewares\\BasicAuthMiddleware.php(13): RssBridge->{closure}() #4 \\lib\\RssBridge.php(37): CacheMiddleware->__invoke() #5 \\middlewares\\CacheMiddleware.php(44): RssBridge->{closure}() #6 \\lib\\RssBridge.php(37): ExceptionMiddleware->__invoke() #7 \\middlewares\\ExceptionMiddleware.php(17): RssBridge->{closure}() #8 \\lib\\RssBridge.php(37): SecurityMiddleware->__invoke() #9 \\middlewares\\SecurityMiddleware.php(19): RssBridge->{closure}() #10 \\lib\\RssBridge.php(37): MaintenanceMiddleware->__i",
+      "content_text": "Details Type: Exception Code: 0 Message: Unable to find any post in https://www.facebook.com/usman.sergi.2025/ File: \\bridges\\FacebookBridge.php Line: 599 Trace #0 \\index.php(73): RssBridge->main() #1 \\lib\\RssBridge.php(39): RssBridge->{closure}() #2 \\lib\\RssBridge.php(37): BasicAuthMiddleware->__invoke() #3 \\middlewares\\BasicAuthMiddleware.php(13): RssBridge->{closure}() #4 \\lib\\RssBridge.php(37): CacheMiddleware->__invoke() #5 \\middlewares\\CacheMiddleware.php(44): RssBridge->{closure}() #6 \\lib\\RssBridge.php(37): ExceptionMiddleware->__invoke() #7 \\middlewares\\ExceptionMiddleware.php(17): RssBridge->{closure}() #8 \\lib\\RssBridge.php(37): SecurityMiddleware->__invoke() #9 \\middlewares\\SecurityMiddleware.php(19): RssBridge->{closure}() #10 \\lib\\RssBridge.php(37): MaintenanceMiddleware->__i",
+      "date_published": "2026-12-05T06:07:42Z"
+    }
+  ]
+}

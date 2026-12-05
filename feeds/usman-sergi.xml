@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Usman Sergi</title>
+    <link>https://www.facebook.com/usman.sergi.2025/</link>
+    <description>Feed untuk https://www.facebook.com/usman.sergi.2025/</description>
+    <language>id</language>
+    <lastBuildDate>Sat, 05 Dec 2026 06:07:42 +0000</lastBuildDate>
+    <generator>RSS Feed Desktop</generator>
+    <atom:link href="https://sietekmalut.github.io/feeds/usman-sergi.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Bridge returned error 0! (20792)</title>
+      <link>http://127.0.0.1:8080/?action=display&amp;bridge=FacebookBridge&amp;context=User&amp;u=usman.sergi.2025&amp;format=Atom</link>
+      <guid isPermaLink="true">urn:sha1:ccf51822b3604e5179dae038fdfae4016d67acec</guid>
+      <description>Details Type: Exception Code: 0 Message: Unable to find any post in https://www.facebook.com/usman.sergi.2025/ File: \bridges\FacebookBridge.php Line: 599 Trace #0 \index.php(73): RssBridge-&gt;main() #1 \lib\RssBridge.php(39): RssBridge-&gt;{closure}() #2 \lib\RssBridge.php(37): BasicAuthMiddleware-&gt;__invoke() #3 \middlewares\BasicAuthMiddleware.php(13): RssBridge-&gt;{closure}() #4 \lib\RssBridge.php(37): CacheMiddleware-&gt;__invoke() #5 \middlewares\CacheMiddleware.php(44): RssBridge-&gt;{closure}() #6 \lib\RssBridge.php(37): ExceptionMiddleware-&gt;__invoke() #7 \middlewares\ExceptionMiddleware.php(17): RssBridge-&gt;{closure}() #8 \lib\RssBridge.php(37): SecurityMiddleware-&gt;__invoke() #9 \middlewares\SecurityMiddleware.php(19): RssBridge-&gt;{closure}() #10 \lib\RssBridge.php(37): MaintenanceMiddleware-&gt;__i</description>
+      <pubDate>Sat, 05 Dec 2026 06:07:42 +0000</pubDate>
+    </item>
+  </channel>
+</rss>
