@@ -233,6 +233,14 @@
       "language": "id",
       "enabled": true,
       "mode": "auto"
+    },
+    {
+      "slug": "tivanusantara-com",
+      "name": "tivanusantara.com",
+      "url": "tivanusantara.com",
+      "language": "id",
+      "enabled": true,
+      "mode": "auto"
     }
   ]
 }

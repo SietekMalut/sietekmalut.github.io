@@ -1,7 +1,7 @@
 {
   "site": "https://sietekmalut.github.io",
-  "generated": "2026-12-05T05:45:05Z",
-  "count": 29,
+  "generated": "2026-12-05T05:45:53Z",
+  "count": 30,
   "feeds": [
     {
       "slug": "cnn-indonesia",
@@ -521,6 +521,24 @@
       "items": 10,
       "latest": "2026-12-05T05:09:00Z",
       "updated": "2026-12-05T05:45:05Z",
+      "status": "ok",
+      "error": "",
+      "stale": false
+    },
+    {
+      "slug": "tivanusantara-com",
+      "name": "tivanusantara.com",
+      "title": "tivanusantara.com",
+      "description": "Berita Nusantara",
+      "source_url": "tivanusantara.com",
+      "site_url": "https://www.tivanusantara.com",
+      "xml_url": "https://sietekmalut.github.io/feeds/tivanusantara-com.xml",
+      "json_url": "https://sietekmalut.github.io/feeds/tivanusantara-com.json",
+      "mode": "discovered-feed",
+      "language": "id",
+      "items": 10,
+      "latest": "2026-12-05T03:01:31Z",
+      "updated": "2026-12-05T05:45:53Z",
       "status": "ok",
       "error": "",
       "stale": false

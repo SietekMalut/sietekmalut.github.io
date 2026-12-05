@@ -33,5 +33,6 @@
     <outline type="rss" text="Halmahera Raya" title="Halmahera Raya" xmlUrl="https://sietekmalut.github.io/feeds/halmahera-raya.xml" htmlUrl="https://halmaheraraya.id"/>
     <outline type="rss" text="Satu Klik" title="Satu Klik" xmlUrl="https://sietekmalut.github.io/feeds/satu-klik.xml" htmlUrl="https://satukliik.com"/>
     <outline type="rss" text="kierahapost.com" title="kierahapost.com" xmlUrl="https://sietekmalut.github.io/feeds/kierahapost-com.xml" htmlUrl="https://www.kierahapost.com"/>
+    <outline type="rss" text="tivanusantara.com" title="tivanusantara.com" xmlUrl="https://sietekmalut.github.io/feeds/tivanusantara-com.xml" htmlUrl="https://www.tivanusantara.com"/>
   </body>
 </opml>
