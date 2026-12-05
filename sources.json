@@ -76,10 +76,11 @@
     },
     {
       "slug": "indotimur",
-      "name": "Indo Timur",
-      "url": "https://indotimur.com/",
+      "name": "Indotimur",
+      "url": "indotimur.com",
       "language": "id",
-      "enabled": true
+      "enabled": true,
+      "mode": "auto"
     },
     {
       "slug": "suara-com",

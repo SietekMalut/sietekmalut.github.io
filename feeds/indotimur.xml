@@ -1,124 +1,223 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>Indotimur - Inspirasi Baru Untuk Indonesia</title>
+    <title>Indotimur</title>
     <link>https://indotimur.com</link>
     <description>Indotimur - Inspirasi Baru Untuk Indonesia</description>
     <language>id</language>
-    <lastBuildDate>Sat, 05 Dec 2026 05:43:58 GMT</lastBuildDate>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-    <ttl>30</ttl>
-    <generator>SietekMalut RSS Feed Generator</generator>
-    <atom:link href="https://sietekmalut.github.io/feeds/indotimur.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Sat, 05 Dec 2026 05:44:43 +0000</lastBuildDate>
+    <generator>RSS Feed Desktop</generator>
+    <atom:link href="https://sietekmalut.github.io/feeds/indotimur.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>BPIP Gelar Pembinaan Ideologi Pancasila di Halsel</title>
       <link>https://indotimur.com/halsel/bpip-gelar-pembinaan-ideologi-pancasila-di-halsel</link>
-      <guid isPermaLink="false">https://indotimur.com/halsel/bpip-gelar-pembinaan-ideologi-pancasila-di-halsel</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Halsel BPIP Gelar Pembinaan Ideologi Pancasila di Halsel 05 Desember 2026</description>
-      <enclosure url="https://indotimur.com/images/2026/12/preview_xgw7gsc_bxn0gbsg.jpg" type="image/jpeg" length="0"/>
+      <guid isPermaLink="true">https://indotimur.com/halsel/bpip-gelar-pembinaan-ideologi-pancasila-di-halsel</guid>
+      <description>BERITA TERKINI HALSEL, OT - Badan Pembinaan Ideologi Pancasila Repubkik Indonesia (BPIP RI) menggelar kegiatan sosialisasi dan Pembinaan Ideologi Pancasila bagi masyarakat Kabupaten Halmahera Selatan, Provinsi Maluku Utara, Sabtu/5/12/2026) ternate-andalan Pemkot Ternate Bidik Status Geopark Nasiona</description>
+      <pubDate>Sat, 05 Dec 2026 05:44:43 +0000</pubDate>
+      <enclosure url="https://indotimur.com/images/2026/12/preview_xgw7gsc_bxn0gbsg.jpg" type="image/jpeg" />
     </item>
     <item>
-      <title>Peringati HKG PKK, Rifa'at Tekankan Pentingnya Sinergi PKK dengan OPD</title>
-      <link>https://indotimur.com/halsel/peringati-hkg-pkk-rifaat-tekankan-pentingnya-sinergi-pkk-dengan-opd</link>
-      <guid isPermaLink="false">https://indotimur.com/halsel/peringati-hkg-pkk-rifaat-tekankan-pentingnya-sinergi-pkk-dengan-opd</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Halsel Peringati HKG PKK, Rifa'at Tekankan Pentingnya Sinergi PKK dengan OPD 03 Desember 2026</description>
-      <enclosure url="https://indotimur.com/images/2026/12/preview_hqmcjyd7_7mzpn5ld.jpeg" type="image/jpeg" length="0"/>
+      <title>RISALAH DPRD KOTA TERNATE</title>
+      <link>https://indotimur.com/risalah-dprd-ternate</link>
+      <guid isPermaLink="true">https://indotimur.com/risalah-dprd-ternate</guid>
+      <description>RISALAH DPRD KOTA TERNATE</description>
+      <pubDate>Sat, 05 Dec 2026 05:44:43 +0000</pubDate>
     </item>
     <item>
-      <title>Hina Profesi Wartawan, Politisi Gerindra Halsel Didemo</title>
-      <link>https://indotimur.com/halsel/hina-profesi-wartawan-politisi-gerindra-halsel-didemo</link>
-      <guid isPermaLink="false">https://indotimur.com/halsel/hina-profesi-wartawan-politisi-gerindra-halsel-didemo</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Halsel Hina Profesi Wartawan, Politisi Gerindra Halsel Didemo 03 Desember 2026</description>
-      <enclosure url="https://indotimur.com/images/2026/12/preview_quw1s4v_ny1yjbde.jpg" type="image/jpeg" length="0"/>
+      <title>3.502 PPPK Paruh Waktu di Ternate Resmi Perpanjang Kontrak Kerja</title>
+      <link>https://indotimur.com/ternate-andalan/3502-pppk-paruh-waktu-di-ternate-resmi-perpanjangan-kontrak-kerja</link>
+      <guid isPermaLink="true">https://indotimur.com/ternate-andalan/3502-pppk-paruh-waktu-di-ternate-resmi-perpanjangan-kontrak-kerja</guid>
+      <description>3.502 PPPK Paruh Waktu di Ternate Resmi Perpanjang Kontrak Kerja</description>
+      <pubDate>Sat, 05 Dec 2026 05:44:43 +0000</pubDate>
     </item>
     <item>
-      <title>Sambut HAKORDIA 2026, Pemkot Ternate dan Setwan Malut Matangkan Sosialisasi Integrasi Pokir DPRD</title>
-      <link>https://indotimur.com/ternate/sambut-hakordia-2026-pemkot-ternate-dan-setwan-malut-matangkan-sosialisasi-integrasi-pokir-dprd</link>
-      <guid isPermaLink="false">https://indotimur.com/ternate/sambut-hakordia-2026-pemkot-ternate-dan-setwan-malut-matangkan-sosialisasi-integrasi-pokir-dprd</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Ternate Sambut HAKORDIA 2026, Pemkot Ternate dan Setwan Malut Matangkan Sosialisasi Integrasi Pokir DPRD 01 Desember 2026</description>
-      <enclosure url="https://indotimur.com/images/2026/12/preview_rec7w7qo_g0su5vod.jpeg" type="image/jpeg" length="0"/>
+      <title>Fiskal Terbatas Tak Halangi Pemkot Ternate Lindungi Pekerja Rentan pada 2027</title>
+      <link>https://indotimur.com/ternate-andalan/fiskal-terbatas-tak-halangi-pemkot-ternate-lindungi-pekerja-rentan-pada-2027</link>
+      <guid isPermaLink="true">https://indotimur.com/ternate-andalan/fiskal-terbatas-tak-halangi-pemkot-ternate-lindungi-pekerja-rentan-pada-2027</guid>
+      <description>Fiskal Terbatas Tak Halangi Pemkot Ternate Lindungi Pekerja Rentan pada 2027</description>
+      <pubDate>Sat, 05 Dec 2026 05:44:43 +0000</pubDate>
     </item>
     <item>
-      <title>Gerakan Indonesia Aktif, Kormi Halbar Sukses Launching Car Free Day dengan ''Gergaji''</title>
-      <link>https://indotimur.com/halbar/gerakan-indonesia-aktif-kormi-halbar-sukses-launching-car-free-day-dengan-gergaji</link>
-      <guid isPermaLink="false">https://indotimur.com/halbar/gerakan-indonesia-aktif-kormi-halbar-sukses-launching-car-free-day-dengan-gergaji</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Halbar Gerakan Indonesia Aktif, Kormi Halbar Sukses Launching Car Free Day dengan ''Gergaji'' 28 November 2026</description>
-      <enclosure url="https://indotimur.com/images/2026/11/preview_q6ae1kmk_bmdeqxxe.jpg" type="image/jpeg" length="0"/>
+      <title>Pimpin Konsolidasi JKPI Bersama Menteri Kebudayaan, Wali Kota Ternate Dorong Undang Dirjen UNESCO untuk Kongres 2027</title>
+      <link>https://indotimur.com/ternate-andalan/pimpin-konsolidasi-jkpi-bersama-menteri-kebudayaan-wali-kota-ternate-dorong-undang-dirjen-unesco-untuk-kongres-2027</link>
+      <guid isPermaLink="true">https://indotimur.com/ternate-andalan/pimpin-konsolidasi-jkpi-bersama-menteri-kebudayaan-wali-kota-ternate-dorong-undang-dirjen-unesco-untuk-kongres-2027</guid>
+      <description>Pimpin Konsolidasi JKPI Bersama Menteri Kebudayaan, Wali Kota Ternate Dorong Undang Dirjen UNESCO untuk Kongres 2027</description>
+      <pubDate>Sat, 05 Dec 2026 05:44:43 +0000</pubDate>
     </item>
     <item>
-      <title>Proses Penyelesaian Forkompimda Silaturahmi ke Gamsungi, Pekan Depan di Tosoa</title>
-      <link>https://indotimur.com/halbar/proses-penyelesaian-forkompimda-silaturahmi-ke-gamsungi-pekan-depan-di-tosoa</link>
-      <guid isPermaLink="false">https://indotimur.com/halbar/proses-penyelesaian-forkompimda-silaturahmi-ke-gamsungi-pekan-depan-di-tosoa</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Halbar Proses Penyelesaian Forkompimda Silaturahmi ke Gamsungi, Pekan Depan di Tosoa 28 November 2026</description>
+      <title>Pemkot Ternate Matangkan Rencana APBD 2027</title>
+      <link>https://indotimur.com/bappelitbangda/pemkot-ternate-matangkan-rencana-apbd-2027</link>
+      <guid isPermaLink="true">https://indotimur.com/bappelitbangda/pemkot-ternate-matangkan-rencana-apbd-2027</guid>
+      <description>Pemkot Ternate Matangkan Rencana APBD 2027</description>
+      <pubDate>Sat, 05 Dec 2026 05:44:43 +0000</pubDate>
     </item>
     <item>
-      <title>Dishub Ternate Warning Sopir Truk Parkir Sembarangan, Ini Titik Rawan yang Bakal Dirazia</title>
-      <link>https://indotimur.com/ternate/dishub-ternate-warning-sopir-truk-parkir-sembarangan-ini-titik-rawan-yang-bakal-dirazia</link>
-      <guid isPermaLink="false">https://indotimur.com/ternate/dishub-ternate-warning-sopir-truk-parkir-sembarangan-ini-titik-rawan-yang-bakal-dirazia</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Ternate Dishub Ternate Warning Sopir Truk Parkir Sembarangan, Ini Titik Rawan yang Bakal Dirazia 25 November 2026</description>
+      <title>Hampir 1000 Pelari Meriahkan Fort to Fort Fun Run Rakernas JKPI di Ternate</title>
+      <link>https://indotimur.com/ayo-ternate/hampir-1000-pelari-meriahkan-fort-to-fort-fun-run-rakernas-jkpi-di-ternate</link>
+      <guid isPermaLink="true">https://indotimur.com/ayo-ternate/hampir-1000-pelari-meriahkan-fort-to-fort-fun-run-rakernas-jkpi-di-ternate</guid>
+      <description>Hampir 1000 Pelari Meriahkan Fort to Fort Fun Run Rakernas JKPI di Ternate</description>
+      <pubDate>Sat, 05 Dec 2026 05:44:43 +0000</pubDate>
     </item>
     <item>
-      <title>BPK Rampungkan Pemeriksaan Kinerja Perumda Ake Gaale Ternate, Tekankan Efisiensi dan Kualitas Air</title>
-      <link>https://indotimur.com/ternate/bpk-rampungkan-pemeriksaan-kinerja-perumda-ake-gaale-ternate-tekankan-efisiensi-dan-kualitas-air</link>
-      <guid isPermaLink="false">https://indotimur.com/ternate/bpk-rampungkan-pemeriksaan-kinerja-perumda-ake-gaale-ternate-tekankan-efisiensi-dan-kualitas-air</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Ternate BPK Rampungkan Pemeriksaan Kinerja Perumda Ake Gaale Ternate, Tekankan Efisiensi dan Kualitas Air 23 November 2026</description>
+      <title>Rakernas JKPI Hampir Tuntas, UMKM Ternate Panen Cuan</title>
+      <link>https://indotimur.com/ayo-ternate/rakernas-jkpi-hampir-tuntas-umkm-ternate-panen-cuan</link>
+      <guid isPermaLink="true">https://indotimur.com/ayo-ternate/rakernas-jkpi-hampir-tuntas-umkm-ternate-panen-cuan</guid>
+      <description>Rakernas JKPI Hampir Tuntas, UMKM Ternate Panen Cuan</description>
+      <pubDate>Sat, 05 Dec 2026 05:44:43 +0000</pubDate>
     </item>
     <item>
-      <title>Timsel Umumkan 10 Nama Calon Pimpinan Baznas Kota Ternate</title>
-      <link>https://indotimur.com/ternate/timsel-umumkan-10-nama-calon-pimpinan-baznas-kota-ternate</link>
-      <guid isPermaLink="false">https://indotimur.com/ternate/timsel-umumkan-10-nama-calon-pimpinan-baznas-kota-ternate</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Ternate Timsel Umumkan 10 Nama Calon Pimpinan Baznas Kota Ternate 23 November 2026</description>
+      <title>Menangis Histeris di Lumbung Padi</title>
+      <link>https://indotimur.com/sekadau/menangis-histeris-di-lumbung-padi</link>
+      <guid isPermaLink="true">https://indotimur.com/sekadau/menangis-histeris-di-lumbung-padi</guid>
+      <description>Menangis Histeris di Lumbung Padi</description>
+      <pubDate>Sat, 05 Dec 2026 05:44:43 +0000</pubDate>
     </item>
     <item>
-      <title>Halsel Raih Dua Penghargaan di Smart Citi Forum 2026</title>
-      <link>https://indotimur.com/halsel/halsel-raih-dua-penghargaan-di-smart-citi-forum-2026</link>
-      <guid isPermaLink="false">https://indotimur.com/halsel/halsel-raih-dua-penghargaan-di-smart-citi-forum-2026</guid>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Halsel Halsel Raih Dua Penghargaan di Smart Citi Forum 2026 21 November 2026</description>
+      <title>Pemkot Ternate Bidik Status Geopark Nasional pada Juni 2027</title>
+      <link>https://indotimur.com/ternate-andalan/pemkot-ternate-bidik-status-geopark-nasional-pada-juni-2027</link>
+      <guid isPermaLink="true">https://indotimur.com/ternate-andalan/pemkot-ternate-bidik-status-geopark-nasional-pada-juni-2027</guid>
+      <description>Pemkot Ternate Bidik Status Geopark Nasional pada Juni 2027</description>
+      <pubDate>Sat, 05 Dec 2026 05:44:43 +0000</pubDate>
     </item>
     <item>
-      <title>Tak Ingin Masuk ''Jurang'' Fraksi Gabungan DPRD Halbar Tolak Anggaran Lanjutan Proyek RSP Soana Masungi</title>
-      <link>https://indotimur.com/halbar/tak-ingin-masuk-jurang-fraksi-gabungan-dprd-halbar-tolak-anggaran-lanjutan-proyek-rsp-soana-masungi</link>
-      <guid isPermaLink="false">https://indotimur.com/halbar/tak-ingin-masuk-jurang-fraksi-gabungan-dprd-halbar-tolak-anggaran-lanjutan-proyek-rsp-soana-masungi</guid>
-      <pubDate>Sat, 14 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Halbar Tak Ingin Masuk ''Jurang'' Fraksi Gabungan DPRD Halbar Tolak Anggaran Lanjutan Proyek RSP Soana Masungi 14 November 2026</description>
+      <title>Pemkot Ternate All Out Sukseskan Puncak Hakordia 2026</title>
+      <link>https://indotimur.com/ternate-andalan/pemkot-ternate-all-out-sukseskan-puncak-hakordia-2026</link>
+      <guid isPermaLink="true">https://indotimur.com/ternate-andalan/pemkot-ternate-all-out-sukseskan-puncak-hakordia-2026</guid>
+      <description>Pemkot Ternate All Out Sukseskan Puncak Hakordia 2026</description>
+      <pubDate>Sat, 05 Dec 2026 05:44:43 +0000</pubDate>
     </item>
     <item>
-      <title>Ternate Krisis Listrik, Warga Pertanyakan Inkonsistensi Jadwal Pemadaman</title>
-      <link>https://indotimur.com/ternate/ternate-krisis-listrik-warga-pertanyakan-inkonsistensi-jadwal-pemadaman</link>
-      <guid isPermaLink="false">https://indotimur.com/ternate/ternate-krisis-listrik-warga-pertanyakan-inkonsistensi-jadwal-pemadaman</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Ternate Ternate Krisis Listrik, Warga Pertanyakan Inkonsistensi Jadwal Pemadaman 11 November 2026</description>
+      <title>Anggaran Kas, Kunci Kedai Kopi di Coffee Street Ternate Bertahan</title>
+      <link>https://indotimur.com/opini/anggaran-kas-kunci-kedai-kopi-di-coffee-street-ternate-bertahan</link>
+      <guid isPermaLink="true">https://indotimur.com/opini/anggaran-kas-kunci-kedai-kopi-di-coffee-street-ternate-bertahan</guid>
+      <description>Anggaran Kas, Kunci Kedai Kopi di Coffee Street Ternate Bertahan</description>
+      <pubDate>Sat, 05 Dec 2026 05:44:43 +0000</pubDate>
     </item>
     <item>
-      <title>Timsel Umumkan 15 Nama Calon Pimpinan Baznas Ternate Yang Lolos Tes Kompetensi</title>
-      <link>https://indotimur.com/ternate/timsel-umumkan-15-nama-calon-pimpinan-baznas-ternate-yang-lolos-tes-kompetensi</link>
-      <guid isPermaLink="false">https://indotimur.com/ternate/timsel-umumkan-15-nama-calon-pimpinan-baznas-ternate-yang-lolos-tes-kompetensi</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Ternate Timsel Umumkan 15 Nama Calon Pimpinan Baznas Ternate Yang Lolos Tes Kompetensi 10 November 2026</description>
+      <title>Inflasi Ternate Capai 5,01 Persen, Wali Kota Dorong Eksekusi Nyata Jelang Nataru</title>
+      <link>https://indotimur.com/ternate-andalan/inflasi-ternate-capai-501-persen-wali-kota-dorong-eksekusi-nyata-jelang-nataru</link>
+      <guid isPermaLink="true">https://indotimur.com/ternate-andalan/inflasi-ternate-capai-501-persen-wali-kota-dorong-eksekusi-nyata-jelang-nataru</guid>
+      <description>Inflasi Ternate Capai 5,01 Persen, Wali Kota Dorong Eksekusi Nyata Jelang Nataru</description>
+      <pubDate>Sat, 05 Dec 2026 05:44:43 +0000</pubDate>
     </item>
     <item>
-      <title>Proyek Ruang Tunggu Pelabuhan Jailolo On-Progress, PPK Pastikan Penyedia Bertanggung Jawab</title>
-      <link>https://indotimur.com/halbar/proyek-ruang-tunggu-pelabuhan-jailolo-on-progress-ppk-pastikan-penyedia-bertanggung-jawab</link>
-      <guid isPermaLink="false">https://indotimur.com/halbar/proyek-ruang-tunggu-pelabuhan-jailolo-on-progress-ppk-pastikan-penyedia-bertanggung-jawab</guid>
-      <pubDate>Sun, 08 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Halbar Proyek Ruang Tunggu Pelabuhan Jailolo On-Progress, PPK Pastikan Penyedia Bertanggung Jawab 08 November 2026</description>
+      <title>Pemkot Ternate Resmi Cabut Status Darurat Karhutla TPA Buku Deru-Deru Takome</title>
+      <link>https://indotimur.com/nasional/pemkot-ternate-resmi-cabut-status-darurat-karhutla-tpa-buku-deru-deru-takome</link>
+      <guid isPermaLink="true">https://indotimur.com/nasional/pemkot-ternate-resmi-cabut-status-darurat-karhutla-tpa-buku-deru-deru-takome</guid>
+      <description>Pemkot Ternate Resmi Cabut Status Darurat Karhutla TPA Buku Deru-Deru Takome</description>
+      <pubDate>Sat, 05 Dec 2026 05:44:43 +0000</pubDate>
     </item>
     <item>
-      <title>Sekda Halbar Sebut Edi Keliru Pahami Aturan Birokasi dan Asal Bicara di Rapat Anggaran</title>
-      <link>https://indotimur.com/halbar/sekda-halbar-sebut-edi-keliru-pahami-aturan-birokasi-dan-asal-bicara-di-rapat-anggaran</link>
-      <guid isPermaLink="false">https://indotimur.com/halbar/sekda-halbar-sebut-edi-keliru-pahami-aturan-birokasi-dan-asal-bicara-di-rapat-anggaran</guid>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Halbar Sekda Halbar Sebut Edi Keliru Pahami Aturan Birokasi dan Asal Bicara di Rapat Anggaran 05 November 2026</description>
+      <title>Pasar Dufa-Dufa Ternate Raih Juara I Regional Timur Lomba Pasar Pangan Aman BPOM RI 2026</title>
+      <link>https://indotimur.com/nasional/pasar-dufa-dufa-ternate-raih-juara-i-regional-timur-lomba-pasar-pangan-aman-bpom-ri-2026</link>
+      <guid isPermaLink="true">https://indotimur.com/nasional/pasar-dufa-dufa-ternate-raih-juara-i-regional-timur-lomba-pasar-pangan-aman-bpom-ri-2026</guid>
+      <description>Pasar Dufa-Dufa Ternate Raih Juara I Regional Timur Lomba Pasar Pangan Aman BPOM RI 2026</description>
+      <pubDate>Sat, 05 Dec 2026 05:44:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>Kiriman Asap dari Papua Perburuk Kualitas Udara di Maluku Utara</title>
+      <link>https://indotimur.com/nasional/kiriman-asap-dari-papua-perburuk-kualitas-udara-di-maluku-utara</link>
+      <guid isPermaLink="true">https://indotimur.com/nasional/kiriman-asap-dari-papua-perburuk-kualitas-udara-di-maluku-utara</guid>
+      <description>Kiriman Asap dari Papua Perburuk Kualitas Udara di Maluku Utara</description>
+      <pubDate>Sat, 05 Dec 2026 05:44:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>Sekda Ternate Pastikan Gaji PPPK Paruh Waktu Aman Hingga Akhir Tahun</title>
+      <link>https://indotimur.com/nasional/sekda-ternate-pastikan-gaji-pppk-paruh-waktu-aman-hingga-akhir-tahun</link>
+      <guid isPermaLink="true">https://indotimur.com/nasional/sekda-ternate-pastikan-gaji-pppk-paruh-waktu-aman-hingga-akhir-tahun</guid>
+      <description>Sekda Ternate Pastikan Gaji PPPK Paruh Waktu Aman Hingga Akhir Tahun</description>
+      <pubDate>Sat, 05 Dec 2026 05:44:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>IWIP Memasuki Babak Baru Hilirisasi Nikel, Presiden RI Luncurkan 11 Proyek dan Lepas Ekspor Perdana Baterai EV</title>
+      <link>https://indotimur.com/nasional/iwip-memasuki-babak-baru-hilirisasi-nikel-presiden-ri-luncurkan-11-proyek-dan-lepas-ekspor-perdana-baterai-ev</link>
+      <guid isPermaLink="true">https://indotimur.com/nasional/iwip-memasuki-babak-baru-hilirisasi-nikel-presiden-ri-luncurkan-11-proyek-dan-lepas-ekspor-perdana-baterai-ev</guid>
+      <description>IWIP Memasuki Babak Baru Hilirisasi Nikel, Presiden RI Luncurkan 11 Proyek dan Lepas Ekspor Perdana Baterai EV</description>
+      <pubDate>Sat, 05 Dec 2026 05:44:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ternate Tetapkan Tanggap Darurat Karhutla Selama 14 Hari</title>
+      <link>https://indotimur.com/nasional/ternate-tetapkan-tanggap-darurat-karhutla-selama-14-hari</link>
+      <guid isPermaLink="true">https://indotimur.com/nasional/ternate-tetapkan-tanggap-darurat-karhutla-selama-14-hari</guid>
+      <description>Ternate Tetapkan Tanggap Darurat Karhutla Selama 14 Hari</description>
+      <pubDate>Sat, 05 Dec 2026 05:44:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>Sekda Rizal Marsaoly Tegaskan Pentingnya Partisipasi Masyarakat Jaga Ruang Kota</title>
+      <link>https://indotimur.com/nasional/sekda-rizal-marsaoly-tegaskan-pentingnya-partisipasi-masyarakat-jaga-ruang-kota</link>
+      <guid isPermaLink="true">https://indotimur.com/nasional/sekda-rizal-marsaoly-tegaskan-pentingnya-partisipasi-masyarakat-jaga-ruang-kota</guid>
+      <description>Sekda Rizal Marsaoly Tegaskan Pentingnya Partisipasi Masyarakat Jaga Ruang Kota</description>
+      <pubDate>Sat, 05 Dec 2026 05:44:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>Kabut Asap Menebal, DPRD Sekadau Imbau Warga Pakai Masker</title>
+      <link>https://indotimur.com/nasional/kabut-asap-menebal-dprd-sekadau-imbau-warga-pakai-masker</link>
+      <guid isPermaLink="true">https://indotimur.com/nasional/kabut-asap-menebal-dprd-sekadau-imbau-warga-pakai-masker</guid>
+      <description>Kabut Asap Menebal, DPRD Sekadau Imbau Warga Pakai Masker</description>
+      <pubDate>Sat, 05 Dec 2026 05:44:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>Dari Rumah Terendam Banjir Menuju Hunian Layak, NHM Peduli Wujudkan Harapan Ibu Herliasta di Malifut</title>
+      <link>https://indotimur.com/nusantara/dari-rumah-terendam-banjir-menuju-hunian-layak-nhm-peduli-wujudkan-harapan-ibu-herliasta-di-malifut</link>
+      <guid isPermaLink="true">https://indotimur.com/nusantara/dari-rumah-terendam-banjir-menuju-hunian-layak-nhm-peduli-wujudkan-harapan-ibu-herliasta-di-malifut</guid>
+      <description>Dari Rumah Terendam Banjir Menuju Hunian Layak, NHM Peduli Wujudkan Harapan Ibu Herliasta di Malifut</description>
+      <pubDate>Sat, 05 Dec 2026 05:44:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>OJK Malut Bagikan Resep Keuangan 10-20-30-40 Persen, Masyarakat Diajak Disiplin Mengelola Penghasilan</title>
+      <link>https://indotimur.com/nusantara/ojk-malut-bagikan-resep-keuangan-10-20-30-40-persen-masyarakat-diajak-disiplin-mengelola-penghasilan</link>
+      <guid isPermaLink="true">https://indotimur.com/nusantara/ojk-malut-bagikan-resep-keuangan-10-20-30-40-persen-masyarakat-diajak-disiplin-mengelola-penghasilan</guid>
+      <description>OJK Malut Bagikan Resep Keuangan 10-20-30-40 Persen, Masyarakat Diajak Disiplin Mengelola Penghasilan</description>
+      <pubDate>Sat, 05 Dec 2026 05:44:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>Bantuan Harita Group Untuk Pemkot Ternate, Diterima Sekda Rizal</title>
+      <link>https://indotimur.com/nusantara/sekda-ternate-terima-bantuan-satu-unit-truk-pengangkut-sampah-dari-harita</link>
+      <guid isPermaLink="true">https://indotimur.com/nusantara/sekda-ternate-terima-bantuan-satu-unit-truk-pengangkut-sampah-dari-harita</guid>
+      <description>Bantuan Harita Group Untuk Pemkot Ternate, Diterima Sekda Rizal</description>
+      <pubDate>Sat, 05 Dec 2026 05:44:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>OJK Ajak Media Kawal Pertumbuhan Ekonomi Malut Dan Tingkatkan Kewaspadaan Terhadap Kejahatan Keuangan</title>
+      <link>https://indotimur.com/nusantara/ojk-ajak-media-kawal-pertumbuhan-ekonomi-malut-dan-tingkatkan-kewaspadaan-terhadap-kejahatan-keuangan</link>
+      <guid isPermaLink="true">https://indotimur.com/nusantara/ojk-ajak-media-kawal-pertumbuhan-ekonomi-malut-dan-tingkatkan-kewaspadaan-terhadap-kejahatan-keuangan</guid>
+      <description>OJK Ajak Media Kawal Pertumbuhan Ekonomi Malut Dan Tingkatkan Kewaspadaan Terhadap Kejahatan Keuangan</description>
+      <pubDate>Sat, 05 Dec 2026 05:44:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>IWIP Paparkan Upaya Transformasi Industri Hijau dalam Forum Global UNIDO Circular Economy and Green Industry Week</title>
+      <link>https://indotimur.com/nusantara/iwip-paparkan-upaya-transformasi-industri-hijau-dalam-forum-global-unido-circular-economy-and-green-industry-week</link>
+      <guid isPermaLink="true">https://indotimur.com/nusantara/iwip-paparkan-upaya-transformasi-industri-hijau-dalam-forum-global-unido-circular-economy-and-green-industry-week</guid>
+      <description>IWIP Paparkan Upaya Transformasi Industri Hijau dalam Forum Global UNIDO Circular Economy and Green Industry Week</description>
+      <pubDate>Sat, 05 Dec 2026 05:44:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>NHM Dukung Penguatan Profesi Pertambangan Maluku Utara Melalui Forum KTT dan PJO</title>
+      <link>https://indotimur.com/nusantara/nhm-dukung-penguatan-profesi-pertambangan-maluku-utara-melalui-forum-ktt-dan-pjo</link>
+      <guid isPermaLink="true">https://indotimur.com/nusantara/nhm-dukung-penguatan-profesi-pertambangan-maluku-utara-melalui-forum-ktt-dan-pjo</guid>
+      <description>NHM Dukung Penguatan Profesi Pertambangan Maluku Utara Melalui Forum KTT dan PJO</description>
+      <pubDate>Sat, 05 Dec 2026 05:44:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>Sekda Buka Musrenbang Kecamatan Ternate Selatan Tahun 2024</title>
+      <link>https://indotimur.com/video/sekda-buka-musrenbang-kecamatan-ternate-selatan-tahun-2024</link>
+      <guid isPermaLink="true">https://indotimur.com/video/sekda-buka-musrenbang-kecamatan-ternate-selatan-tahun-2024</guid>
+      <description>Sekda Buka Musrenbang Kecamatan Ternate Selatan Tahun 2024</description>
+      <pubDate>Sat, 05 Dec 2026 05:44:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>Sekda Ternate Buka Musrembang Kecamatan Pulau Moti Tahun 2024</title>
+      <link>https://indotimur.com/video/sekda-ternate-buka-musrembang-kecamatan-pulau-moti-tahun-2024</link>
+      <guid isPermaLink="true">https://indotimur.com/video/sekda-ternate-buka-musrembang-kecamatan-pulau-moti-tahun-2024</guid>
+      <description>Sekda Ternate Buka Musrembang Kecamatan Pulau Moti Tahun 2024</description>
+      <pubDate>Sat, 05 Dec 2026 05:44:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>Di Balik Pertumbuhan Ekonomi Malut Tertinggi Nasional, OJK Bidik Pemerataan Akses Keuangan</title>
+      <link>https://indotimur.com/bisnis/di-balik-pertumbuhan-ekonomi-malut-tertinggi-nasional-ojk-bidik-pemerataan-akses-keuangan</link>
+      <guid isPermaLink="true">https://indotimur.com/bisnis/di-balik-pertumbuhan-ekonomi-malut-tertinggi-nasional-ojk-bidik-pemerataan-akses-keuangan</guid>
+      <description>Di Balik Pertumbuhan Ekonomi Malut Tertinggi Nasional, OJK Bidik Pemerataan Akses Keuangan</description>
+      <pubDate>Sat, 05 Dec 2026 05:44:43 +0000</pubDate>
     </item>
   </channel>
 </rss>
