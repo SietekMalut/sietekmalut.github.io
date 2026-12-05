@@ -1,221 +1,251 @@
 {
   "version": "https://jsonfeed.org/version/1.1",
-  "title": "Indotimur",
+  "title": "Indotimur - Inspirasi Baru Untuk Indonesia",
   "home_page_url": "https://indotimur.com",
   "feed_url": "https://sietekmalut.github.io/feeds/indotimur.json",
   "description": "Indotimur - Inspirasi Baru Untuk Indonesia",
   "language": "id",
   "items": [
     {
-      "id": "https://indotimur.com/halsel/bpip-gelar-pembinaan-ideologi-pancasila-di-halsel",
-      "url": "https://indotimur.com/halsel/bpip-gelar-pembinaan-ideologi-pancasila-di-halsel",
-      "title": "BPIP Gelar Pembinaan Ideologi Pancasila di Halsel",
-      "summary": "BERITA TERKINI HALSEL, OT - Badan Pembinaan Ideologi Pancasila Repubkik Indonesia (BPIP RI) menggelar kegiatan sosialisasi dan Pembinaan Ideologi Pancasila bagi masyarakat Kabupaten Halmahera Selatan, Provinsi Maluku Utara, Sabtu/5/12/2026) ternate-andalan Pemkot Ternate Bidik Status Geopark Nasiona",
-      "content_text": "BERITA TERKINI HALSEL, OT - Badan Pembinaan Ideologi Pancasila Repubkik Indonesia (BPIP RI) menggelar kegiatan sosialisasi dan Pembinaan Ideologi Pancasila bagi masyarakat Kabupaten Halmahera Selatan, Provinsi Maluku Utara, Sabtu/5/12/2026) ternate-andalan Pemkot Ternate Bidik Status Geopark Nasiona",
-      "image": "https://indotimur.com/images/2026/12/preview_xgw7gsc_bxn0gbsg.jpg"
-    },
-    {
       "id": "https://indotimur.com/risalah-dprd-ternate",
       "url": "https://indotimur.com/risalah-dprd-ternate",
       "title": "RISALAH DPRD KOTA TERNATE",
       "summary": "RISALAH DPRD KOTA TERNATE",
-      "content_text": "RISALAH DPRD KOTA TERNATE"
+      "content_text": "RISALAH DPRD KOTA TERNATE",
+      "date_published": "2026-12-05T05:44:00Z"
     },
     {
       "id": "https://indotimur.com/ternate-andalan/3502-pppk-paruh-waktu-di-ternate-resmi-perpanjangan-kontrak-kerja",
       "url": "https://indotimur.com/ternate-andalan/3502-pppk-paruh-waktu-di-ternate-resmi-perpanjangan-kontrak-kerja",
       "title": "3.502 PPPK Paruh Waktu di Ternate Resmi Perpanjang Kontrak Kerja",
       "summary": "3.502 PPPK Paruh Waktu di Ternate Resmi Perpanjang Kontrak Kerja",
-      "content_text": "3.502 PPPK Paruh Waktu di Ternate Resmi Perpanjang Kontrak Kerja"
+      "content_text": "3.502 PPPK Paruh Waktu di Ternate Resmi Perpanjang Kontrak Kerja",
+      "date_published": "2026-12-05T05:44:00Z"
     },
     {
       "id": "https://indotimur.com/ternate-andalan/fiskal-terbatas-tak-halangi-pemkot-ternate-lindungi-pekerja-rentan-pada-2027",
       "url": "https://indotimur.com/ternate-andalan/fiskal-terbatas-tak-halangi-pemkot-ternate-lindungi-pekerja-rentan-pada-2027",
       "title": "Fiskal Terbatas Tak Halangi Pemkot Ternate Lindungi Pekerja Rentan pada 2027",
       "summary": "Fiskal Terbatas Tak Halangi Pemkot Ternate Lindungi Pekerja Rentan pada 2027",
-      "content_text": "Fiskal Terbatas Tak Halangi Pemkot Ternate Lindungi Pekerja Rentan pada 2027"
+      "content_text": "Fiskal Terbatas Tak Halangi Pemkot Ternate Lindungi Pekerja Rentan pada 2027",
+      "date_published": "2026-12-05T05:44:00Z"
     },
     {
       "id": "https://indotimur.com/ternate-andalan/pimpin-konsolidasi-jkpi-bersama-menteri-kebudayaan-wali-kota-ternate-dorong-undang-dirjen-unesco-untuk-kongres-2027",
       "url": "https://indotimur.com/ternate-andalan/pimpin-konsolidasi-jkpi-bersama-menteri-kebudayaan-wali-kota-ternate-dorong-undang-dirjen-unesco-untuk-kongres-2027",
       "title": "Pimpin Konsolidasi JKPI Bersama Menteri Kebudayaan, Wali Kota Ternate Dorong Undang Dirjen UNESCO untuk Kongres 2027",
       "summary": "Pimpin Konsolidasi JKPI Bersama Menteri Kebudayaan, Wali Kota Ternate Dorong Undang Dirjen UNESCO untuk Kongres 2027",
-      "content_text": "Pimpin Konsolidasi JKPI Bersama Menteri Kebudayaan, Wali Kota Ternate Dorong Undang Dirjen UNESCO untuk Kongres 2027"
+      "content_text": "Pimpin Konsolidasi JKPI Bersama Menteri Kebudayaan, Wali Kota Ternate Dorong Undang Dirjen UNESCO untuk Kongres 2027",
+      "date_published": "2026-12-05T05:44:00Z"
     },
     {
       "id": "https://indotimur.com/bappelitbangda/pemkot-ternate-matangkan-rencana-apbd-2027",
       "url": "https://indotimur.com/bappelitbangda/pemkot-ternate-matangkan-rencana-apbd-2027",
       "title": "Pemkot Ternate Matangkan Rencana APBD 2027",
       "summary": "Pemkot Ternate Matangkan Rencana APBD 2027",
-      "content_text": "Pemkot Ternate Matangkan Rencana APBD 2027"
+      "content_text": "Pemkot Ternate Matangkan Rencana APBD 2027",
+      "date_published": "2026-12-05T05:44:00Z"
     },
     {
       "id": "https://indotimur.com/ayo-ternate/hampir-1000-pelari-meriahkan-fort-to-fort-fun-run-rakernas-jkpi-di-ternate",
       "url": "https://indotimur.com/ayo-ternate/hampir-1000-pelari-meriahkan-fort-to-fort-fun-run-rakernas-jkpi-di-ternate",
       "title": "Hampir 1000 Pelari Meriahkan Fort to Fort Fun Run Rakernas JKPI di Ternate",
       "summary": "Hampir 1000 Pelari Meriahkan Fort to Fort Fun Run Rakernas JKPI di Ternate",
-      "content_text": "Hampir 1000 Pelari Meriahkan Fort to Fort Fun Run Rakernas JKPI di Ternate"
+      "content_text": "Hampir 1000 Pelari Meriahkan Fort to Fort Fun Run Rakernas JKPI di Ternate",
+      "date_published": "2026-12-05T05:44:00Z"
     },
     {
       "id": "https://indotimur.com/ayo-ternate/rakernas-jkpi-hampir-tuntas-umkm-ternate-panen-cuan",
       "url": "https://indotimur.com/ayo-ternate/rakernas-jkpi-hampir-tuntas-umkm-ternate-panen-cuan",
       "title": "Rakernas JKPI Hampir Tuntas, UMKM Ternate Panen Cuan",
       "summary": "Rakernas JKPI Hampir Tuntas, UMKM Ternate Panen Cuan",
-      "content_text": "Rakernas JKPI Hampir Tuntas, UMKM Ternate Panen Cuan"
+      "content_text": "Rakernas JKPI Hampir Tuntas, UMKM Ternate Panen Cuan",
+      "date_published": "2026-12-05T05:44:00Z"
     },
     {
       "id": "https://indotimur.com/sekadau/menangis-histeris-di-lumbung-padi",
       "url": "https://indotimur.com/sekadau/menangis-histeris-di-lumbung-padi",
       "title": "Menangis Histeris di Lumbung Padi",
       "summary": "Menangis Histeris di Lumbung Padi",
-      "content_text": "Menangis Histeris di Lumbung Padi"
+      "content_text": "Menangis Histeris di Lumbung Padi",
+      "date_published": "2026-12-05T05:44:00Z"
     },
     {
       "id": "https://indotimur.com/ternate-andalan/pemkot-ternate-bidik-status-geopark-nasional-pada-juni-2027",
       "url": "https://indotimur.com/ternate-andalan/pemkot-ternate-bidik-status-geopark-nasional-pada-juni-2027",
       "title": "Pemkot Ternate Bidik Status Geopark Nasional pada Juni 2027",
       "summary": "Pemkot Ternate Bidik Status Geopark Nasional pada Juni 2027",
-      "content_text": "Pemkot Ternate Bidik Status Geopark Nasional pada Juni 2027"
+      "content_text": "Pemkot Ternate Bidik Status Geopark Nasional pada Juni 2027",
+      "date_published": "2026-12-05T05:44:00Z"
     },
     {
       "id": "https://indotimur.com/ternate-andalan/pemkot-ternate-all-out-sukseskan-puncak-hakordia-2026",
       "url": "https://indotimur.com/ternate-andalan/pemkot-ternate-all-out-sukseskan-puncak-hakordia-2026",
       "title": "Pemkot Ternate All Out Sukseskan Puncak Hakordia 2026",
       "summary": "Pemkot Ternate All Out Sukseskan Puncak Hakordia 2026",
-      "content_text": "Pemkot Ternate All Out Sukseskan Puncak Hakordia 2026"
+      "content_text": "Pemkot Ternate All Out Sukseskan Puncak Hakordia 2026",
+      "date_published": "2026-12-05T05:44:00Z"
     },
     {
       "id": "https://indotimur.com/opini/anggaran-kas-kunci-kedai-kopi-di-coffee-street-ternate-bertahan",
       "url": "https://indotimur.com/opini/anggaran-kas-kunci-kedai-kopi-di-coffee-street-ternate-bertahan",
       "title": "Anggaran Kas, Kunci Kedai Kopi di Coffee Street Ternate Bertahan",
       "summary": "Anggaran Kas, Kunci Kedai Kopi di Coffee Street Ternate Bertahan",
-      "content_text": "Anggaran Kas, Kunci Kedai Kopi di Coffee Street Ternate Bertahan"
+      "content_text": "Anggaran Kas, Kunci Kedai Kopi di Coffee Street Ternate Bertahan",
+      "date_published": "2026-12-05T05:44:00Z"
     },
     {
       "id": "https://indotimur.com/ternate-andalan/inflasi-ternate-capai-501-persen-wali-kota-dorong-eksekusi-nyata-jelang-nataru",
       "url": "https://indotimur.com/ternate-andalan/inflasi-ternate-capai-501-persen-wali-kota-dorong-eksekusi-nyata-jelang-nataru",
       "title": "Inflasi Ternate Capai 5,01 Persen, Wali Kota Dorong Eksekusi Nyata Jelang Nataru",
       "summary": "Inflasi Ternate Capai 5,01 Persen, Wali Kota Dorong Eksekusi Nyata Jelang Nataru",
-      "content_text": "Inflasi Ternate Capai 5,01 Persen, Wali Kota Dorong Eksekusi Nyata Jelang Nataru"
+      "content_text": "Inflasi Ternate Capai 5,01 Persen, Wali Kota Dorong Eksekusi Nyata Jelang Nataru",
+      "date_published": "2026-12-05T05:44:00Z"
     },
     {
       "id": "https://indotimur.com/nasional/pemkot-ternate-resmi-cabut-status-darurat-karhutla-tpa-buku-deru-deru-takome",
       "url": "https://indotimur.com/nasional/pemkot-ternate-resmi-cabut-status-darurat-karhutla-tpa-buku-deru-deru-takome",
       "title": "Pemkot Ternate Resmi Cabut Status Darurat Karhutla TPA Buku Deru-Deru Takome",
       "summary": "Pemkot Ternate Resmi Cabut Status Darurat Karhutla TPA Buku Deru-Deru Takome",
-      "content_text": "Pemkot Ternate Resmi Cabut Status Darurat Karhutla TPA Buku Deru-Deru Takome"
+      "content_text": "Pemkot Ternate Resmi Cabut Status Darurat Karhutla TPA Buku Deru-Deru Takome",
+      "date_published": "2026-12-05T05:44:00Z"
     },
     {
       "id": "https://indotimur.com/nasional/pasar-dufa-dufa-ternate-raih-juara-i-regional-timur-lomba-pasar-pangan-aman-bpom-ri-2026",
       "url": "https://indotimur.com/nasional/pasar-dufa-dufa-ternate-raih-juara-i-regional-timur-lomba-pasar-pangan-aman-bpom-ri-2026",
       "title": "Pasar Dufa-Dufa Ternate Raih Juara I Regional Timur Lomba Pasar Pangan Aman BPOM RI 2026",
       "summary": "Pasar Dufa-Dufa Ternate Raih Juara I Regional Timur Lomba Pasar Pangan Aman BPOM RI 2026",
-      "content_text": "Pasar Dufa-Dufa Ternate Raih Juara I Regional Timur Lomba Pasar Pangan Aman BPOM RI 2026"
+      "content_text": "Pasar Dufa-Dufa Ternate Raih Juara I Regional Timur Lomba Pasar Pangan Aman BPOM RI 2026",
+      "date_published": "2026-12-05T05:44:00Z"
     },
     {
       "id": "https://indotimur.com/nasional/kiriman-asap-dari-papua-perburuk-kualitas-udara-di-maluku-utara",
       "url": "https://indotimur.com/nasional/kiriman-asap-dari-papua-perburuk-kualitas-udara-di-maluku-utara",
       "title": "Kiriman Asap dari Papua Perburuk Kualitas Udara di Maluku Utara",
       "summary": "Kiriman Asap dari Papua Perburuk Kualitas Udara di Maluku Utara",
-      "content_text": "Kiriman Asap dari Papua Perburuk Kualitas Udara di Maluku Utara"
+      "content_text": "Kiriman Asap dari Papua Perburuk Kualitas Udara di Maluku Utara",
+      "date_published": "2026-12-05T05:44:00Z"
     },
     {
       "id": "https://indotimur.com/nasional/sekda-ternate-pastikan-gaji-pppk-paruh-waktu-aman-hingga-akhir-tahun",
       "url": "https://indotimur.com/nasional/sekda-ternate-pastikan-gaji-pppk-paruh-waktu-aman-hingga-akhir-tahun",
       "title": "Sekda Ternate Pastikan Gaji PPPK Paruh Waktu Aman Hingga Akhir Tahun",
       "summary": "Sekda Ternate Pastikan Gaji PPPK Paruh Waktu Aman Hingga Akhir Tahun",
-      "content_text": "Sekda Ternate Pastikan Gaji PPPK Paruh Waktu Aman Hingga Akhir Tahun"
+      "content_text": "Sekda Ternate Pastikan Gaji PPPK Paruh Waktu Aman Hingga Akhir Tahun",
+      "date_published": "2026-12-05T05:44:00Z"
     },
     {
       "id": "https://indotimur.com/nasional/iwip-memasuki-babak-baru-hilirisasi-nikel-presiden-ri-luncurkan-11-proyek-dan-lepas-ekspor-perdana-baterai-ev",
       "url": "https://indotimur.com/nasional/iwip-memasuki-babak-baru-hilirisasi-nikel-presiden-ri-luncurkan-11-proyek-dan-lepas-ekspor-perdana-baterai-ev",
       "title": "IWIP Memasuki Babak Baru Hilirisasi Nikel, Presiden RI Luncurkan 11 Proyek dan Lepas Ekspor Perdana Baterai EV",
       "summary": "IWIP Memasuki Babak Baru Hilirisasi Nikel, Presiden RI Luncurkan 11 Proyek dan Lepas Ekspor Perdana Baterai EV",
-      "content_text": "IWIP Memasuki Babak Baru Hilirisasi Nikel, Presiden RI Luncurkan 11 Proyek dan Lepas Ekspor Perdana Baterai EV"
+      "content_text": "IWIP Memasuki Babak Baru Hilirisasi Nikel, Presiden RI Luncurkan 11 Proyek dan Lepas Ekspor Perdana Baterai EV",
+      "date_published": "2026-12-05T05:44:00Z"
     },
     {
       "id": "https://indotimur.com/nasional/ternate-tetapkan-tanggap-darurat-karhutla-selama-14-hari",
       "url": "https://indotimur.com/nasional/ternate-tetapkan-tanggap-darurat-karhutla-selama-14-hari",
       "title": "Ternate Tetapkan Tanggap Darurat Karhutla Selama 14 Hari",
       "summary": "Ternate Tetapkan Tanggap Darurat Karhutla Selama 14 Hari",
-      "content_text": "Ternate Tetapkan Tanggap Darurat Karhutla Selama 14 Hari"
+      "content_text": "Ternate Tetapkan Tanggap Darurat Karhutla Selama 14 Hari",
+      "date_published": "2026-12-05T05:44:00Z"
     },
     {
       "id": "https://indotimur.com/nasional/sekda-rizal-marsaoly-tegaskan-pentingnya-partisipasi-masyarakat-jaga-ruang-kota",
       "url": "https://indotimur.com/nasional/sekda-rizal-marsaoly-tegaskan-pentingnya-partisipasi-masyarakat-jaga-ruang-kota",
       "title": "Sekda Rizal Marsaoly Tegaskan Pentingnya Partisipasi Masyarakat Jaga Ruang Kota",
       "summary": "Sekda Rizal Marsaoly Tegaskan Pentingnya Partisipasi Masyarakat Jaga Ruang Kota",
-      "content_text": "Sekda Rizal Marsaoly Tegaskan Pentingnya Partisipasi Masyarakat Jaga Ruang Kota"
+      "content_text": "Sekda Rizal Marsaoly Tegaskan Pentingnya Partisipasi Masyarakat Jaga Ruang Kota",
+      "date_published": "2026-12-05T05:44:00Z"
     },
     {
       "id": "https://indotimur.com/nasional/kabut-asap-menebal-dprd-sekadau-imbau-warga-pakai-masker",
       "url": "https://indotimur.com/nasional/kabut-asap-menebal-dprd-sekadau-imbau-warga-pakai-masker",
       "title": "Kabut Asap Menebal, DPRD Sekadau Imbau Warga Pakai Masker",
       "summary": "Kabut Asap Menebal, DPRD Sekadau Imbau Warga Pakai Masker",
-      "content_text": "Kabut Asap Menebal, DPRD Sekadau Imbau Warga Pakai Masker"
+      "content_text": "Kabut Asap Menebal, DPRD Sekadau Imbau Warga Pakai Masker",
+      "date_published": "2026-12-05T05:44:00Z"
     },
     {
       "id": "https://indotimur.com/nusantara/dari-rumah-terendam-banjir-menuju-hunian-layak-nhm-peduli-wujudkan-harapan-ibu-herliasta-di-malifut",
       "url": "https://indotimur.com/nusantara/dari-rumah-terendam-banjir-menuju-hunian-layak-nhm-peduli-wujudkan-harapan-ibu-herliasta-di-malifut",
       "title": "Dari Rumah Terendam Banjir Menuju Hunian Layak, NHM Peduli Wujudkan Harapan Ibu Herliasta di Malifut",
       "summary": "Dari Rumah Terendam Banjir Menuju Hunian Layak, NHM Peduli Wujudkan Harapan Ibu Herliasta di Malifut",
-      "content_text": "Dari Rumah Terendam Banjir Menuju Hunian Layak, NHM Peduli Wujudkan Harapan Ibu Herliasta di Malifut"
+      "content_text": "Dari Rumah Terendam Banjir Menuju Hunian Layak, NHM Peduli Wujudkan Harapan Ibu Herliasta di Malifut",
+      "date_published": "2026-12-05T05:44:00Z"
     },
     {
       "id": "https://indotimur.com/nusantara/ojk-malut-bagikan-resep-keuangan-10-20-30-40-persen-masyarakat-diajak-disiplin-mengelola-penghasilan",
       "url": "https://indotimur.com/nusantara/ojk-malut-bagikan-resep-keuangan-10-20-30-40-persen-masyarakat-diajak-disiplin-mengelola-penghasilan",
       "title": "OJK Malut Bagikan Resep Keuangan 10-20-30-40 Persen, Masyarakat Diajak Disiplin Mengelola Penghasilan",
       "summary": "OJK Malut Bagikan Resep Keuangan 10-20-30-40 Persen, Masyarakat Diajak Disiplin Mengelola Penghasilan",
-      "content_text": "OJK Malut Bagikan Resep Keuangan 10-20-30-40 Persen, Masyarakat Diajak Disiplin Mengelola Penghasilan"
+      "content_text": "OJK Malut Bagikan Resep Keuangan 10-20-30-40 Persen, Masyarakat Diajak Disiplin Mengelola Penghasilan",
+      "date_published": "2026-12-05T05:44:00Z"
     },
     {
       "id": "https://indotimur.com/nusantara/sekda-ternate-terima-bantuan-satu-unit-truk-pengangkut-sampah-dari-harita",
       "url": "https://indotimur.com/nusantara/sekda-ternate-terima-bantuan-satu-unit-truk-pengangkut-sampah-dari-harita",
       "title": "Bantuan Harita Group Untuk Pemkot Ternate, Diterima Sekda Rizal",
       "summary": "Bantuan Harita Group Untuk Pemkot Ternate, Diterima Sekda Rizal",
-      "content_text": "Bantuan Harita Group Untuk Pemkot Ternate, Diterima Sekda Rizal"
+      "content_text": "Bantuan Harita Group Untuk Pemkot Ternate, Diterima Sekda Rizal",
+      "date_published": "2026-12-05T05:44:00Z"
     },
     {
       "id": "https://indotimur.com/nusantara/ojk-ajak-media-kawal-pertumbuhan-ekonomi-malut-dan-tingkatkan-kewaspadaan-terhadap-kejahatan-keuangan",
       "url": "https://indotimur.com/nusantara/ojk-ajak-media-kawal-pertumbuhan-ekonomi-malut-dan-tingkatkan-kewaspadaan-terhadap-kejahatan-keuangan",
       "title": "OJK Ajak Media Kawal Pertumbuhan Ekonomi Malut Dan Tingkatkan Kewaspadaan Terhadap Kejahatan Keuangan",
       "summary": "OJK Ajak Media Kawal Pertumbuhan Ekonomi Malut Dan Tingkatkan Kewaspadaan Terhadap Kejahatan Keuangan",
-      "content_text": "OJK Ajak Media Kawal Pertumbuhan Ekonomi Malut Dan Tingkatkan Kewaspadaan Terhadap Kejahatan Keuangan"
+      "content_text": "OJK Ajak Media Kawal Pertumbuhan Ekonomi Malut Dan Tingkatkan Kewaspadaan Terhadap Kejahatan Keuangan",
+      "date_published": "2026-12-05T05:44:00Z"
     },
     {
       "id": "https://indotimur.com/nusantara/iwip-paparkan-upaya-transformasi-industri-hijau-dalam-forum-global-unido-circular-economy-and-green-industry-week",
       "url": "https://indotimur.com/nusantara/iwip-paparkan-upaya-transformasi-industri-hijau-dalam-forum-global-unido-circular-economy-and-green-industry-week",
       "title": "IWIP Paparkan Upaya Transformasi Industri Hijau dalam Forum Global UNIDO Circular Economy and Green Industry Week",
       "summary": "IWIP Paparkan Upaya Transformasi Industri Hijau dalam Forum Global UNIDO Circular Economy and Green Industry Week",
-      "content_text": "IWIP Paparkan Upaya Transformasi Industri Hijau dalam Forum Global UNIDO Circular Economy and Green Industry Week"
+      "content_text": "IWIP Paparkan Upaya Transformasi Industri Hijau dalam Forum Global UNIDO Circular Economy and Green Industry Week",
+      "date_published": "2026-12-05T05:44:00Z"
     },
     {
       "id": "https://indotimur.com/nusantara/nhm-dukung-penguatan-profesi-pertambangan-maluku-utara-melalui-forum-ktt-dan-pjo",
       "url": "https://indotimur.com/nusantara/nhm-dukung-penguatan-profesi-pertambangan-maluku-utara-melalui-forum-ktt-dan-pjo",
       "title": "NHM Dukung Penguatan Profesi Pertambangan Maluku Utara Melalui Forum KTT dan PJO",
       "summary": "NHM Dukung Penguatan Profesi Pertambangan Maluku Utara Melalui Forum KTT dan PJO",
-      "content_text": "NHM Dukung Penguatan Profesi Pertambangan Maluku Utara Melalui Forum KTT dan PJO"
+      "content_text": "NHM Dukung Penguatan Profesi Pertambangan Maluku Utara Melalui Forum KTT dan PJO",
+      "date_published": "2026-12-05T05:44:00Z"
     },
     {
       "id": "https://indotimur.com/video/sekda-buka-musrenbang-kecamatan-ternate-selatan-tahun-2024",
       "url": "https://indotimur.com/video/sekda-buka-musrenbang-kecamatan-ternate-selatan-tahun-2024",
       "title": "Sekda Buka Musrenbang Kecamatan Ternate Selatan Tahun 2024",
       "summary": "Sekda Buka Musrenbang Kecamatan Ternate Selatan Tahun 2024",
-      "content_text": "Sekda Buka Musrenbang Kecamatan Ternate Selatan Tahun 2024"
+      "content_text": "Sekda Buka Musrenbang Kecamatan Ternate Selatan Tahun 2024",
+      "date_published": "2026-12-05T05:44:00Z"
     },
     {
       "id": "https://indotimur.com/video/sekda-ternate-buka-musrembang-kecamatan-pulau-moti-tahun-2024",
       "url": "https://indotimur.com/video/sekda-ternate-buka-musrembang-kecamatan-pulau-moti-tahun-2024",
       "title": "Sekda Ternate Buka Musrembang Kecamatan Pulau Moti Tahun 2024",
       "summary": "Sekda Ternate Buka Musrembang Kecamatan Pulau Moti Tahun 2024",
-      "content_text": "Sekda Ternate Buka Musrembang Kecamatan Pulau Moti Tahun 2024"
+      "content_text": "Sekda Ternate Buka Musrembang Kecamatan Pulau Moti Tahun 2024",
+      "date_published": "2026-12-05T05:44:00Z"
     },
     {
       "id": "https://indotimur.com/bisnis/di-balik-pertumbuhan-ekonomi-malut-tertinggi-nasional-ojk-bidik-pemerataan-akses-keuangan",
       "url": "https://indotimur.com/bisnis/di-balik-pertumbuhan-ekonomi-malut-tertinggi-nasional-ojk-bidik-pemerataan-akses-keuangan",
       "title": "Di Balik Pertumbuhan Ekonomi Malut Tertinggi Nasional, OJK Bidik Pemerataan Akses Keuangan",
       "summary": "Di Balik Pertumbuhan Ekonomi Malut Tertinggi Nasional, OJK Bidik Pemerataan Akses Keuangan",
-      "content_text": "Di Balik Pertumbuhan Ekonomi Malut Tertinggi Nasional, OJK Bidik Pemerataan Akses Keuangan"
+      "content_text": "Di Balik Pertumbuhan Ekonomi Malut Tertinggi Nasional, OJK Bidik Pemerataan Akses Keuangan",
+      "date_published": "2026-12-05T05:44:00Z"
+    },
+    {
+      "id": "https://indotimur.com/halsel/bpip-gelar-pembinaan-ideologi-pancasila-di-halsel",
+      "url": "https://indotimur.com/halsel/bpip-gelar-pembinaan-ideologi-pancasila-di-halsel",
+      "title": "BPIP Gelar Pembinaan Ideologi Pancasila di Halsel",
+      "summary": "Halsel BPIP Gelar Pembinaan Ideologi Pancasila di Halsel 05 Desember 2026",
+      "content_text": "Halsel BPIP Gelar Pembinaan Ideologi Pancasila di Halsel 05 Desember 2026",
+      "date_published": "2026-12-05T00:00:00Z",
+      "image": "https://indotimur.com/images/2026/12/preview_xgw7gsc_bxn0gbsg.jpg"
     }
   ]
 }

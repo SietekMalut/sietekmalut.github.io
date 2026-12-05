@@ -5,11 +5,19 @@
     <link>https://www.suara.com</link>
     <description>Dapatkan berita terkini dan terpercaya dari Suara.com. Informasi lengkap seputar politik, bisnis, hukum, sepak bola, entertainment, gaya hidup, otomotif, sains &amp; teknologi, serta jurnalisme warga Indonesia.</description>
     <language>id</language>
-    <lastBuildDate>Sat, 05 Dec 2026 05:43:58 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 05:45:05 GMT</lastBuildDate>
     <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
     <ttl>30</ttl>
     <generator>SietekMalut RSS Feed Generator</generator>
     <atom:link href="https://sietekmalut.github.io/feeds/suara-com.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Penyebab BSU 2026 Belum Masuk Rekening</title>
+      <link>https://www.suara.com/lifestyle/2026/12/05/121500/penyebab-bsu-2026-belum-masuk-rekening</link>
+      <guid isPermaLink="false">https://www.suara.com/lifestyle/2026/12/05/121500/penyebab-bsu-2026-belum-masuk-rekening</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Lifestyle| 12:15 WIB</description>
+      <enclosure url="https://media.suara.com/pictures/336x188/2022/09/19/33886-ilustrasi-uang-lembaran-ratusan-ribu-penyebab-bsu-belum-masuk-ke-rekening-pixabay.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>Bioskop 3D Kini Hadir di Sorong, Penonton Bisa Nikmati Film dengan Teknologi 60 FPS</title>
       <link>https://www.suara.com/tekno/2026/12/05/120846/bioskop-3d-kini-hadir-di-sorong-penonton-bisa-nikmati-film-dengan-teknologi-60-fps</link>
@@ -120,7 +128,6 @@
       <guid isPermaLink="false">https://www.suara.com/entertainment/2026/12/05/111423/penantian-panjang-sejak-2018-adipati-dolken-debut-jadi-sutradara-lewat-film-pendek-comma-di-jaff</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
       <description>Entertainment| 11:14 WIB</description>
-      <enclosure url="https://media.suara.com/pictures/336x188/2026/12/05/94039-diskusi-film-pendek-comma-by-adipati-dolken-di-jaff-yogyakarta-suaracomshevinna.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Update Formasi CPNS 2026 dengan Peminat Paling Sedikit hingga Terbanyak</title>
@@ -226,13 +233,6 @@
       <guid isPermaLink="false">https://www.suara.com/bisnis/2026/12/04/222835/subang-jadi-destinasi-baru-investor-industri-apa-yang-membuatnya-menarik</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
       <description>Bisnis| 22:28 WIB</description>
-    </item>
-    <item>
-      <title>Deltras FC Dukung Erick Thohir Kembali Pimpin PSSI, Soroti Transformasi Sepak Bola Indonesia</title>
-      <link>https://www.suara.com/bola/2026/12/04/220526/deltras-fc-dukung-erick-thohir-kembali-pimpin-pssi-soroti-transformasi-sepak-bola-indonesia</link>
-      <guid isPermaLink="false">https://www.suara.com/bola/2026/12/04/220526/deltras-fc-dukung-erick-thohir-kembali-pimpin-pssi-soroti-transformasi-sepak-bola-indonesia</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Bola| 22:05 WIB</description>
     </item>
   </channel>
 </rss>
