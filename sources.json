@@ -249,6 +249,14 @@
       "language": "id",
       "enabled": true,
       "mode": "auto"
+    },
+    {
+      "slug": "fajarmalut-com",
+      "name": "FajarMalut.com",
+      "url": "fajarmalut.com",
+      "language": "id",
+      "enabled": true,
+      "mode": "auto"
     }
   ]
 }

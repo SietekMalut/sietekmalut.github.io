@@ -1,7 +1,7 @@
 {
   "site": "https://sietekmalut.github.io",
-  "generated": "2026-12-05T05:47:16Z",
-  "count": 31,
+  "generated": "2026-12-05T05:47:57Z",
+  "count": 32,
   "feeds": [
     {
       "slug": "cnn-indonesia",
@@ -557,6 +557,24 @@
       "items": 10,
       "latest": "2026-12-04T11:48:00Z",
       "updated": "2026-12-05T05:47:14Z",
+      "status": "ok",
+      "error": "",
+      "stale": false
+    },
+    {
+      "slug": "fajarmalut-com",
+      "name": "FajarMalut.com",
+      "title": "FajarMalut.com",
+      "description": "Fakta dalam Kata",
+      "source_url": "fajarmalut.com",
+      "site_url": "https://fajarmalut.com",
+      "xml_url": "https://sietekmalut.github.io/feeds/fajarmalut-com.xml",
+      "json_url": "https://sietekmalut.github.io/feeds/fajarmalut-com.json",
+      "mode": "discovered-feed",
+      "language": "id",
+      "items": 10,
+      "latest": "2026-12-04T11:19:01Z",
+      "updated": "2026-12-05T05:47:57Z",
       "status": "ok",
       "error": "",
       "stale": false
