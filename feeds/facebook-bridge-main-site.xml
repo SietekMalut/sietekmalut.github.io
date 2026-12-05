@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Facebook Bridge | Main Site</title>
+    <link>https://www.facebook.com/groups/539331537140165?_fb_noscript=1</link>
+    <description>Feed untuk https://www.facebook.com/groups/539331537140165?_fb_noscript=1</description>
+    <language>id</language>
+    <lastBuildDate>Sat, 05 Dec 2026 05:59:50 +0000</lastBuildDate>
+    <generator>RSS Feed Desktop</generator>
+    <atom:link href="https://sietekmalut.github.io/feeds/facebook-bridge-main-site.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Bridge returned error 500! (20792)</title>
+      <link>http://127.0.0.1:8080/?action=display&amp;bridge=FacebookBridge&amp;context=Group&amp;g=539331537140165&amp;format=Atom</link>
+      <guid isPermaLink="true">urn:sha1:200463b7eba2a95242e54617b04e9833763a010c</guid>
+      <description>Details Type: Exception Code: 500 Message: Unable to find group title! File: \lib\utils.php Line: 261 Trace #0 \index.php(73): RssBridge-&gt;main() #1 \lib\RssBridge.php(39): RssBridge-&gt;{closure}() #2 \lib\RssBridge.php(37): BasicAuthMiddleware-&gt;__invoke() #3 \middlewares\BasicAuthMiddleware.php(13): RssBridge-&gt;{closure}() #4 \lib\RssBridge.php(37): CacheMiddleware-&gt;__invoke() #5 \middlewares\CacheMiddleware.php(44): RssBridge-&gt;{closure}() #6 \lib\RssBridge.php(37): ExceptionMiddleware-&gt;__invoke() #7 \middlewares\ExceptionMiddleware.php(17): RssBridge-&gt;{closure}() #8 \lib\RssBridge.php(37): SecurityMiddleware-&gt;__invoke() #9 \middlewares\SecurityMiddleware.php(19): RssBridge-&gt;{closure}() #10 \lib\RssBridge.php(37): MaintenanceMiddleware-&gt;__invoke() #11 \middlewares\MaintenanceMiddleware.php(10</description>
+      <pubDate>Sat, 05 Dec 2026 05:59:50 +0000</pubDate>
+    </item>
+  </channel>
+</rss>

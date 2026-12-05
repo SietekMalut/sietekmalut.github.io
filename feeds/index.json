@@ -1,7 +1,7 @@
 {
   "site": "https://sietekmalut.github.io",
-  "generated": "2026-12-05T05:58:09Z",
-  "count": 35,
+  "generated": "2026-12-05T05:59:53Z",
+  "count": 36,
   "feeds": [
     {
       "slug": "cnn-indonesia",
@@ -629,6 +629,24 @@
       "items": 10,
       "latest": "2026-12-04T16:44:00Z",
       "updated": "2026-12-05T05:58:08Z",
+      "status": "ok",
+      "error": "",
+      "stale": false
+    },
+    {
+      "slug": "facebook-bridge-main-site",
+      "name": "Facebook Bridge | Main Site",
+      "title": "Facebook Bridge | Main Site",
+      "description": "Feed RSS untuk Facebook Bridge | Main Site",
+      "source_url": "https://www.facebook.com/groups/539331537140165",
+      "site_url": "https://www.facebook.com/groups/539331537140165?_fb_noscript=1",
+      "xml_url": "https://sietekmalut.github.io/feeds/facebook-bridge-main-site.xml",
+      "json_url": "https://sietekmalut.github.io/feeds/facebook-bridge-main-site.json",
+      "mode": "rss-bridge",
+      "language": "id",
+      "items": 1,
+      "latest": "2026-12-05T05:59:50Z",
+      "updated": "2026-12-05T05:59:53Z",
       "status": "ok",
       "error": "",
       "stale": false

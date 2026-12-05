@@ -39,5 +39,6 @@
     <outline type="rss" text="Mimbar Kieraha" title="Mimbar Kieraha" xmlUrl="https://sietekmalut.github.io/feeds/mimbar-kieraha.xml" htmlUrl="https://www.mimbarkieraha.com"/>
     <outline type="rss" text="Tribunternate.com" title="Tribunternate.com" xmlUrl="https://sietekmalut.github.io/feeds/tribunternate-com.xml" htmlUrl="https://ternate.tribunnews.com"/>
     <outline type="rss" text="Lintas Kieraha | Berita Populer Maluku Utara" title="Lintas Kieraha | Berita Populer Maluku Utara" xmlUrl="https://sietekmalut.github.io/feeds/lintas-kieraha-berita-populer-maluku-utara.xml" htmlUrl="https://lintaskieraha.com"/>
+    <outline type="rss" text="Facebook Bridge | Main Site" title="Facebook Bridge | Main Site" xmlUrl="https://sietekmalut.github.io/feeds/facebook-bridge-main-site.xml" htmlUrl="https://www.facebook.com/groups/539331537140165?_fb_noscript=1"/>
   </body>
 </opml>

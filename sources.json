@@ -281,6 +281,14 @@
       "language": "id",
       "enabled": true,
       "mode": "auto"
+    },
+    {
+      "slug": "facebook-bridge-main-site",
+      "name": "Facebook Bridge | Main Site",
+      "url": "https://www.facebook.com/groups/539331537140165",
+      "language": "id",
+      "enabled": true,
+      "mode": "auto"
     }
   ]
 }
