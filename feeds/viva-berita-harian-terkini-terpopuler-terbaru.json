@@ -1,0 +1,810 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "VIVA - Berita Harian Terkini, Terpopuler, Terbaru",
+  "home_page_url": " https://www.viva.co.id/get/all",
+  "feed_url": "https://sietekmalut.github.io/feeds/viva-berita-harian-terkini-terpopuler-terbaru.json",
+  "description": "RSS Service",
+  "language": "id",
+  "items": [
+    {
+      "id": "https://www.viva.co.id/bola/1948636-reaksi-warganet-soal-kartu-merah-kilat-pratama-arhan-ada-yang-kritik-hingga-beri-dukungan",
+      "url": "https://www.viva.co.id/bola/1948636-reaksi-warganet-soal-kartu-merah-kilat-pratama-arhan-ada-yang-kritik-hingga-beri-dukungan",
+      "title": "Reaksi Warganet soal Kartu Merah Kilat Pratama Arhan, Ada yang Kritik hingga Beri Dukungan",
+      "summary": "Kartu merah Pratama Arhan saat Persija ditahan Bhayangkara FC memicu beragam reaksi warganet. Ada yang melontarkan kritik, menyindir, tetapi tak sedikit pula yang memberi",
+      "content_text": "Kartu merah Pratama Arhan saat Persija ditahan Bhayangkara FC memicu beragam reaksi warganet. Ada yang melontarkan kritik, menyindir, tetapi tak sedikit pula yang memberi",
+      "date_published": "2026-12-05T06:00:05Z"
+    },
+    {
+      "id": "https://www.viva.co.id/berita/metro/1948634-ekshumasi-jenazah-remaja-korban-pengeroyokan-bandung-ungkap-luka-fatal-di-kepala",
+      "url": "https://www.viva.co.id/berita/metro/1948634-ekshumasi-jenazah-remaja-korban-pengeroyokan-bandung-ungkap-luka-fatal-di-kepala",
+      "title": "Ekshumasi Jenazah Remaja Korban Pengeroyokan Bandung Ungkap Luka Fatal di Kepala",
+      "summary": "Polrestabes Bandung mengungkap hasil ekshumasi atau penggalian kembali jenazah remaja berinisial RDP (17), yang diduga tewas akibat penganiayaan di Kec Cicendo, Bandung",
+      "content_text": "Polrestabes Bandung mengungkap hasil ekshumasi atau penggalian kembali jenazah remaja berinisial RDP (17), yang diduga tewas akibat penganiayaan di Kec Cicendo, Bandung",
+      "date_published": "2026-12-05T06:00:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/bola/1948633-kabar-buruk-untuk-timnas-indonesia-lafc-tak-perpanjang-kontrak-adrian-wibowo",
+      "url": "https://www.viva.co.id/bola/1948633-kabar-buruk-untuk-timnas-indonesia-lafc-tak-perpanjang-kontrak-adrian-wibowo",
+      "title": "Kabar Buruk untuk Timnas Indonesia, LAFC Tak Perpanjang Kontrak Adrian Wibowo",
+      "summary": "Kabar buruk untuk Timnas Indonesia, LAFC tidak mengaktifkan opsi perpanjangan kontrak Adrian Wibowo. Penyerang 20 tahun itu kini berpeluang mencari klub baru setelah masa",
+      "content_text": "Kabar buruk untuk Timnas Indonesia, LAFC tidak mengaktifkan opsi perpanjangan kontrak Adrian Wibowo. Penyerang 20 tahun itu kini berpeluang mencari klub baru setelah masa",
+      "date_published": "2026-12-05T05:34:26Z"
+    },
+    {
+      "id": "https://www.viva.co.id/otomotif/1948631-kenalin-vinfast-vf-wild-pikap-yang-punya-teknologi-erev",
+      "url": "https://www.viva.co.id/otomotif/1948631-kenalin-vinfast-vf-wild-pikap-yang-punya-teknologi-erev",
+      "title": "Kenalin Vinfast VF Wild, Pikap yang Punya Teknologi EREV",
+      "summary": "VF Wild mengandalkan motor listrik sebagai penggerak roda, tetapi tetap dilengkapi mesin bensin yang berfungsi sebagai generator untuk mengisi daya baterai.",
+      "content_text": "VF Wild mengandalkan motor listrik sebagai penggerak roda, tetapi tetap dilengkapi mesin bensin yang berfungsi sebagai generator untuk mengisi daya baterai.",
+      "date_published": "2026-12-05T05:34:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1948632-pkk-kota-sorong-bantu-anak-korban-kerusuhan-agar-tetap-bisa-sekolah",
+      "url": "https://www.viva.co.id/berita/nasional/1948632-pkk-kota-sorong-bantu-anak-korban-kerusuhan-agar-tetap-bisa-sekolah",
+      "title": "PKK Kota Sorong Bantu Anak Korban Kerusuhan agar Tetap Bisa Sekolah",
+      "summary": "Tim Penggerak Pemberdayaan dan Kesejahteraan Keluarga (PKK) Kota Sorong berupaya membantu anak-anak korban kerusuhan agar tetap bisa mengikuti kegiatan belajar di sekolah",
+      "content_text": "Tim Penggerak Pemberdayaan dan Kesejahteraan Keluarga (PKK) Kota Sorong berupaya membantu anak-anak korban kerusuhan agar tetap bisa mengikuti kegiatan belajar di sekolah",
+      "date_published": "2026-12-05T05:32:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/sport/1948630-hasil-undian-bwf-world-tour-finals-2026-alwi-farhan-fajarfikri-masuk-grup-neraka",
+      "url": "https://www.viva.co.id/sport/1948630-hasil-undian-bwf-world-tour-finals-2026-alwi-farhan-fajarfikri-masuk-grup-neraka",
+      "title": "Hasil Undian BWF World Tour Finals 2026: Alwi Farhan, Fajar/Fikri Masuk Grup Neraka",
+      "summary": "Hasil undian BWF World Tour Finals 2026 menempatkan Alwi Farhan, Fajar/Fikri, dan Tiwi/Fadia dalam grup berat. Mereka akan menghadapi sejumlah unggulan dunia di Hangzhou.",
+      "content_text": "Hasil undian BWF World Tour Finals 2026 menempatkan Alwi Farhan, Fajar/Fikri, dan Tiwi/Fadia dalam grup berat. Mereka akan menghadapi sejumlah unggulan dunia di Hangzhou.",
+      "date_published": "2026-12-05T05:17:32Z"
+    },
+    {
+      "id": "https://www.viva.co.id/otomotif/1948626-yamaha-kehilangan-pembeli-yzf-r1",
+      "url": "https://www.viva.co.id/otomotif/1948626-yamaha-kehilangan-pembeli-yzf-r1",
+      "title": "Yamaha Kehilangan Pembeli YZF-R1",
+      "summary": "Yamaha mengakui salah menghentikan R1 versi jalan raya di Eropa. Kini, motor superbike China seperti CFMoto mulai menjadi pesaing serius di kelas 1.000 cc.",
+      "content_text": "Yamaha mengakui salah menghentikan R1 versi jalan raya di Eropa. Kini, motor superbike China seperti CFMoto mulai menjadi pesaing serius di kelas 1.000 cc.",
+      "date_published": "2026-12-05T05:03:46Z"
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1948624-dirut-pertamina-hulu-energi-ditangkap-polda-metro-jaya-ini-penyebabnya",
+      "url": "https://www.viva.co.id/berita/nasional/1948624-dirut-pertamina-hulu-energi-ditangkap-polda-metro-jaya-ini-penyebabnya",
+      "title": "Dirut Pertamina Hulu Energi Ditangkap Polda Metro Jaya, Ini Penyebabnya",
+      "summary": "Direktorat Reserse Siber Polda Metro Jaya mengamankan Direktur Utama PT Pertamina Hulu Energi (PHE) berinisial S di Bandara Soekarno-Hatta pada Rabu (2/12).",
+      "content_text": "Direktorat Reserse Siber Polda Metro Jaya mengamankan Direktur Utama PT Pertamina Hulu Energi (PHE) berinisial S di Bandara Soekarno-Hatta pada Rabu (2/12).",
+      "date_published": "2026-12-05T05:00:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/otomotif/1948623-tesla-mulai-distribusikan-teknologi-swakemudi-penuh-untuk-pasar-china",
+      "url": "https://www.viva.co.id/otomotif/1948623-tesla-mulai-distribusikan-teknologi-swakemudi-penuh-untuk-pasar-china",
+      "title": "Tesla Mulai Distribusikan Teknologi Swakemudi Penuh untuk Pasar China",
+      "summary": "Tesla mulai menyalurkan pembaruan perangkat lunak bantuan mengemudi berbasis Full Self-Driving (FSD) kepada pemilik kendaraan di China pada Jumat (4/12).",
+      "content_text": "Tesla mulai menyalurkan pembaruan perangkat lunak bantuan mengemudi berbasis Full Self-Driving (FSD) kepada pemilik kendaraan di China pada Jumat (4/12).",
+      "date_published": "2026-12-05T04:57:47Z"
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1948622-soal-bentrokan-di-lorong-pelindung-kendari-polda-sultra-tetapkan-3-tersangka",
+      "url": "https://www.viva.co.id/berita/nasional/1948622-soal-bentrokan-di-lorong-pelindung-kendari-polda-sultra-tetapkan-3-tersangka",
+      "title": "Soal Bentrokan di Lorong Pelindung Kendari, Polda Sultra Tetapkan 3 Tersangka",
+      "summary": "Polda Sultra tetapkan tiga (3) tersangka terkait bentrokan di Lorong Pelindung, Kota Kendari, Sulawesi Tenggara (Sultra). Ketiga tersangka berinsial MY, LMB dan",
+      "content_text": "Polda Sultra tetapkan tiga (3) tersangka terkait bentrokan di Lorong Pelindung, Kota Kendari, Sulawesi Tenggara (Sultra). Ketiga tersangka berinsial MY, LMB dan",
+      "date_published": "2026-12-05T04:53:42Z"
+    },
+    {
+      "id": "https://www.viva.co.id/bisnis/1948621-persaingan-tenaga-kerja-global-makin-ketat-apa-yang-perlu-disiapkan-sdm-ri",
+      "url": "https://www.viva.co.id/bisnis/1948621-persaingan-tenaga-kerja-global-makin-ketat-apa-yang-perlu-disiapkan-sdm-ri",
+      "title": "Persaingan Tenaga Kerja Global Makin Ketat, Apa yang Perlu Disiapkan SDM RI?",
+      "summary": "Persaingan tenaga kerja di tingkat global semakin menuntut sumber daya manusia (SDM) memiliki kemampuan yang relevan dengan kebutuhan industri. Peluang bekerja di LN...",
+      "content_text": "Persaingan tenaga kerja di tingkat global semakin menuntut sumber daya manusia (SDM) memiliki kemampuan yang relevan dengan kebutuhan industri. Peluang bekerja di LN...",
+      "date_published": "2026-12-05T04:52:55Z"
+    },
+    {
+      "id": "https://www.viva.co.id/bola/1948620-blak-blakan-shin-tae-yong-akui-kecewa-dengan-performa-pratama-arhan-cs",
+      "url": "https://www.viva.co.id/bola/1948620-blak-blakan-shin-tae-yong-akui-kecewa-dengan-performa-pratama-arhan-cs",
+      "title": "Blak-blakan, Shin Tae-yong Akui Kecewa dengan Performa Pratama Arhan Cs",
+      "summary": "Shin Tae-yong kecewa dengan performa Persija setelah ditahan Bhayangkara FC 0-0. Meski gagal meraih tiga poin, Pratama Arhan cs masih memimpin klasemen Super League.",
+      "content_text": "Shin Tae-yong kecewa dengan performa Persija setelah ditahan Bhayangkara FC 0-0. Meski gagal meraih tiga poin, Pratama Arhan cs masih memimpin klasemen Super League.",
+      "date_published": "2026-12-05T04:48:27Z"
+    },
+    {
+      "id": "https://www.viva.co.id/bola/1948619-jelang-kontra-coventry-city-pochettino-ungkap-perkembangan-pemulihan-benjamin-sesko",
+      "url": "https://www.viva.co.id/bola/1948619-jelang-kontra-coventry-city-pochettino-ungkap-perkembangan-pemulihan-benjamin-sesko",
+      "title": "Jelang Kontra Coventry City, Pochettino Ungkap Perkembangan Pemulihan Benjamin Sesko",
+      "summary": "Menjelang laga pekan ke-14 Liga Inggris melawan Coventry City, pelatih Manchester United Mauricio Pochettino ungkap Perkembangan penyerang Benjamin Sesko.",
+      "content_text": "Menjelang laga pekan ke-14 Liga Inggris melawan Coventry City, pelatih Manchester United Mauricio Pochettino ungkap Perkembangan penyerang Benjamin Sesko.",
+      "date_published": "2026-12-05T04:47:44Z"
+    },
+    {
+      "id": "https://www.viva.co.id/gaya-hidup/showbiz/1948618-nabilah-ayu-eks-jkt48-gelar-konser-dadakan-di-depan-calon-petugas-haji-2027",
+      "url": "https://www.viva.co.id/gaya-hidup/showbiz/1948618-nabilah-ayu-eks-jkt48-gelar-konser-dadakan-di-depan-calon-petugas-haji-2027",
+      "title": "Nabilah Ayu Eks JKT48 Gelar Konser Dadakan di Depan Calon Petugas Haji 2027",
+      "summary": "Nabilah Ayu eks JKT48 mencuri perhatian saat pelatihan PPIH 2027. Ia mendadak menyanyikan lagu Heavy Rotation di depan Wamenhaj dan peserta. Simak selengkapnya.",
+      "content_text": "Nabilah Ayu eks JKT48 mencuri perhatian saat pelatihan PPIH 2027. Ia mendadak menyanyikan lagu Heavy Rotation di depan Wamenhaj dan peserta. Simak selengkapnya.",
+      "date_published": "2026-12-05T04:44:39Z"
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1948617-warga-dki-jakarta-harus-tahu-ini-11-kantong-parkir-saat-perayaan-natal-tiberias-di-gbk-nanti-malam",
+      "url": "https://www.viva.co.id/berita/nasional/1948617-warga-dki-jakarta-harus-tahu-ini-11-kantong-parkir-saat-perayaan-natal-tiberias-di-gbk-nanti-malam",
+      "title": "Warga DKI Jakarta Harus Tahu! Ini 11 Kantong Parkir saat Perayaan Natal Tiberias di GBK Nanti Malam",
+      "summary": "Warga DKI Jakarta yang menghadiri perayaan Natal Tiberias 2026 digelar di Stadion Utama Gelora Bung Karno (GBK), Jakarta, malam ini (5/12/2026), harus tahu",
+      "content_text": "Warga DKI Jakarta yang menghadiri perayaan Natal Tiberias 2026 digelar di Stadion Utama Gelora Bung Karno (GBK), Jakarta, malam ini (5/12/2026), harus tahu",
+      "date_published": "2026-12-05T04:37:14Z"
+    },
+    {
+      "id": "https://www.viva.co.id/berita/dunia/1948616-akibat-konsumsi-miras-oplosan-sedikitnya-25-orang-tewas-di-odisha-india",
+      "url": "https://www.viva.co.id/berita/dunia/1948616-akibat-konsumsi-miras-oplosan-sedikitnya-25-orang-tewas-di-odisha-india",
+      "title": "Akibat Konsumsi Miras Oplosan, Sedikitnya 25 Orang Tewas di Odisha, India",
+      "summary": "Diduga mengonsumsi minuman keras oplosan, sedikitnya 25 orang meninggal dunia di Odisha, pesisir timur India, kata sejumlah pejabat setempat, Jumat (4/12).",
+      "content_text": "Diduga mengonsumsi minuman keras oplosan, sedikitnya 25 orang meninggal dunia di Odisha, pesisir timur India, kata sejumlah pejabat setempat, Jumat (4/12).",
+      "date_published": "2026-12-05T04:35:52Z"
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1948612-melalui-loka-mbg-kepala-bgn-ingin-petani-hingga-nelayan-cuan",
+      "url": "https://www.viva.co.id/berita/nasional/1948612-melalui-loka-mbg-kepala-bgn-ingin-petani-hingga-nelayan-cuan",
+      "title": "Melalui Loka MBG, Kepala BGN Ingin Petani Hingga Nelayan Cuan",
+      "summary": "Badan Gizi Nasional (BGN) tengah menyiapkan Loka MBG sebagai mekanisme penguatan rantai pasok bahan pangan untuk mendukung pelaksanaan Program Makan Bergizi Gratis (MBG).",
+      "content_text": "Badan Gizi Nasional (BGN) tengah menyiapkan Loka MBG sebagai mekanisme penguatan rantai pasok bahan pangan untuk mendukung pelaksanaan Program Makan Bergizi Gratis (MBG).",
+      "date_published": "2026-12-05T04:35:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1948615-antusiasme-peserta-sambut-pertamina-eco-runfest-2026-isi-race-pack-collection-jadi-perbincangan",
+      "url": "https://www.viva.co.id/berita/nasional/1948615-antusiasme-peserta-sambut-pertamina-eco-runfest-2026-isi-race-pack-collection-jadi-perbincangan",
+      "title": "Antusiasme Peserta Sambut Pertamina Eco RunFest 2026, Isi Race Pack Collection Jadi Perbincangan",
+      "summary": "Antusiasme peserta mulai terasa menjelang penyelenggaraan Pertamina Eco RunFest 2026. Sejumlah peserta mengaku senang dengan proses pengambilan perlengkapan",
+      "content_text": "Antusiasme peserta mulai terasa menjelang penyelenggaraan Pertamina Eco RunFest 2026. Sejumlah peserta mengaku senang dengan proses pengambilan perlengkapan",
+      "date_published": "2026-12-05T04:28:56Z"
+    },
+    {
+      "id": "https://www.viva.co.id/bola/1948614-tiga-tahun-menetap-di-bandung-ini-pengakuan-jujur-igor-tolic-soal-kota-kembang",
+      "url": "https://www.viva.co.id/bola/1948614-tiga-tahun-menetap-di-bandung-ini-pengakuan-jujur-igor-tolic-soal-kota-kembang",
+      "title": "Tiga Tahun Menetap di Bandung, Ini Pengakuan Jujur Igor Tolic soal Kota Kembang",
+      "summary": "Tiga tahun menetap di Bandung, pelatih Persib Bandung Igor Tolic anggap Kota Kembang sebagai rumah kedua di Indonesia. Igor mengalami kedekatan emosional dengan Bandung.",
+      "content_text": "Tiga tahun menetap di Bandung, pelatih Persib Bandung Igor Tolic anggap Kota Kembang sebagai rumah kedua di Indonesia. Igor mengalami kedekatan emosional dengan Bandung.",
+      "date_published": "2026-12-05T04:24:02Z"
+    },
+    {
+      "id": "https://www.viva.co.id/gaya-hidup/showbiz/1948606-feni-rose-langsung-minta-maaf-usai-putrinya-diduga-terlibat-bullying-begini-isi-percakapannya",
+      "url": "https://www.viva.co.id/gaya-hidup/showbiz/1948606-feni-rose-langsung-minta-maaf-usai-putrinya-diduga-terlibat-bullying-begini-isi-percakapannya",
+      "title": "Feni Rose Langsung Minta Maaf usai Putrinya Diduga Terlibat Bullying, Begini Isi Percakapannya",
+      "summary": "Feni Rose langsung menyampaikan permintaan maaf setelah seorang warganet mengaku pernah menjadi korban bullying putrinya saat SMA. Begini isi percakapan mereka.",
+      "content_text": "Feni Rose langsung menyampaikan permintaan maaf setelah seorang warganet mengaku pernah menjadi korban bullying putrinya saat SMA. Begini isi percakapan mereka.",
+      "date_published": "2026-12-05T04:14:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/berita/dunia/1948610-disidang-senat-as-jensen-huang-akui-hubungan-seksual-dengan-alice-huang-tapi-tak-ada-cinta",
+      "url": "https://www.viva.co.id/berita/dunia/1948610-disidang-senat-as-jensen-huang-akui-hubungan-seksual-dengan-alice-huang-tapi-tak-ada-cinta",
+      "title": "Disidang Senat AS, Jensen Huang Akui Hubungan Seksual dengan Alice Huang, Tapi Tak Ada Cinta",
+      "summary": "CEO Nvidia, Jensen Huang, mengungkapkan bahwa dirinya dan mantan eksekutif Megaspeed, Alice Huang, tidak memiliki hubungan asmara saat menjalin hubungan seksual",
+      "content_text": "CEO Nvidia, Jensen Huang, mengungkapkan bahwa dirinya dan mantan eksekutif Megaspeed, Alice Huang, tidak memiliki hubungan asmara saat menjalin hubungan seksual",
+      "date_published": "2026-12-05T04:10:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/berita/dunia/1948613-telah-berlaku-berabad-abad-inggris-cabut-aturan-batasi-wewenang-pm-beragama-katolik-dan-yahudi",
+      "url": "https://www.viva.co.id/berita/dunia/1948613-telah-berlaku-berabad-abad-inggris-cabut-aturan-batasi-wewenang-pm-beragama-katolik-dan-yahudi",
+      "title": "Telah Berlaku Berabad-abad, Inggris Cabut Aturan Batasi Wewenang PM Beragama Katolik dan Yahudi",
+      "summary": "Selama berabad-abad di Inggris ada aturan yang melarang perdana menteri beragama Katolik Roma dan Yahudi memberikan saran kepada raja terkait pengangkatan pejabat tinggi",
+      "content_text": "Selama berabad-abad di Inggris ada aturan yang melarang perdana menteri beragama Katolik Roma dan Yahudi memberikan saran kepada raja terkait pengangkatan pejabat tinggi",
+      "date_published": "2026-12-05T04:07:40Z"
+    },
+    {
+      "id": "https://www.viva.co.id/otomotif/1948605-byd-siapkan-atto-2-buatan-subang-meluncur-2027",
+      "url": "https://www.viva.co.id/otomotif/1948605-byd-siapkan-atto-2-buatan-subang-meluncur-2027",
+      "title": "BYD Siapkan Atto 2 Buatan Subang, Meluncur 2027",
+      "summary": "BYD memastikan Atto 2 akan diproduksi di Indonesia menggunakan fasilitas pabrik Subang. Model ini disiapkan untuk memperluas lini mobil listrik lokal pada 2027.",
+      "content_text": "BYD memastikan Atto 2 akan diproduksi di Indonesia menggunakan fasilitas pabrik Subang. Model ini disiapkan untuk memperluas lini mobil listrik lokal pada 2027.",
+      "date_published": "2026-12-05T04:04:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/bola/1948608-cristiano-ronaldo-cetak-gol-ke-988-tinggal-12-gol-lagi-menuju-rekor-1000",
+      "url": "https://www.viva.co.id/bola/1948608-cristiano-ronaldo-cetak-gol-ke-988-tinggal-12-gol-lagi-menuju-rekor-1000",
+      "title": "Cristiano Ronaldo Cetak Gol ke-988, Tinggal 12 Gol Lagi Menuju Rekor 1.000",
+      "summary": "Cristiano Ronaldo mencetak gol ke-988 saat membawa Al Nassr menang atas Al Qadsiah. Kini, kapten Portugal itu hanya membutuhkan 12 gol lagi untuk mencapai 1.000 gol.",
+      "content_text": "Cristiano Ronaldo mencetak gol ke-988 saat membawa Al Nassr menang atas Al Qadsiah. Kini, kapten Portugal itu hanya membutuhkan 12 gol lagi untuk mencapai 1.000 gol.",
+      "date_published": "2026-12-05T04:00:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/bisnis/1948611-sudaryono-hampir-100-persen-bahan-baku-mbg-diserap-umkm-dan-petani",
+      "url": "https://www.viva.co.id/bisnis/1948611-sudaryono-hampir-100-persen-bahan-baku-mbg-diserap-umkm-dan-petani",
+      "title": "Sudaryono: Hampir 100 Persen Bahan Baku MBG Diserap UMKM dan Petani",
+      "summary": "Pelaksanaan Program Makan Bergizi Gratis (MBG) turut membuka peluang ekonomi bagi pelaku usaha lokal melalui penyerapan bahan baku pangan dari masyarakat. BGN",
+      "content_text": "Pelaksanaan Program Makan Bergizi Gratis (MBG) turut membuka peluang ekonomi bagi pelaku usaha lokal melalui penyerapan bahan baku pangan dari masyarakat. BGN",
+      "date_published": "2026-12-05T03:40:37Z"
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1948590-pasca-insiden-di-kendari-pemerintah-siapkan-pemulihan-mental-dan-pemulangan-250-mahasiswa-papua",
+      "url": "https://www.viva.co.id/berita/nasional/1948590-pasca-insiden-di-kendari-pemerintah-siapkan-pemulihan-mental-dan-pemulangan-250-mahasiswa-papua",
+      "title": "Pasca Insiden di Kendari, Pemerintah Siapkan Pemulihan Mental dan Pemulangan 250 Mahasiswa Papua",
+      "summary": "Pemerintah pusat bersama enam pemerintah provinsi di Tanah Papua tengah membahas upaya pemulihan psikologis dan rencana pemulangan sekitar 250 mahasiswa Papua dari Sultra",
+      "content_text": "Pemerintah pusat bersama enam pemerintah provinsi di Tanah Papua tengah membahas upaya pemulihan psikologis dan rencana pemulangan sekitar 250 mahasiswa Papua dari Sultra",
+      "date_published": "2026-12-05T03:40:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/bisnis/1948609-bawa-hilirisasi-mineral-ke-danantara-naf-2026-mind-id-bidik-investasi-us30-miliar",
+      "url": "https://www.viva.co.id/bisnis/1948609-bawa-hilirisasi-mineral-ke-danantara-naf-2026-mind-id-bidik-investasi-us30-miliar",
+      "title": "Bawa Hilirisasi Mineral ke Danantara NAF 2026, MIND ID Bidik Investasi US$30 Miliar",
+      "summary": "Holding Industri Pertambangan Indonesia PT Mineral Industri Indonesia (Persero) atau MIND ID bawa hilirisasi mineral di Danantara New Asia Forum (NAF) 2026.",
+      "content_text": "Holding Industri Pertambangan Indonesia PT Mineral Industri Indonesia (Persero) atau MIND ID bawa hilirisasi mineral di Danantara New Asia Forum (NAF) 2026.",
+      "date_published": "2026-12-05T03:36:22Z"
+    },
+    {
+      "id": "https://www.viva.co.id/otomotif/1948598-perpanjang-sim-bisa-lewat-hp-kapan-kartunya-dicetak-dan-dikirim",
+      "url": "https://www.viva.co.id/otomotif/1948598-perpanjang-sim-bisa-lewat-hp-kapan-kartunya-dicetak-dan-dikirim",
+      "title": "Perpanjang SIM BIsa Lewat HP, Kapan Kartunya Dicetak dan Dikirim?",
+      "summary": "Perpanjang SIM kini bisa dilakukan lewat aplikasi Digital Korlantas Polri. Namun, sebelum dikirim ke rumah, kartu harus melewati sejumlah tahapan pemeriksaan dan pencetak",
+      "content_text": "Perpanjang SIM kini bisa dilakukan lewat aplikasi Digital Korlantas Polri. Namun, sebelum dikirim ke rumah, kartu harus melewati sejumlah tahapan pemeriksaan dan pencetak",
+      "date_published": "2026-12-05T03:36:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/bola/1948600-shin-tae-yong-tak-bisa-berkata-kata-usai-pratama-arhan-kena-kartu-merah-dalam-hitungan-detik",
+      "url": "https://www.viva.co.id/bola/1948600-shin-tae-yong-tak-bisa-berkata-kata-usai-pratama-arhan-kena-kartu-merah-dalam-hitungan-detik",
+      "title": "Shin Tae-yong Tak Bisa Berkata-kata usai Pratama Arhan Kena Kartu Merah dalam Hitungan Detik",
+      "summary": "Shin Tae-yong mengaku tak banyak bisa berkata-kata setelah Pratama Arhan mendapat kartu merah sesaat usai masuk sebagai pemain pengganti saat Persija ditahan Bhayangkara.",
+      "content_text": "Shin Tae-yong mengaku tak banyak bisa berkata-kata setelah Pratama Arhan mendapat kartu merah sesaat usai masuk sebagai pemain pengganti saat Persija ditahan Bhayangkara.",
+      "date_published": "2026-12-05T03:30:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1948604-kakorlantas-cek-kesiapan-tol-jawa-tengah-hingga-yogyakarta-jelang-libur-nataru-hal-ini-jadi-perhatian",
+      "url": "https://www.viva.co.id/berita/nasional/1948604-kakorlantas-cek-kesiapan-tol-jawa-tengah-hingga-yogyakarta-jelang-libur-nataru-hal-ini-jadi-perhatian",
+      "title": "Kakorlantas Cek Kesiapan Tol Jawa Tengah hingga Yogyakarta Jelang Libur Nataru, Hal Ini Jadi Perhatian",
+      "summary": "Kakorlantas Polri mengecek kesiapan jalur tol di wilayah Jawa Tengah hingga Daerah Istimewa Yogyakarta (DIY) menjelang libur Natal 2026 dan Tahun Baru 2027 (Nataru).",
+      "content_text": "Kakorlantas Polri mengecek kesiapan jalur tol di wilayah Jawa Tengah hingga Daerah Istimewa Yogyakarta (DIY) menjelang libur Natal 2026 dan Tahun Baru 2027 (Nataru).",
+      "date_published": "2026-12-05T03:23:37Z"
+    },
+    {
+      "id": "https://www.viva.co.id/gaya-hidup/showbiz/1948603-pengakuan-sosok-diduga-korban-bullying-anak-feni-rose-cerita-masa-sma-masih-membekas-hingga-kini",
+      "url": "https://www.viva.co.id/gaya-hidup/showbiz/1948603-pengakuan-sosok-diduga-korban-bullying-anak-feni-rose-cerita-masa-sma-masih-membekas-hingga-kini",
+      "title": "Pengakuan Sosok Diduga Korban Bullying Anak Feni Rose, Cerita Masa SMA Masih Membekas hingga Kini",
+      "summary": "Seorang warganet mengaku pernah menjadi korban bullying oleh putri Feni Rose saat SMA. Ia mengungkap pengalaman dan percakapannya dengan sang presenter.",
+      "content_text": "Seorang warganet mengaku pernah menjadi korban bullying oleh putri Feni Rose saat SMA. Ia mengungkap pengalaman dan percakapannya dengan sang presenter.",
+      "date_published": "2026-12-05T03:17:01Z"
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1948602-gunung-semeru-erupsi-lagi-awan-panas-meluncur-sejauh-5-kilometer",
+      "url": "https://www.viva.co.id/berita/nasional/1948602-gunung-semeru-erupsi-lagi-awan-panas-meluncur-sejauh-5-kilometer",
+      "title": "Gunung Semeru Erupsi Lagi, Awan Panas Meluncur Sejauh 5 Kilometer",
+      "summary": "Gunung Semeru kembali mengalami erupsi pada Sabtu (5/12). Letusan tersebut disertai luncuran awan panas sejauh 5 kilometer ke arah tenggara atau kawasan Besuk Kobokan.",
+      "content_text": "Gunung Semeru kembali mengalami erupsi pada Sabtu (5/12). Letusan tersebut disertai luncuran awan panas sejauh 5 kilometer ke arah tenggara atau kawasan Besuk Kobokan.",
+      "date_published": "2026-12-05T03:15:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/berita/metro/1948599-kabur-ke-bali-buronan-kasus-pengeroyokan-remaja-di-bandung-akhirnya-ditangkap",
+      "url": "https://www.viva.co.id/berita/metro/1948599-kabur-ke-bali-buronan-kasus-pengeroyokan-remaja-di-bandung-akhirnya-ditangkap",
+      "title": "Kabur ke Bali, Buronan Kasus Pengeroyokan Remaja di Bandung Akhirnya Ditangkap",
+      "summary": "Satreskrim Polrestabes Bandung menangkap satu buronan kasus pengeroyokan yang menewaskan remaja berinisial RDP (17) di Kecamatan Cicendo, Kota Bandung",
+      "content_text": "Satreskrim Polrestabes Bandung menangkap satu buronan kasus pengeroyokan yang menewaskan remaja berinisial RDP (17) di Kecamatan Cicendo, Kota Bandung",
+      "date_published": "2026-12-05T03:10:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1948601-update-data-kericuhan-di-papua-polri-62-orang-meninggal-69-luka-luka-277-bangunan-alami-kerusakan",
+      "url": "https://www.viva.co.id/berita/nasional/1948601-update-data-kericuhan-di-papua-polri-62-orang-meninggal-69-luka-luka-277-bangunan-alami-kerusakan",
+      "title": "Update Data Kericuhan di Papua, Polri: 62 Orang Meninggal, 69 Luka-luka, 277 Bangunan Alami Kerusakan",
+      "summary": "Polri mengungkapkan soal update data terkait kericuhan yang terjadi di sejumlah wilayah Papua. Hal itu langsung disampaikan Kadiv Humas Polri Irjen Pol Johnny",
+      "content_text": "Polri mengungkapkan soal update data terkait kericuhan yang terjadi di sejumlah wilayah Papua. Hal itu langsung disampaikan Kadiv Humas Polri Irjen Pol Johnny",
+      "date_published": "2026-12-05T03:07:12Z"
+    },
+    {
+      "id": "https://www.viva.co.id/bola/1948595-persebaya-dihantam-badai-cedera-jelang-lawan-persib-igor-tolic-diuntungkan",
+      "url": "https://www.viva.co.id/bola/1948595-persebaya-dihantam-badai-cedera-jelang-lawan-persib-igor-tolic-diuntungkan",
+      "title": "Persebaya Dihantam Badai Cedera Jelang Lawan Persib, Igor Tolic Diuntungkan",
+      "summary": "Persebaya Surabaya terancam kehilangan empat pemain asing saat menjamu Persib Bandung di Super League 2026-2027. Yuran, Jefferson, Walber, dan Gledson bermasalah dengan k",
+      "content_text": "Persebaya Surabaya terancam kehilangan empat pemain asing saat menjamu Persib Bandung di Super League 2026-2027. Yuran, Jefferson, Walber, dan Gledson bermasalah dengan k",
+      "date_published": "2026-12-05T03:02:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1948597-komentar-menohok-pengamat-terkait-pernyataan-jokowi-soal-tingkah-listyo-sigit",
+      "url": "https://www.viva.co.id/berita/nasional/1948597-komentar-menohok-pengamat-terkait-pernyataan-jokowi-soal-tingkah-listyo-sigit",
+      "title": "Komentar Menohok Pengamat Terkait Pernyataan Jokowi Soal Tingkah Listyo Sigit",
+      "summary": "Usai mantan Presiden ke-7 Joko Widodo (Jokowi) komentari dugaan tingkah Eks Kapolri Listyo Sigit membuat makar pemerintahan Indonesia hingga dugaan melakukan",
+      "content_text": "Usai mantan Presiden ke-7 Joko Widodo (Jokowi) komentari dugaan tingkah Eks Kapolri Listyo Sigit membuat makar pemerintahan Indonesia hingga dugaan melakukan",
+      "date_published": "2026-12-05T02:54:42Z"
+    },
+    {
+      "id": "https://www.viva.co.id/otomotif/1948596-diler-lexus-mulai-berguguran-di-china-mobil-banyak-didiskon-sampai-rp200-jutaan",
+      "url": "https://www.viva.co.id/otomotif/1948596-diler-lexus-mulai-berguguran-di-china-mobil-banyak-didiskon-sampai-rp200-jutaan",
+      "title": "Diler Lexus Mulai Berguguran di China, Mobil Banyak Didiskon sampai Rp200 Jutaan",
+      "summary": "Lexus mulai tertekan di China. Penjualan turun, dealer berguguran, dan diskon mobil mewah asal Jepang ini mencapai Rp277 juta akibat persaingan ketat merek lokal.",
+      "content_text": "Lexus mulai tertekan di China. Penjualan turun, dealer berguguran, dan diskon mobil mewah asal Jepang ini mencapai Rp277 juta akibat persaingan ketat merek lokal.",
+      "date_published": "2026-12-05T02:49:15Z"
+    },
+    {
+      "id": "https://www.viva.co.id/bisnis/1948588-pertamina-eco-runfest-2026-dorong-gaya-hidup-ramah-lingkungan",
+      "url": "https://www.viva.co.id/bisnis/1948588-pertamina-eco-runfest-2026-dorong-gaya-hidup-ramah-lingkungan",
+      "title": "Pertamina Eco RunFest 2026, Dorong Gaya Hidup Ramah Lingkungan",
+      "summary": "PT Pertamina (Persero) kembali menghadirkan Pertamina Eco RunFest 2026. Mengusung tema Spark the Change and Leave Zero Trace kegiatan ini bawa misi tersendiri",
+      "content_text": "PT Pertamina (Persero) kembali menghadirkan Pertamina Eco RunFest 2026. Mengusung tema Spark the Change and Leave Zero Trace kegiatan ini bawa misi tersendiri",
+      "date_published": "2026-12-05T02:30:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/bola/1948589-persija-lolos-12-besar-ileague-cup-shin-tae-yong-belum-mau-pasang-target-tinggi",
+      "url": "https://www.viva.co.id/bola/1948589-persija-lolos-12-besar-ileague-cup-shin-tae-yong-belum-mau-pasang-target-tinggi",
+      "title": "Persija Lolos 12 Besar I.League Cup, Shin Tae-yong Belum Mau Pasang Target Tinggi",
+      "summary": "Persija Jakarta lolos sebagai juara Grup A I.League Cup 2026-2027 dan akan menghadapi Bali United di 12 besar. Shin Tae-yong memilih rotasi dan belum memasang target ting",
+      "content_text": "Persija Jakarta lolos sebagai juara Grup A I.League Cup 2026-2027 dan akan menghadapi Bali United di 12 besar. Shin Tae-yong memilih rotasi dan belum memasang target ting",
+      "date_published": "2026-12-05T02:30:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/gaya-hidup/showbiz/1948582-bukan-karena-kualitas-sekolah-arumi-bachsin-ungkap-alasan-tak-pilih-sekolah-negeri-untuk-anak",
+      "url": "https://www.viva.co.id/gaya-hidup/showbiz/1948582-bukan-karena-kualitas-sekolah-arumi-bachsin-ungkap-alasan-tak-pilih-sekolah-negeri-untuk-anak",
+      "title": "Bukan karena Kualitas Sekolah, Arumi Bachsin Ungkap Alasan Tak Pilih Sekolah Negeri untuk Anak",
+      "summary": "Arumi Bachsin mengungkap alasan memilih sekolah swasta untuk anak-anaknya. Ia ingin menghindari perlakuan berbeda karena statusnya sebagai istri pejabat.",
+      "content_text": "Arumi Bachsin mengungkap alasan memilih sekolah swasta untuk anak-anaknya. Ia ingin menghindari perlakuan berbeda karena statusnya sebagai istri pejabat.",
+      "date_published": "2026-12-05T02:00:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1948586-orang-terdekatnya-diperiksa-dalam-kasus-dugaan-makar-dan-penyadapan-jokowi-hormati-proses-hukum",
+      "url": "https://www.viva.co.id/berita/nasional/1948586-orang-terdekatnya-diperiksa-dalam-kasus-dugaan-makar-dan-penyadapan-jokowi-hormati-proses-hukum",
+      "title": "Orang Terdekatnya Diperiksa dalam Kasus Dugaan Makar dan Penyadapan, Jokowi Hormati Proses Hukum",
+      "summary": "Presiden ke-7 RI, Joko Widodo (Jokowi), angkat bicara mengenai pemeriksaan sejumlah orang terdekatnya oleh kepolisian terkait kasus dugaan penyadapan ilegal dan makar",
+      "content_text": "Presiden ke-7 RI, Joko Widodo (Jokowi), angkat bicara mengenai pemeriksaan sejumlah orang terdekatnya oleh kepolisian terkait kasus dugaan penyadapan ilegal dan makar",
+      "date_published": "2026-12-05T02:00:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/bola/1948587-teja-paku-alam-masuk-3-besar-kiper-dengan-penyelamatan-terbanyak-di-acl-2-ini-catatannya",
+      "url": "https://www.viva.co.id/bola/1948587-teja-paku-alam-masuk-3-besar-kiper-dengan-penyelamatan-terbanyak-di-acl-2-ini-catatannya",
+      "title": "Teja Paku Alam Masuk 3 Besar Kiper dengan Penyelamatan Terbanyak di ACL 2, Ini Catatannya",
+      "summary": "Teja Paku Alam mencatat 21 penyelamatan bersama Persib Bandung di ACL 2 2026-2027. Ia masuk tiga besar dan hanya terpaut dua penyelamatan dari posisi teratas.",
+      "content_text": "Teja Paku Alam mencatat 21 penyelamatan bersama Persib Bandung di ACL 2 2026-2027. Ia masuk tiga besar dan hanya terpaut dua penyelamatan dari posisi teratas.",
+      "date_published": "2026-12-05T02:00:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/bola/1948585-pratama-arhan-kena-kartu-merah-kilat-di-persija-kisah-kelam-di-liga-korea-terulang",
+      "url": "https://www.viva.co.id/bola/1948585-pratama-arhan-kena-kartu-merah-kilat-di-persija-kisah-kelam-di-liga-korea-terulang",
+      "title": "Pratama Arhan Kena Kartu Merah Kilat di Persija, Kisah Kelam di Liga Korea Terulang",
+      "summary": "Pratama Arhan mendapat kartu merah langsung beberapa detik setelah masuk saat Persija melawan Bhayangkara FC. Insiden ini mengingatkan kejadian serupa di Liga Korea 2024.",
+      "content_text": "Pratama Arhan mendapat kartu merah langsung beberapa detik setelah masuk saat Persija melawan Bhayangkara FC. Insiden ini mengingatkan kejadian serupa di Liga Korea 2024.",
+      "date_published": "2026-12-05T01:32:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/berita/dunia/1948584-dpr-as-rilis-transkip-kesaksian-bos-nvidia-terungkap-pengakuan-soal-alice-huang",
+      "url": "https://www.viva.co.id/berita/dunia/1948584-dpr-as-rilis-transkip-kesaksian-bos-nvidia-terungkap-pengakuan-soal-alice-huang",
+      "title": "DPR AS Rilis Transkip Kesaksian Bos Nvidia, Terungkap Pengakuan soal Alice Huang",
+      "summary": "Komite Hubungan Luar Negeri DPR Amerika Serikat (AS) merilis transkrip pemeriksaan tertutup terhadap CEO Nvidia, Jensen Huang yang berlangsung pada Selasa (1/12) lalu.",
+      "content_text": "Komite Hubungan Luar Negeri DPR Amerika Serikat (AS) merilis transkrip pemeriksaan tertutup terhadap CEO Nvidia, Jensen Huang yang berlangsung pada Selasa (1/12) lalu.",
+      "date_published": "2026-12-05T01:30:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/otomotif/1948528-terpopuler-saldo-e-toll-kurang-di-gerbang-tol-hingga-mobil-listrik-baru-2026",
+      "url": "https://www.viva.co.id/otomotif/1948528-terpopuler-saldo-e-toll-kurang-di-gerbang-tol-hingga-mobil-listrik-baru-2026",
+      "title": "Terpopuler: Saldo E-Toll Kurang di Gerbang Tol hingga Mobil Listrik Baru 2026",
+      "summary": "Tiga artikel terpopuler VIVA Otomotif membahas risiko mundur saat saldo e-toll kurang, kejadian di Tol PIK, serta deretan mobil listrik baru sepanjang 2026.",
+      "content_text": "Tiga artikel terpopuler VIVA Otomotif membahas risiko mundur saat saldo e-toll kurang, kejadian di Tol PIK, serta deretan mobil listrik baru sepanjang 2026.",
+      "date_published": "2026-12-05T01:15:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/gaya-hidup/games/1948569-5-mobil-sport-terbaik-di-gta-6-untuk-menang-balapan-jalanan-ini-lokasi-menemukannya",
+      "url": "https://www.viva.co.id/gaya-hidup/games/1948569-5-mobil-sport-terbaik-di-gta-6-untuk-menang-balapan-jalanan-ini-lokasi-menemukannya",
+      "title": "5 Mobil Sport Terbaik di GTA 6 untuk Menang Balapan Jalanan, Ini Lokasi Menemukannya",
+      "summary": "Cari lima mobil sport terbaik di GTA 6 untuk balapan jalanan, mulai dari Pfister Comet S2 hingga Class Act Comet. Simak statistik, lokasi, dan syarat mendapatkannya.",
+      "content_text": "Cari lima mobil sport terbaik di GTA 6 untuk balapan jalanan, mulai dari Pfister Comet S2 hingga Class Act Comet. Simak statistik, lokasi, dan syarat mendapatkannya.",
+      "date_published": "2026-12-05T01:06:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/berita/dunia/1948557-bos-nvidia-jensen-huang-akui-chip-ai-yang-dibatasi-as-diselundupkan-ke-china",
+      "url": "https://www.viva.co.id/berita/dunia/1948557-bos-nvidia-jensen-huang-akui-chip-ai-yang-dibatasi-as-diselundupkan-ke-china",
+      "title": "Bos Nvidia Jensen Huang Akui Chip AI yang Dibatasi AS Diselundupkan ke China",
+      "summary": "Bos Nvidia, Jensen Huang, mengungkapkan keyakinannya bahwa chip kecerdasan buatan (AI) buatan perusahaannya telah diselundupkan ke China. Baca selengkapnya",
+      "content_text": "Bos Nvidia, Jensen Huang, mengungkapkan keyakinannya bahwa chip kecerdasan buatan (AI) buatan perusahaannya telah diselundupkan ke China. Baca selengkapnya",
+      "date_published": "2026-12-05T01:00:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/bola/1948583-3-klub-kuat-ini-berpotensi-jadi-lawan-persib-bandung-di-16-besar-acl-2",
+      "url": "https://www.viva.co.id/bola/1948583-3-klub-kuat-ini-berpotensi-jadi-lawan-persib-bandung-di-16-besar-acl-2",
+      "title": "3 Klub Kuat Ini Berpotensi Jadi Lawan Persib Bandung di 16 Besar ACL 2",
+      "summary": "Persib Bandung berpeluang menghadapi BG Pathum United, Shanghai Shenhua, atau Phnom Penh Crown di 16 besar AFC Champions League 2 2026-2027. Drawing digelar 17 Desember.",
+      "content_text": "Persib Bandung berpeluang menghadapi BG Pathum United, Shanghai Shenhua, atau Phnom Penh Crown di 16 besar AFC Champions League 2 2026-2027. Drawing digelar 17 Desember.",
+      "date_published": "2026-12-05T01:00:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1948581-dprp-papua-tengah-jamin-kelangsungan-studi-mahasiswa-di-kendari-pasca-insiden",
+      "url": "https://www.viva.co.id/berita/nasional/1948581-dprp-papua-tengah-jamin-kelangsungan-studi-mahasiswa-di-kendari-pasca-insiden",
+      "title": "DPRP Papua Tengah Jamin Kelangsungan Studi Mahasiswa di Kendari Pasca Insiden",
+      "summary": "DPRP Provinsi Papua Tengah menjamin keberlanjutan pendidikan mahasiswa asal daerah tersebut yang sedang menempuh studi di Kota Kendari, Sulawesi Tenggara",
+      "content_text": "DPRP Provinsi Papua Tengah menjamin keberlanjutan pendidikan mahasiswa asal daerah tersebut yang sedang menempuh studi di Kota Kendari, Sulawesi Tenggara",
+      "date_published": "2026-12-05T00:35:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/bola/1948578-usai-kekalahan-dari-newcastle-pochettino-ingatkan-bruno-fernandes-kendalikan-emosi-di-lapangan",
+      "url": "https://www.viva.co.id/bola/1948578-usai-kekalahan-dari-newcastle-pochettino-ingatkan-bruno-fernandes-kendalikan-emosi-di-lapangan",
+      "title": "Usai Kekalahan dari Newcastle, Pochettino Ingatkan Bruno Fernandes Kendalikan Emosi di Lapangan",
+      "summary": "Mauricio Pochettino meminta Bruno Fernandes lebih empatik kepada wasit usai insiden saat Manchester United kalah dari Newcastle. Ia juga menyoroti kondisi mental tim.",
+      "content_text": "Mauricio Pochettino meminta Bruno Fernandes lebih empatik kepada wasit usai insiden saat Manchester United kalah dari Newcastle. Ia juga menyoroti kondisi mental tim.",
+      "date_published": "2026-12-05T00:32:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/gaya-hidup/1948574-akhir-pekan-bawa-kabar-baik-cek-peruntungan-cinta-dan-keuangan-12-shio-hari-ini",
+      "url": "https://www.viva.co.id/gaya-hidup/1948574-akhir-pekan-bawa-kabar-baik-cek-peruntungan-cinta-dan-keuangan-12-shio-hari-ini",
+      "title": "Akhir Pekan Bawa Kabar Baik! Cek Peruntungan Cinta dan Keuangan 12 Shio Hari Ini",
+      "summary": "Setiap shio memiliki peluang menjalani akhir pekan dengan baik selama mampu mengendalikan diri dan menentukan prioritas. Lantas, bagaimana peruntungan lengkap 12 shio?",
+      "content_text": "Setiap shio memiliki peluang menjalani akhir pekan dengan baik selama mampu mengendalikan diri dan menentukan prioritas. Lantas, bagaimana peruntungan lengkap 12 shio?",
+      "date_published": "2026-12-05T00:22:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/gaya-hidup/showbiz/1948580-cherly-juno-dan-suami-minta-waktu-6-bulan-untuk-pindah-dari-rumah-yang-digugat-ayahnya-ini-alasannya",
+      "url": "https://www.viva.co.id/gaya-hidup/showbiz/1948580-cherly-juno-dan-suami-minta-waktu-6-bulan-untuk-pindah-dari-rumah-yang-digugat-ayahnya-ini-alasannya",
+      "title": "Cherly Juno dan Suami Minta Waktu 6 Bulan untuk Pindah dari Rumah yang Digugat Ayahnya, Ini Alasannya!",
+      "summary": "Cherly Juno dan Arthur Chandra meminta waktu enam bulan untuk pindah dari rumah yang digugat ayah Arthur. Hunian baru mereka masih dalam proses pembangunan. Simak di sini",
+      "content_text": "Cherly Juno dan Arthur Chandra meminta waktu enam bulan untuk pindah dari rumah yang digugat ayah Arthur. Hunian baru mereka masih dalam proses pembangunan. Simak di sini",
+      "date_published": "2026-12-05T00:13:01Z"
+    },
+    {
+      "id": "https://www.viva.co.id/bola/1948579-mitchell-baker-raih-pengakuan-internasional-masuk-daftar-19-wonderkid-asia-dan-oseania",
+      "url": "https://www.viva.co.id/bola/1948579-mitchell-baker-raih-pengakuan-internasional-masuk-daftar-19-wonderkid-asia-dan-oseania",
+      "title": "Mitchell Baker Raih Pengakuan Internasional, Masuk Daftar 19 Wonderkid Asia dan Oseania",
+      "summary": "Mitchell Baker masuk daftar 19 talenta muda paling menjanjikan Asia dan Oseania versi Rising Ballers setelah tampil gemilang bersama Georgetown University dan Timnas Indo",
+      "content_text": "Mitchell Baker masuk daftar 19 talenta muda paling menjanjikan Asia dan Oseania versi Rising Ballers setelah tampil gemilang bersama Georgetown University dan Timnas Indo",
+      "date_published": "2026-12-05T00:02:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1948549-sikapi-peristiwa-di-kendari-dan-papua-pemerintah-imbau-masyarakat-tetap-tenang-dan-jaga-persatuan",
+      "url": "https://www.viva.co.id/berita/nasional/1948549-sikapi-peristiwa-di-kendari-dan-papua-pemerintah-imbau-masyarakat-tetap-tenang-dan-jaga-persatuan",
+      "title": "Sikapi Peristiwa di Kendari dan Papua, Pemerintah Imbau Masyarakat Tetap Tenang dan Jaga Persatuan",
+      "summary": "Kepala Bakom RI, Syahganda Nainggolan mengajak masyarakat untuk tetap tenang, tidak mudah terprovokasi, dan jaga persatuan menyusul insiden di Kendari hingga Papua",
+      "content_text": "Kepala Bakom RI, Syahganda Nainggolan mengajak masyarakat untuk tetap tenang, tidak mudah terprovokasi, dan jaga persatuan menyusul insiden di Kendari hingga Papua",
+      "date_published": "2026-12-05T00:00:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/bola/1948577-tampil-impresif-di-laliga-emil-audero-tetap-diminta-pelatih-rayo-vallecano-asah-kemampuan-ini",
+      "url": "https://www.viva.co.id/bola/1948577-tampil-impresif-di-laliga-emil-audero-tetap-diminta-pelatih-rayo-vallecano-asah-kemampuan-ini",
+      "title": "Tampil Impresif di LaLiga, Emil Audero Tetap Diminta Pelatih Rayo Vallecano Asah Kemampuan Ini",
+      "summary": "Pelatih Rayo Vallecano Benat San Jose memuji performa Emil Audero di LaLiga 2026-2027, namun menilai kiper Timnas Indonesia itu masih perlu meningkatkan distribusi bola.",
+      "content_text": "Pelatih Rayo Vallecano Benat San Jose memuji performa Emil Audero di LaLiga 2026-2027, namun menilai kiper Timnas Indonesia itu masih perlu meningkatkan distribusi bola.",
+      "date_published": "2026-12-04T23:26:30Z"
+    },
+    {
+      "id": "https://www.viva.co.id/gaya-hidup/1948573-asmara-makin-berbunga-tapi-keuangan-perlu-diwaspadai-cek-ramalan-12-zodiak-hari-ini",
+      "url": "https://www.viva.co.id/gaya-hidup/1948573-asmara-makin-berbunga-tapi-keuangan-perlu-diwaspadai-cek-ramalan-12-zodiak-hari-ini",
+      "title": "Asmara Makin Berbunga, Tapi Keuangan Perlu Diwaspadai! Cek Ramalan 12 Zodiak Hari Ini",
+      "summary": "Ada zodiak yang diprediksi menikmati suasana asmara lebih hangat, sementara sebagian lainnya perlu lebih berhati-hati dalam mengambil keputusan. Siapa saja yang dimaksud?",
+      "content_text": "Ada zodiak yang diprediksi menikmati suasana asmara lebih hangat, sementara sebagian lainnya perlu lebih berhati-hati dalam mengambil keputusan. Siapa saja yang dimaksud?",
+      "date_published": "2026-12-04T23:22:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/otomotif/1948525-jadwal-sim-keliling-sabtu-5-desember-2026-cek-lokasi-lengkapnya",
+      "url": "https://www.viva.co.id/otomotif/1948525-jadwal-sim-keliling-sabtu-5-desember-2026-cek-lokasi-lengkapnya",
+      "title": "Jadwal SIM Keliling Sabtu 5 Desember 2026, Cek Lokasi Lengkapnya",
+      "summary": "Jadwal SIM Keliling pada hari Sabtu 5 Desember 2026 di Jakarta, Bogor, Bekasi, dan Bandung. Cek lokasi pelayanan, syarat, serta biaya perpanjangan SIM.",
+      "content_text": "Jadwal SIM Keliling pada hari Sabtu 5 Desember 2026 di Jakarta, Bogor, Bekasi, dan Bandung. Cek lokasi pelayanan, syarat, serta biaya perpanjangan SIM.",
+      "date_published": "2026-12-04T23:05:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/gaya-hidup/digilife/1948565-bongkar-cara-kerja-scheduled-messages-whatsapp-benarkah-pesan-bisa-terkirim-sesuai-jadwal",
+      "url": "https://www.viva.co.id/gaya-hidup/digilife/1948565-bongkar-cara-kerja-scheduled-messages-whatsapp-benarkah-pesan-bisa-terkirim-sesuai-jadwal",
+      "title": "Bongkar Cara Kerja Scheduled Messages WhatsApp, Benarkah Pesan Bisa Terkirim Sesuai Jadwal?",
+      "summary": "WhatsApp menghadirkan Scheduled Messages untuk mengirim teks, foto, dan video otomatis sesuai jadwal. Simak cara kerja, batas waktu, keamanan, dan cara membatalkannya.",
+      "content_text": "WhatsApp menghadirkan Scheduled Messages untuk mengirim teks, foto, dan video otomatis sesuai jadwal. Simak cara kerja, batas waktu, keamanan, dan cara membatalkannya.",
+      "date_published": "2026-12-04T23:04:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1948568-awal-mula-kerusuhan-di-kendari-yang-meluas-ke-papua-ini-rangkaian-peristiwanya",
+      "url": "https://www.viva.co.id/berita/nasional/1948568-awal-mula-kerusuhan-di-kendari-yang-meluas-ke-papua-ini-rangkaian-peristiwanya",
+      "title": "Awal Mula Kerusuhan di Kendari yang Meluas ke Papua, Ini Rangkaian Peristiwanya",
+      "summary": "Hoaks 18 mahasiswa Papua tewas di Kendari memicu kerusuhan yang meluas. Polri mencatat 64 korban meninggal, 69 luka-luka di Papua, dan 11.111 pengungsi.",
+      "content_text": "Hoaks 18 mahasiswa Papua tewas di Kendari memicu kerusuhan yang meluas. Polri mencatat 64 korban meninggal, 69 luka-luka di Papua, dan 11.111 pengungsi.",
+      "date_published": "2026-12-04T23:00:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1948562-mpr-ungkap-alasan-di-balik-surat-gibran-bukan-semata-kesadaran-sendiri-untuk-mundur",
+      "url": "https://www.viva.co.id/berita/nasional/1948562-mpr-ungkap-alasan-di-balik-surat-gibran-bukan-semata-kesadaran-sendiri-untuk-mundur",
+      "title": "MPR Ungkap Alasan di Balik Surat Gibran, Bukan Semata Kesadaran Sendiri untuk Mundur",
+      "summary": "MPR menyebut surat berhenti Gibran tak lepas dari tekanan dinamika hukum dan politik. Seluruh rangkaian peristiwa akan dimasukkan dalam TAP pemberhentian.",
+      "content_text": "MPR menyebut surat berhenti Gibran tak lepas dari tekanan dinamika hukum dan politik. Seluruh rangkaian peristiwa akan dimasukkan dalam TAP pemberhentian.",
+      "date_published": "2026-12-04T22:30:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/gaya-hidup/showbiz/1948560-anak-feni-rose-diduga-pernah-bully-teman-sma-begini-respons-sang-presenter-saat-dihubungi-korban",
+      "url": "https://www.viva.co.id/gaya-hidup/showbiz/1948560-anak-feni-rose-diduga-pernah-bully-teman-sma-begini-respons-sang-presenter-saat-dihubungi-korban",
+      "title": "Anak Feni Rose Diduga Pernah Bully Teman SMA, Begini Respons Sang Presenter saat Dihubungi Korban",
+      "summary": "Unggahan warganet soal dugaan perundungan yang dialaminya saat SMA menyeret nama putri Feni Rose. Sang presenter merespons dengan meminta maaf melalui DM Instagram.",
+      "content_text": "Unggahan warganet soal dugaan perundungan yang dialaminya saat SMA menyeret nama putri Feni Rose. Sang presenter merespons dengan meminta maaf melalui DM Instagram.",
+      "date_published": "2026-12-04T22:05:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1948576-isi-pernyataan-lengkap-jokowi-soal-kasus-penyadapan-makar-hingga-pembunuhan-saya-sama-sekali-tidak-terkait",
+      "url": "https://www.viva.co.id/berita/nasional/1948576-isi-pernyataan-lengkap-jokowi-soal-kasus-penyadapan-makar-hingga-pembunuhan-saya-sama-sekali-tidak-terkait",
+      "title": "Isi Pernyataan Lengkap Jokowi soal Kasus Penyadapan, Makar hingga Pembunuhan: Saya Sama Sekali Tidak Terkait!",
+      "summary": "Presiden ke-7 RI Joko Widodo (Jokowi) akhirnya memberikan klarifikasi terkait namanya yang terseret dalam kasus dugaan penyadapan ilegal dan makar. Jokowi secara tegas...",
+      "content_text": "Presiden ke-7 RI Joko Widodo (Jokowi) akhirnya memberikan klarifikasi terkait namanya yang terseret dalam kasus dugaan penyadapan ilegal dan makar. Jokowi secara tegas...",
+      "date_published": "2026-12-04T22:05:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1948567-respons-tak-terduga-jokowi-soal-ajudan-dan-budie-arie-diperiksa-kasus-makar",
+      "url": "https://www.viva.co.id/berita/nasional/1948567-respons-tak-terduga-jokowi-soal-ajudan-dan-budie-arie-diperiksa-kasus-makar",
+      "title": "Respons Tak Terduga Jokowi Soal Ajudan dan Budie Arie Diperiksa Kasus Makar",
+      "summary": "Jokowi merespons pemeriksaan terhadap sejumlah orang dekatnya dalam kasus dugaan penyadapan ilegal dan makar yang menyeret mantan Kapolri Listyo Sigit cs.",
+      "content_text": "Jokowi merespons pemeriksaan terhadap sejumlah orang dekatnya dalam kasus dugaan penyadapan ilegal dan makar yang menyeret mantan Kapolri Listyo Sigit cs.",
+      "date_published": "2026-12-04T22:00:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/bisnis/1948561-ojk-ungkap-masih-ada-perusahaan-asuransi-belum-bereskan-laporan-keuangan-psak-117",
+      "url": "https://www.viva.co.id/bisnis/1948561-ojk-ungkap-masih-ada-perusahaan-asuransi-belum-bereskan-laporan-keuangan-psak-117",
+      "title": "OJK Ungkap Masih Ada Perusahaan Asuransi Belum Bereskan Laporan Keuangan PSAK 117",
+      "summary": "OJK mengungkapkan sejumlah kecil perusahaan asuransi saat ini belum menyelesaikan laporan keuangan PSAK 117. Kendala penerapan standar baru menjadi perhatian.",
+      "content_text": "OJK mengungkapkan sejumlah kecil perusahaan asuransi saat ini belum menyelesaikan laporan keuangan PSAK 117. Kendala penerapan standar baru menjadi perhatian.",
+      "date_published": "2026-12-04T22:00:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/sport/1948575-hari-pertama-dua-emas-warnai-prestasi-timnas-balap-sepeda-di-acc-track-asia-cup",
+      "url": "https://www.viva.co.id/sport/1948575-hari-pertama-dua-emas-warnai-prestasi-timnas-balap-sepeda-di-acc-track-asia-cup",
+      "title": "Hari Pertama ACC Track Asia Cup, Timnas Balap Sepeda Torehkan Dua Emas",
+      "summary": "Pada hari pertama kejuaraan, Jumat, tim nasional balap sepeda trek Indonesia berhasil merebut dua medali emas pada ajang 2026 ACC Track Asia Cup di Tagaytay Velodrome",
+      "content_text": "Pada hari pertama kejuaraan, Jumat, tim nasional balap sepeda trek Indonesia berhasil merebut dua medali emas pada ajang 2026 ACC Track Asia Cup di Tagaytay Velodrome",
+      "date_published": "2026-12-04T21:55:35Z"
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1948556-puan-maharani-minta-masyarakat-tak-termakan-hoaks-kerusuhan-papua-ajak-perkuat-persaudaraan",
+      "url": "https://www.viva.co.id/berita/nasional/1948556-puan-maharani-minta-masyarakat-tak-termakan-hoaks-kerusuhan-papua-ajak-perkuat-persaudaraan",
+      "title": "Puan Maharani Minta Masyarakat Tak Termakan Hoaks Kerusuhan Papua, Ajak Perkuat Persaudaraan",
+      "summary": "Ketua DPR Puan Maharani meminta masyarakat tidak termakan hoaks kerusuhan Papua dan Kendari serta mengajak semua pihak menjaga persaudaraan dan menahan diri.",
+      "content_text": "Ketua DPR Puan Maharani meminta masyarakat tidak termakan hoaks kerusuhan Papua dan Kendari serta mengajak semua pihak menjaga persaudaraan dan menahan diri.",
+      "date_published": "2026-12-04T21:00:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/gaya-hidup/games/1948564-minecraft-deep-freeze-segera-hadir-ini-bocoran-fitur-baru-yang-wajib-dicoba",
+      "url": "https://www.viva.co.id/gaya-hidup/games/1948564-minecraft-deep-freeze-segera-hadir-ini-bocoran-fitur-baru-yang-wajib-dicoba",
+      "title": "Minecraft Deep Freeze Segera Hadir, Ini Bocoran Fitur Baru yang Wajib Dicoba",
+      "summary": "Minecraft Deep Freeze rilis 8 Desember 2026 dengan gua es, Frostbite, blok bangunan baru, dan playlist Jukebox. Simak fitur utama update Minecraft 26.4 yang segera hadir.",
+      "content_text": "Minecraft Deep Freeze rilis 8 Desember 2026 dengan gua es, Frostbite, blok bangunan baru, dan playlist Jukebox. Simak fitur utama update Minecraft 26.4 yang segera hadir.",
+      "date_published": "2026-12-04T21:00:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/gaya-hidup/showbiz/1948572-tohpati-pamer-gitar-akustik-unik-motif-batiknya-ternyata-punya-makna-khusus",
+      "url": "https://www.viva.co.id/gaya-hidup/showbiz/1948572-tohpati-pamer-gitar-akustik-unik-motif-batiknya-ternyata-punya-makna-khusus",
+      "title": "Tohpati Pamer Gitar Akustik Unik, Motif Batiknya Ternyata Punya Makna Khusus",
+      "summary": "Proyek yang dikembangkan selama lebih dari satu tahun ini melibatkan Tohpati dalam berbagai tahapan kreatif, mulai dari perancangan konsep, hingga detail instrumen.",
+      "content_text": "Proyek yang dikembangkan selama lebih dari satu tahun ini melibatkan Tohpati dalam berbagai tahapan kreatif, mulai dari perancangan konsep, hingga detail instrumen.",
+      "date_published": "2026-12-04T20:20:45Z"
+    },
+    {
+      "id": "https://www.viva.co.id/gaya-hidup/showbiz/1948559-5-poin-penting-yang-diungkap-suami-cherly-juno-soal-gugatan-ayahnya-dari-alasan-belum-pindah-hingga-tuntutan-ganti-rugi",
+      "url": "https://www.viva.co.id/gaya-hidup/showbiz/1948559-5-poin-penting-yang-diungkap-suami-cherly-juno-soal-gugatan-ayahnya-dari-alasan-belum-pindah-hingga-tuntutan-ganti-rugi",
+      "title": "5 Poin Penting yang Diungkap Suami Cherly Juno soal Gugatan Ayahnya, dari Alasan Belum Pindah hingga Tuntutan Ganti Rugi",
+      "summary": "Suami Cherly Juno, Arthur Chandra, buka suara soal gugatan ayahnya terkait rumah. Ia mengungkap alasan belum pindah hingga tuntutan ganti rugi miliaran rupiah.",
+      "content_text": "Suami Cherly Juno, Arthur Chandra, buka suara soal gugatan ayahnya terkait rumah. Ia mengungkap alasan belum pindah hingga tuntutan ganti rugi miliaran rupiah.",
+      "date_published": "2026-12-04T20:02:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1948555-kondisi-papua-berangsur-terkendali-usai-kerusuhan-118-rumah-dan-118-kendaraan-rusak",
+      "url": "https://www.viva.co.id/berita/nasional/1948555-kondisi-papua-berangsur-terkendali-usai-kerusuhan-118-rumah-dan-118-kendaraan-rusak",
+      "title": "Kondisi Papua Berangsur Terkendali Usai Kerusuhan, 118 Rumah dan 118 Kendaraan Rusak",
+      "summary": "Situasi Papua sekarang ini berangsur terkendali usai kerusuhan. Polri mencatat 277 bangunan dan 118 kendaraan rusak, sementara pendataan masih berlangsung.",
+      "content_text": "Situasi Papua sekarang ini berangsur terkendali usai kerusuhan. Polri mencatat 277 bangunan dan 118 kendaraan rusak, sementara pendataan masih berlangsung.",
+      "date_published": "2026-12-04T20:00:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/gaya-hidup/1948571-gigi-bungsu-tumbuh-miring-bisa-picu-infeksi-hingga-kista-kenali-tanda-tandanya",
+      "url": "https://www.viva.co.id/gaya-hidup/1948571-gigi-bungsu-tumbuh-miring-bisa-picu-infeksi-hingga-kista-kenali-tanda-tandanya",
+      "title": "Gigi Bungsu Tumbuh Miring Bisa Picu Infeksi hingga Kista, Kenali Tanda-tandanya",
+      "summary": "Gangguan akibat gigi bungsu tidak selalu diawali rasa sakit. Dalam sejumlah kasus, kerusakan pada jaringan sekitar justru baru diketahui setelah dilakukan pemeriksaan.",
+      "content_text": "Gangguan akibat gigi bungsu tidak selalu diawali rasa sakit. Dalam sejumlah kasus, kerusakan pada jaringan sekitar justru baru diketahui setelah dilakukan pemeriksaan.",
+      "date_published": "2026-12-04T19:41:32Z"
+    },
+    {
+      "id": "https://www.viva.co.id/gaya-hidup/1948570-hari-disabilitas-internasional-saatnya-mengubah-cara-pandang-terhadap-kemampuan-seseorang",
+      "url": "https://www.viva.co.id/gaya-hidup/1948570-hari-disabilitas-internasional-saatnya-mengubah-cara-pandang-terhadap-kemampuan-seseorang",
+      "title": "Hari Disabilitas Internasional, Saatnya Mengubah Cara Pandang terhadap Kemampuan Seseorang",
+      "summary": "Hari Disabilitas Internasional jadi kesempatan untuk memperluas pemahaman. Peringatan ini tidak semata-mata berbicara tentang kepedulian tapi juga cara pandang masyarakat",
+      "content_text": "Hari Disabilitas Internasional jadi kesempatan untuk memperluas pemahaman. Peringatan ini tidak semata-mata berbicara tentang kepedulian tapi juga cara pandang masyarakat",
+      "date_published": "2026-12-04T19:19:02Z"
+    },
+    {
+      "id": "https://www.viva.co.id/gaya-hidup/digilife/1948563-update-harga-iphone-bekas-desember-2026-iphone-17-pro-max-kini-tak-sampai-rp20-juta",
+      "url": "https://www.viva.co.id/gaya-hidup/digilife/1948563-update-harga-iphone-bekas-desember-2026-iphone-17-pro-max-kini-tak-sampai-rp20-juta",
+      "title": "Update Harga iPhone Bekas Desember 2026, iPhone 17 Pro Max Kini Tak Sampai Rp20 Juta",
+      "summary": "Harga iPhone bekas Desember 2026 bervariasi, termasuk iPhone 17 Pro Max yang mendekati Rp20 juta. Simak kisaran harga, faktor penentu, dan tips membeli dengan aman.",
+      "content_text": "Harga iPhone bekas Desember 2026 bervariasi, termasuk iPhone 17 Pro Max yang mendekati Rp20 juta. Simak kisaran harga, faktor penentu, dan tips membeli dengan aman.",
+      "date_published": "2026-12-04T19:04:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/bisnis/1948551-freeport-rogoh-us45-miliar-bangun-smelter-ceo-akui-tak-tambah-pendapatan-perusahaan",
+      "url": "https://www.viva.co.id/bisnis/1948551-freeport-rogoh-us45-miliar-bangun-smelter-ceo-akui-tak-tambah-pendapatan-perusahaan",
+      "title": "Freeport Rogoh US$4,5 Miliar Bangun Smelter, CEO Akui Tak Tambah Pendapatan Perusahaan",
+      "summary": "Freeport menginvestasikan US$4,5 miliar untuk smelter tembaga di Indonesia. CEO mengakui proyek itu tak menambah pendapatan, tetapi terkait kepastian izin tambang.",
+      "content_text": "Freeport menginvestasikan US$4,5 miliar untuk smelter tembaga di Indonesia. CEO mengakui proyek itu tak menambah pendapatan, tetapi terkait kepastian izin tambang.",
+      "date_published": "2026-12-04T19:00:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/bisnis/1948566-lonjakan-biaya-medis-bikin-nasabah-asuransi-perlu-evaluasi-perlindungan-kesehatan",
+      "url": "https://www.viva.co.id/bisnis/1948566-lonjakan-biaya-medis-bikin-nasabah-asuransi-perlu-evaluasi-perlindungan-kesehatan",
+      "title": "Lonjakan Biaya Medis Bikin Nasabah Asuransi Perlu Evaluasi Perlindungan Kesehatan",
+      "summary": "Kenaikan biaya medis membuat nasabah asuransi perlu meninjau polis secara berkala, terutama untuk memastikan nilai tunai cukup menjaga perlindungan kesehatan.",
+      "content_text": "Kenaikan biaya medis membuat nasabah asuransi perlu meninjau polis secara berkala, terutama untuk memastikan nilai tunai cukup menjaga perlindungan kesehatan.",
+      "date_published": "2026-12-04T18:49:36Z"
+    },
+    {
+      "id": "https://www.viva.co.id/berita/dunia/1948552-dicecar-senat-as-jensen-huang-ungkap-fakta-mengejutkan-soal-hubungannya-dengan-alice-huang",
+      "url": "https://www.viva.co.id/berita/dunia/1948552-dicecar-senat-as-jensen-huang-ungkap-fakta-mengejutkan-soal-hubungannya-dengan-alice-huang",
+      "title": "Dicecar Senat AS, Jensen Huang Ungkap Fakta Mengejutkan soal Hubungannya dengan Alice Huang",
+      "summary": "CEO Nvidia, Jensen Huang, menjalani sidang di hadapan Komite Perbankan, Perumahan, dan Urusan Perkotaan Senat Amerika Serikat (AS) pada Kamis (3/12) waktu setempat.",
+      "content_text": "CEO Nvidia, Jensen Huang, menjalani sidang di hadapan Komite Perbankan, Perumahan, dan Urusan Perkotaan Senat Amerika Serikat (AS) pada Kamis (3/12) waktu setempat.",
+      "date_published": "2026-12-04T18:10:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1948544-ini-poin-poin-penting-pernyataan-jokowi-soal-dugaan-penyadapan-makar-dan-pembunuhan",
+      "url": "https://www.viva.co.id/berita/nasional/1948544-ini-poin-poin-penting-pernyataan-jokowi-soal-dugaan-penyadapan-makar-dan-pembunuhan",
+      "title": "Ini Poin-Poin Penting Pernyataan Jokowi soal Dugaan Penyadapan, Makar, dan Pembunuhan",
+      "summary": "Jokowi menyampaikan tujuh poin penting terkait dugaan penyadapan, makar, dan pembunuhan, termasuk bantahan keterlibatan serta ajakan menjaga persatuan.",
+      "content_text": "Jokowi menyampaikan tujuh poin penting terkait dugaan penyadapan, makar, dan pembunuhan, termasuk bantahan keterlibatan serta ajakan menjaga persatuan.",
+      "date_published": "2026-12-04T18:00:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/gaya-hidup/showbiz/1948553-terpopuler-hal-yang-dilakukan-tabah-penemuan-sebelum-meninggal-temuan-mengejutkan-hotman-paris-atas-kasus-silva",
+      "url": "https://www.viva.co.id/gaya-hidup/showbiz/1948553-terpopuler-hal-yang-dilakukan-tabah-penemuan-sebelum-meninggal-temuan-mengejutkan-hotman-paris-atas-kasus-silva",
+      "title": "Terpopuler: Hal yang Dilakukan Tabah Penemuan Sebelum Meninggal, Temuan Mengejutkan Hotman Paris atas Kasus Silva",
+      "summary": "Berita mengenai Tabah Penemuan minta kaki diurut dan kepalanya dibelai sebelum meninggak dunia rupanya dilirik pembaca. Artikel ini sukses bertengger di terpopuler.",
+      "content_text": "Berita mengenai Tabah Penemuan minta kaki diurut dan kepalanya dibelai sebelum meninggak dunia rupanya dilirik pembaca. Artikel ini sukses bertengger di terpopuler.",
+      "date_published": "2026-12-04T17:46:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/bisnis/1948550-prabowo-ungkap-temuan-harta-karun-sda-rp3680-triliun-ada-emas-hingga-logam-tanah-jarang",
+      "url": "https://www.viva.co.id/bisnis/1948550-prabowo-ungkap-temuan-harta-karun-sda-rp3680-triliun-ada-emas-hingga-logam-tanah-jarang",
+      "title": "Prabowo Ungkap Temuan Harta Karun SDA Rp3.680 Triliun, Ada Emas hingga Logam Tanah Jarang",
+      "summary": "Presiden Prabowo mengungkapkan adanya temuan cadangan SDA bernilai fantastis, termasuk logam tanah jarang US$200 miliar dan emas-tembaga US$300 miliar.",
+      "content_text": "Presiden Prabowo mengungkapkan adanya temuan cadangan SDA bernilai fantastis, termasuk logam tanah jarang US$200 miliar dan emas-tembaga US$300 miliar.",
+      "date_published": "2026-12-04T17:45:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/bisnis/1948558-harbolnas-2026-bidik-transaksi-rp40-triliun-belanja-produk-lokal-jadi-fokus-utama",
+      "url": "https://www.viva.co.id/bisnis/1948558-harbolnas-2026-bidik-transaksi-rp40-triliun-belanja-produk-lokal-jadi-fokus-utama",
+      "title": "Harbolnas 2026 Bidik Transaksi Rp40 Triliun, Belanja Produk Lokal Jadi Fokus Utama",
+      "summary": "Harbolnas tahun 2026 ini menargetkan transaksi sekitar Rp40 triliun selama 10-16 Desember. Pemerintah mendorong belanja produk lokal dan pertumbuhan UMKM.",
+      "content_text": "Harbolnas tahun 2026 ini menargetkan transaksi sekitar Rp40 triliun selama 10-16 Desember. Pemerintah mendorong belanja produk lokal dan pertumbuhan UMKM.",
+      "date_published": "2026-12-04T17:43:18Z"
+    },
+    {
+      "id": "https://www.viva.co.id/religi/1948554-cara-mengasah-kreativitas-santri-pesantren-bisa-jadi-sumber-inspirasi-karya-film",
+      "url": "https://www.viva.co.id/religi/1948554-cara-mengasah-kreativitas-santri-pesantren-bisa-jadi-sumber-inspirasi-karya-film",
+      "title": "Cara Mengasah Kreativitas Santri, Pesantren Bisa Jadi Sumber Inspirasi Karya Film",
+      "summary": "Kreativitas santri dapat diasah melalui film dengan mengangkat kisah pesantren, nilai keagamaan, tradisi, dan kehidupan sehari-hari menjadi karya kreatif. Simak selengkap",
+      "content_text": "Kreativitas santri dapat diasah melalui film dengan mengangkat kisah pesantren, nilai keagamaan, tradisi, dan kehidupan sehari-hari menjadi karya kreatif. Simak selengkap",
+      "date_published": "2026-12-04T17:32:56Z"
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1948545-soal-dugaan-makar-dan-penyadapan-jokowi-sebut-baru-tahu-setelah-isu-ramai-diperbincangkan",
+      "url": "https://www.viva.co.id/berita/nasional/1948545-soal-dugaan-makar-dan-penyadapan-jokowi-sebut-baru-tahu-setelah-isu-ramai-diperbincangkan",
+      "title": "Soal Dugaan Makar dan Penyadapan, Jokowi Sebut Baru Tahu Setelah Isu Ramai Diperbincangkan",
+      "summary": "residen ke-7 RI, Jokowi buka suara mengenai kasus dugaan makar dan penyadapan yang menyeret nama mantan Kapolri Listyo Sigit Prabowo dan sejumlah pihak lainnya.",
+      "content_text": "residen ke-7 RI, Jokowi buka suara mengenai kasus dugaan makar dan penyadapan yang menyeret nama mantan Kapolri Listyo Sigit Prabowo dan sejumlah pihak lainnya.",
+      "date_published": "2026-12-04T17:20:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1948531-dikaitkan-dengan-kasus-makar-listyo-sigit-jokowi-singgung-perbedaan-pandangan-politik-itu-biasa",
+      "url": "https://www.viva.co.id/berita/nasional/1948531-dikaitkan-dengan-kasus-makar-listyo-sigit-jokowi-singgung-perbedaan-pandangan-politik-itu-biasa",
+      "title": "Dikaitkan dengan Kasus Makar Listyo Sigit, Jokowi Singgung Perbedaan Pandangan Politik Itu Biasa",
+      "summary": "Jokowi mengajak masyarakat untuk menyikapi kasus makar dan penyadapan Listyo Sigit secara objektif dan tidak mudah terpengaruh oleh asumsi yang belum didukung bukti.",
+      "content_text": "Jokowi mengajak masyarakat untuk menyikapi kasus makar dan penyadapan Listyo Sigit secara objektif dan tidak mudah terpengaruh oleh asumsi yang belum didukung bukti.",
+      "date_published": "2026-12-04T17:15:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1948530-kasus-listyo-sigit-cs-jokowi-saya-tidak-pernah-perintahkan-penyadapan-makar-dan-pembunuhan",
+      "url": "https://www.viva.co.id/berita/nasional/1948530-kasus-listyo-sigit-cs-jokowi-saya-tidak-pernah-perintahkan-penyadapan-makar-dan-pembunuhan",
+      "title": "Kasus Listyo Sigit Cs, Jokowi: Saya Tidak Pernah Perintahkan Penyadapan, Makar, dan Pembunuhan",
+      "summary": "Nama Presiden ke-7 RI Joko Widodo (Jokowi) ikut menjadi sorotan di tengah bergulirnya kasus dugaan penyadapan ilegal dan makar yang menyeret mantan Kapolri Listyo Sigit.",
+      "content_text": "Nama Presiden ke-7 RI Joko Widodo (Jokowi) ikut menjadi sorotan di tengah bergulirnya kasus dugaan penyadapan ilegal dan makar yang menyeret mantan Kapolri Listyo Sigit.",
+      "date_published": "2026-12-04T17:10:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/bola/1948547-kabar-terbaru-pemain-arsenal-berdarah-indonesia-demiane-agustien-ungkap-prioritas-karier",
+      "url": "https://www.viva.co.id/bola/1948547-kabar-terbaru-pemain-arsenal-berdarah-indonesia-demiane-agustien-ungkap-prioritas-karier",
+      "title": "Kabar Terbaru Pemain Arsenal Berdarah Indonesia, Demiane Agustien Ungkap Prioritas Karier",
+      "summary": "Demiane Agustien, pemain muda Arsenal berdarah Indonesia, mengungkap prioritas kariernya. Ia mendapat kesempatan berlatih bersama tim utama The Gunners.",
+      "content_text": "Demiane Agustien, pemain muda Arsenal berdarah Indonesia, mengungkap prioritas kariernya. Ia mendapat kesempatan berlatih bersama tim utama The Gunners.",
+      "date_published": "2026-12-04T17:02:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1948529-angkat-bicara-soal-kasus-penyadapan-dan-makar-listyo-sigit-cs-jokowi-saya-tidak-sama-sekali-terkait",
+      "url": "https://www.viva.co.id/berita/nasional/1948529-angkat-bicara-soal-kasus-penyadapan-dan-makar-listyo-sigit-cs-jokowi-saya-tidak-sama-sekali-terkait",
+      "title": "Angkat Bicara Soal Kasus Penyadapan dan Makar Listyo Sigit Cs, Jokowi: Saya Tidak Sama Sekali Terkait",
+      "summary": "Presiden Jokowi angkat bicara soal kasus dugaan penyadapan ilegal dan makar terhadap Presiden Prabowo Subianto yang menyeret sejumlah nama petinggi Polri.",
+      "content_text": "Presiden Jokowi angkat bicara soal kasus dugaan penyadapan ilegal dan makar terhadap Presiden Prabowo Subianto yang menyeret sejumlah nama petinggi Polri.",
+      "date_published": "2026-12-04T17:00:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/bola/1948538-sialnya-pratama-arhan-belum-juga-semenit-sudah-kena-kartu-merah",
+      "url": "https://www.viva.co.id/bola/1948538-sialnya-pratama-arhan-belum-juga-semenit-sudah-kena-kartu-merah",
+      "title": "Sialnya Pratama Arhan, Belum Juga Semenit Sudah Kena Kartu Merah",
+      "summary": "Pratama Arhan mengalami nasib buruk saat Persija Jakarta menghadapi Bhayangkara FC dalam lanjutan Super League 2026/2027. Bek Timnas Indonesia itu harus meninggalkan lapa",
+      "content_text": "Pratama Arhan mengalami nasib buruk saat Persija Jakarta menghadapi Bhayangkara FC dalam lanjutan Super League 2026/2027. Bek Timnas Indonesia itu harus meninggalkan lapa",
+      "date_published": "2026-12-04T17:00:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/sport/1948541-update-ranking-bwf-desember-2026-fajarfikri-nomor-2-dunia-indonesia-punya-8-wakil-di-10-besar",
+      "url": "https://www.viva.co.id/sport/1948541-update-ranking-bwf-desember-2026-fajarfikri-nomor-2-dunia-indonesia-punya-8-wakil-di-10-besar",
+      "title": "Update Ranking BWF Desember 2026: Fajar/Fikri Nomor 2 Dunia, Indonesia Punya 8 Wakil di 10 Besar",
+      "summary": "Update ranking BWF Desember 2026 menempatkan Fajar/Fikri di peringkat 2 dunia. Indonesia memiliki delapan wakil di 10 besar dari lima sektor bulu tangkis.",
+      "content_text": "Update ranking BWF Desember 2026 menempatkan Fajar/Fikri di peringkat 2 dunia. Indonesia memiliki delapan wakil di 10 besar dari lima sektor bulu tangkis.",
+      "date_published": "2026-12-04T17:00:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/gaya-hidup/1948548-5-cara-menikmati-wisata-urban-di-jakarta-dari-menjelajahi-kota-hingga-menikmati-musik-malam",
+      "url": "https://www.viva.co.id/gaya-hidup/1948548-5-cara-menikmati-wisata-urban-di-jakarta-dari-menjelajahi-kota-hingga-menikmati-musik-malam",
+      "title": "5 Cara Menikmati Wisata Urban di Jakarta, dari Menjelajahi Kota hingga Menikmati Musik Malam",
+      "summary": "Wisata urban Jakarta bisa dinikmati melalui transportasi publik, wisata kuliner, pusat belanja, hingga pertunjukan musik dan ruang berkumpul komunitas.",
+      "content_text": "Wisata urban Jakarta bisa dinikmati melalui transportasi publik, wisata kuliner, pusat belanja, hingga pertunjukan musik dan ruang berkumpul komunitas.",
+      "date_published": "2026-12-04T16:53:44Z"
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1948546-4-orang-tewas-dalam-kerusuhan-di-nabire-dan-mimika-122-rumah-dan-bangunan-rusak",
+      "url": "https://www.viva.co.id/berita/nasional/1948546-4-orang-tewas-dalam-kerusuhan-di-nabire-dan-mimika-122-rumah-dan-bangunan-rusak",
+      "title": "4 Orang Tewas dalam Kerusuhan di Nabire dan Mimika, 122 Rumah dan Bangunan Rusak",
+      "summary": "Polda Papua Tengah mencatat 4 orang meninggal dunia dan 34 luka akibat rangkaian kerusuhan di Nabire dan Mimika yang dipicu meninggalnya mahasiswa Papua di Kendari",
+      "content_text": "Polda Papua Tengah mencatat 4 orang meninggal dunia dan 34 luka akibat rangkaian kerusuhan di Nabire dan Mimika yang dipicu meninggalnya mahasiswa Papua di Kendari",
+      "date_published": "2026-12-04T16:32:05Z"
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1948539-polri-tegaskan-konsumen-rokok-elektrik-tak-bisa-digeneralisasi-sebagai-pelaku-tindak-pidana",
+      "url": "https://www.viva.co.id/berita/nasional/1948539-polri-tegaskan-konsumen-rokok-elektrik-tak-bisa-digeneralisasi-sebagai-pelaku-tindak-pidana",
+      "title": "Polri Tegaskan Konsumen Rokok Elektrik Tak Bisa Digeneralisasi sebagai Pelaku Tindak Pidana",
+      "summary": "Polri menilai pengawasan perlu diperkuat melalui penerapan regulasi yang berlaku, salah satunya melalui Permen 28 Tahun 2024 tentang Peraturan Pelaksana UU Kesehatan",
+      "content_text": "Polri menilai pengawasan perlu diperkuat melalui penerapan regulasi yang berlaku, salah satunya melalui Permen 28 Tahun 2024 tentang Peraturan Pelaksana UU Kesehatan",
+      "date_published": "2026-12-04T16:30:00Z"
+    },
+    {
+      "id": "https://www.viva.co.id/bisnis/1948543-ancaman-abrasi-mengintai-426-desa-jateng-siapkan-simpandu-untuk-perkluat-ekosistem-dan-ekonomi-masyarakat-pesisir",
+      "url": "https://www.viva.co.id/bisnis/1948543-ancaman-abrasi-mengintai-426-desa-jateng-siapkan-simpandu-untuk-perkluat-ekosistem-dan-ekonomi-masyarakat-pesisir",
+      "title": "Ancaman Abrasi Mengintai 426 Desa, Jateng Siapkan SIMPANDU untuk Perkluat Ekosistem dan Ekonomi Masyarakat Pesisir",
+      "summary": "Jateng luncurkan SIMPANDU untuk memantau abrasi dan kerusakan ekosistem di 426 desa pesisir, sekaligus memperkuat perencanaan wilayah dan penghidupan masyarakat nelayan.",
+      "content_text": "Jateng luncurkan SIMPANDU untuk memantau abrasi dan kerusakan ekosistem di 426 desa pesisir, sekaligus memperkuat perencanaan wilayah dan penghidupan masyarakat nelayan.",
+      "date_published": "2026-12-04T16:24:32Z"
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1948542-fahd-arafiq-cekcok-dengan-tahanan-lain-di-rutan-kpk-diduga-karena-sakau",
+      "url": "https://www.viva.co.id/berita/nasional/1948542-fahd-arafiq-cekcok-dengan-tahanan-lain-di-rutan-kpk-diduga-karena-sakau",
+      "title": "Fahd Arafiq Cekcok dengan Tahanan Lain di Rutan KPK Diduga karena Sakau",
+      "summary": "KPK) menjelaskan awal mula tersangka kasus dugaan korupsi di lingkungan Kementerian ATR/BPN Fahd El Fouz alias Fahd Arafiq direhabilitasi di BNN Lido.",
+      "content_text": "KPK) menjelaskan awal mula tersangka kasus dugaan korupsi di lingkungan Kementerian ATR/BPN Fahd El Fouz alias Fahd Arafiq direhabilitasi di BNN Lido.",
+      "date_published": "2026-12-04T16:23:49Z"
+    },
+    {
+      "id": "https://www.viva.co.id/gaya-hidup/1948540-penyandang-disabilitas-berhak-punya-kesempatan-karier-yang-setara-bukan-sekadar-diberi-ruang-bekerja",
+      "url": "https://www.viva.co.id/gaya-hidup/1948540-penyandang-disabilitas-berhak-punya-kesempatan-karier-yang-setara-bukan-sekadar-diberi-ruang-bekerja",
+      "title": "Penyandang Disabilitas Berhak Punya Kesempatan Karier yang Setara, Bukan Sekadar Diberi Ruang Bekerja",
+      "summary": "Penyandang disabilitas memiliki kesempatan yang sama untuk bekerja dan berkembang. Lingkungan inklusif perlu didukung akses, kepercayaan, dan kesetaraan karier.",
+      "content_text": "Penyandang disabilitas memiliki kesempatan yang sama untuk bekerja dan berkembang. Lingkungan inklusif perlu didukung akses, kepercayaan, dan kesetaraan karier.",
+      "date_published": "2026-12-04T16:21:16Z"
+    },
+    {
+      "id": "https://www.viva.co.id/bisnis/1948537-inggris-dukung-pengadaan-1000-kapal-ikan-indonesia-galangan-dalam-negeri-dilibatkan",
+      "url": "https://www.viva.co.id/bisnis/1948537-inggris-dukung-pengadaan-1000-kapal-ikan-indonesia-galangan-dalam-negeri-dilibatkan",
+      "title": "Inggris Dukung Pengadaan 1.000 Kapal Ikan Indonesia, Galangan Dalam Negeri Dilibatkan",
+      "summary": "Inggris secara penuh mendukung sektor perikanan Indonesia melalui pembiayaan, pelatihan, dan rencana pengadaan 1.000 kapal yang melibatkan galangan lokal.",
+      "content_text": "Inggris secara penuh mendukung sektor perikanan Indonesia melalui pembiayaan, pelatihan, dan rencana pengadaan 1.000 kapal yang melibatkan galangan lokal.",
+      "date_published": "2026-12-04T16:01:33Z"
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1948536-teater-mak-yong-diakui-unesco-sebagai-warisan-budaya-takbenda",
+      "url": "https://www.viva.co.id/berita/nasional/1948536-teater-mak-yong-diakui-unesco-sebagai-warisan-budaya-takbenda",
+      "title": "Teater Mak Yong Diakui UNESCO Sebagai Warisan Budaya Takbenda",
+      "summary": "UNESCO pada sidang ke-21 secara resmi menginskripsi Teater Mak Yong ke dalam Daftar Representatif Warisan Budaya Takbenda Kemanusiaan melalui mekanisme ekstensi.",
+      "content_text": "UNESCO pada sidang ke-21 secara resmi menginskripsi Teater Mak Yong ke dalam Daftar Representatif Warisan Budaya Takbenda Kemanusiaan melalui mekanisme ekstensi.",
+      "date_published": "2026-12-04T15:59:19Z"
+    },
+    {
+      "id": "https://www.viva.co.id/gaya-hidup/showbiz/1948535-shin-min-ah-raih-penghargaan-aktris-terbaik-di-amerika-serikat-jelang-anniversary-pernikahan-dengan-kim-woo-bin",
+      "url": "https://www.viva.co.id/gaya-hidup/showbiz/1948535-shin-min-ah-raih-penghargaan-aktris-terbaik-di-amerika-serikat-jelang-anniversary-pernikahan-dengan-kim-woo-bin",
+      "title": "Shin Min Ah Raih Penghargaan Aktris Terbaik di Amerika Serikat Jelang Anniversary Pernikahan dengan Kim Woo Bin",
+      "summary": "Shin Min Ah meraih Distinguished Actress Award di Amerika Serikat berkat The Remarried Empress. Penghargaan ini datang jelang anniversary pernikahannya dengan Kim Wo Bin.",
+      "content_text": "Shin Min Ah meraih Distinguished Actress Award di Amerika Serikat berkat The Remarried Empress. Penghargaan ini datang jelang anniversary pernikahannya dengan Kim Wo Bin.",
+      "date_published": "2026-12-04T15:56:57Z"
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1948534-mk-diminta-pertimbangkan-suara-konsumen-dalam-permohonan-pelarangan-total-rokok-elektrik",
+      "url": "https://www.viva.co.id/berita/nasional/1948534-mk-diminta-pertimbangkan-suara-konsumen-dalam-permohonan-pelarangan-total-rokok-elektrik",
+      "title": "MK Diminta Pertimbangkan Suara Konsumen dalam Permohonan Pelarangan Total Rokok Elektrik",
+      "summary": "Perkara pengujian materiil Undang-Undang Nomor 17 Tahun 2023 tentang Kesehatan (UU Kesehatan) di MK terus bergulir dalam perkara pelarangan rokok elektrik",
+      "content_text": "Perkara pengujian materiil Undang-Undang Nomor 17 Tahun 2023 tentang Kesehatan (UU Kesehatan) di MK terus bergulir dalam perkara pelarangan rokok elektrik",
+      "date_published": "2026-12-04T15:47:31Z"
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1948533-pengamat-nilai-dakwaan-eks-jampidsus-febrie-adriansyah-layak-runtuh-ini-alasannya",
+      "url": "https://www.viva.co.id/berita/nasional/1948533-pengamat-nilai-dakwaan-eks-jampidsus-febrie-adriansyah-layak-runtuh-ini-alasannya",
+      "title": "Pengamat Nilai Dakwaan Eks Jampidsus Febrie Adriansyah Layak Runtuh, Ini Alasannya",
+      "summary": "Pengamat hukum pidana Fajar Trio menilai rapuhnya bangunan pembuktian penuntut umum yang terlalu bertumpu pada keterangan sesama terdakwa (splitsing).",
+      "content_text": "Pengamat hukum pidana Fajar Trio menilai rapuhnya bangunan pembuktian penuntut umum yang terlalu bertumpu pada keterangan sesama terdakwa (splitsing).",
+      "date_published": "2026-12-04T15:44:16Z"
+    },
+    {
+      "id": "https://www.viva.co.id/berita/dunia/1948532-hubungan-militer-china-pakistan-jadi-sorotan-di-tengah-ketegangan-asia-selatan",
+      "url": "https://www.viva.co.id/berita/dunia/1948532-hubungan-militer-china-pakistan-jadi-sorotan-di-tengah-ketegangan-asia-selatan",
+      "title": "Hubungan Militer China-Pakistan Jadi Sorotan di Tengah Ketegangan Asia Selatan",
+      "summary": "Dukungan militer China kepada Pakistan kembali menjadi sorotan di tengah ketegangan kawasan Asia Selatan. Kemitraan pertahanan kedua negara dinilai berpotensi membawa...",
+      "content_text": "Dukungan militer China kepada Pakistan kembali menjadi sorotan di tengah ketegangan kawasan Asia Selatan. Kemitraan pertahanan kedua negara dinilai berpotensi membawa...",
+      "date_published": "2026-12-04T15:44:00Z"
+    }
+  ]
+}

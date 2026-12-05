@@ -1,7 +1,7 @@
 {
   "site": "https://sietekmalut.github.io",
-  "generated": "2026-12-05T06:00:13Z",
-  "count": 36,
+  "generated": "2026-12-05T06:02:24Z",
+  "count": 37,
   "feeds": [
     {
       "slug": "cnn-indonesia",
@@ -650,6 +650,24 @@
       "status": "ok",
       "error": "HTTP 400 dari https://www.facebook.com/groups/539331537140165 (feed lama dipertahankan)",
       "stale": true
+    },
+    {
+      "slug": "viva-berita-harian-terkini-terpopuler-terbaru",
+      "name": "VIVA - Berita Harian Terkini, Terpopuler, Terbaru",
+      "title": "VIVA - Berita Harian Terkini, Terpopuler, Terbaru",
+      "description": "RSS Service",
+      "source_url": "viva.co.id",
+      "site_url": " https://www.viva.co.id/get/all",
+      "xml_url": "https://sietekmalut.github.io/feeds/viva-berita-harian-terkini-terpopuler-terbaru.xml",
+      "json_url": "https://sietekmalut.github.io/feeds/viva-berita-harian-terkini-terpopuler-terbaru.json",
+      "mode": "discovered-feed",
+      "language": "id",
+      "items": 100,
+      "latest": "2026-12-05T06:00:05Z",
+      "updated": "2026-12-05T06:02:24Z",
+      "status": "ok",
+      "error": "",
+      "stale": false
     }
   ]
 }

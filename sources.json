@@ -289,6 +289,14 @@
       "language": "id",
       "enabled": true,
       "mode": "auto"
+    },
+    {
+      "slug": "viva-berita-harian-terkini-terpopuler-terbaru",
+      "name": "VIVA - Berita Harian Terkini, Terpopuler, Terbaru",
+      "url": "viva.co.id",
+      "language": "id",
+      "enabled": true,
+      "mode": "auto"
     }
   ]
 }
