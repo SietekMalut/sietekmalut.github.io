@@ -1,7 +1,7 @@
 {
   "site": "https://sietekmalut.github.io",
-  "generated": "2026-12-05T06:02:42Z",
-  "count": 37,
+  "generated": "2026-12-05T06:03:16Z",
+  "count": 38,
   "feeds": [
     {
       "slug": "cnn-indonesia",
@@ -665,6 +665,24 @@
       "items": 30,
       "latest": "2026-12-05T06:00:00Z",
       "updated": "2026-12-05T06:03:03Z",
+      "status": "ok",
+      "error": "",
+      "stale": false
+    },
+    {
+      "slug": "detikcom",
+      "name": "detikcom",
+      "title": "detikcom",
+      "description": "Indeks berita terkini dan terbaru hari ini dari peristiwa, kecelakaan, kriminal, hukum, berita unik, Politik, dan liputan khusus di Indonesia dan Internasional",
+      "source_url": "detik.com",
+      "site_url": "https://www.detik.com",
+      "xml_url": "https://sietekmalut.github.io/feeds/detikcom.xml",
+      "json_url": "https://sietekmalut.github.io/feeds/detikcom.json",
+      "mode": "scraped",
+      "language": "id",
+      "items": 30,
+      "latest": "",
+      "updated": "2026-12-05T06:03:16Z",
       "status": "ok",
       "error": "",
       "stale": false

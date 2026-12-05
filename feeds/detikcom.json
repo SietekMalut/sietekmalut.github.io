@@ -1,0 +1,190 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "detikcom",
+  "home_page_url": "https://www.detik.com",
+  "feed_url": "https://sietekmalut.github.io/feeds/detikcom.json",
+  "description": "Indeks berita terkini dan terbaru hari ini dari peristiwa, kecelakaan, kriminal, hukum, berita unik, Politik, dan liputan khusus di Indonesia dan Internasional",
+  "language": "id",
+  "items": [
+    {
+      "id": "https://www.detik.com/terpopuler",
+      "url": "https://www.detik.com/terpopuler",
+      "title": "Terpopuler",
+      "image": "https://awscdn.detik.net.id/framebarasset/ic_Most-3x.webp"
+    },
+    {
+      "id": "https://20.detik.com/live",
+      "url": "https://20.detik.com/live",
+      "title": "Live TV",
+      "image": "https://awscdn.detik.net.id/framebarasset/ic_livetv.webp"
+    },
+    {
+      "id": "https://news.detik.com/kolom/kirim",
+      "url": "https://news.detik.com/kolom/kirim",
+      "title": "Kirim Tulisan",
+      "image": "https://awscdn.detik.net.id/framebarasset/ic_kirim_tulisan-3x.webp"
+    },
+    {
+      "id": "https://news.detik.com/",
+      "url": "https://news.detik.com/",
+      "title": "detikNews",
+      "image": "https://awscdn.detik.net.id/framebarasset/ic_detik-3x.webp"
+    },
+    {
+      "id": "https://finance.detik.com/",
+      "url": "https://finance.detik.com/",
+      "title": "detikFinance",
+      "image": "https://awscdn.detik.net.id/framebarasset/ic_finance-3x.webp"
+    },
+    {
+      "id": "https://inet.detik.com/",
+      "url": "https://inet.detik.com/",
+      "title": "detikInet",
+      "image": "https://awscdn.detik.net.id/framebarasset/ic_inet-3x.webp"
+    },
+    {
+      "id": "https://hot.detik.com/",
+      "url": "https://hot.detik.com/",
+      "title": "detikHot",
+      "image": "https://awscdn.detik.net.id/framebarasset/ic_hot-3x.webp"
+    },
+    {
+      "id": "https://sport.detik.com/",
+      "url": "https://sport.detik.com/",
+      "title": "detikSport",
+      "image": "https://awscdn.detik.net.id/framebarasset/ic_sport-3x.webp"
+    },
+    {
+      "id": "https://sport.detik.com/sepakbola",
+      "url": "https://sport.detik.com/sepakbola",
+      "title": "Sepakbola",
+      "image": "https://awscdn.detik.net.id/framebarasset/ic_sepakbola-3x.webp"
+    },
+    {
+      "id": "https://oto.detik.com/",
+      "url": "https://oto.detik.com/",
+      "title": "detikOto",
+      "image": "https://awscdn.detik.net.id/framebarasset/ic_oto-3x.webp"
+    },
+    {
+      "id": "https://travel.detik.com/",
+      "url": "https://travel.detik.com/",
+      "title": "detikTravel",
+      "image": "https://awscdn.detik.net.id/framebarasset/ic_travel-3x.webp"
+    },
+    {
+      "id": "https://food.detik.com/",
+      "url": "https://food.detik.com/",
+      "title": "detikFood",
+      "image": "https://awscdn.detik.net.id/framebarasset/ic_food-3x.webp"
+    },
+    {
+      "id": "https://health.detik.com/",
+      "url": "https://health.detik.com/",
+      "title": "detikHealth",
+      "image": "https://awscdn.detik.net.id/framebarasset/ic_health-3x.webp"
+    },
+    {
+      "id": "https://wolipop.detik.com/",
+      "url": "https://wolipop.detik.com/",
+      "title": "Wolipop",
+      "image": "https://awscdn.detik.net.id/framebarasset/ic_wolipop-3x.webp"
+    },
+    {
+      "id": "https://news.detik.com/x",
+      "url": "https://news.detik.com/x",
+      "title": "DetikX",
+      "image": "https://awscdn.detik.net.id/framebarasset/ic_X-3x.webp"
+    },
+    {
+      "id": "https://20.detik.com/",
+      "url": "https://20.detik.com/",
+      "title": "20Detik",
+      "image": "https://awscdn.detik.net.id/framebarasset/ic_20D-3x.webp"
+    },
+    {
+      "id": "https://foto.detik.com/",
+      "url": "https://foto.detik.com/",
+      "title": "detikFoto",
+      "image": "https://awscdn.detik.net.id/framebarasset/ic_foto.webp"
+    },
+    {
+      "id": "https://www.detik.com/edu",
+      "url": "https://www.detik.com/edu",
+      "title": "detikEdu",
+      "image": "https://awscdn.detik.net.id/framebarasset/ic_edu-3x.webp"
+    },
+    {
+      "id": "https://www.detik.com/hikmah",
+      "url": "https://www.detik.com/hikmah",
+      "title": "detikHikmah",
+      "image": "https://awscdn.detik.net.id/framebarasset/ic_Hikmah.webp"
+    },
+    {
+      "id": "https://www.detik.com/properti",
+      "url": "https://www.detik.com/properti",
+      "title": "detikProperti",
+      "image": "https://awscdn.detik.net.id/framebarasset/icproperti.webp"
+    },
+    {
+      "id": "https://www.detik.com/pop",
+      "url": "https://www.detik.com/pop",
+      "title": "detikPop",
+      "image": "https://awscdn.detik.net.id/framebarasset/iconpop.webp"
+    },
+    {
+      "id": "https://www.detik.com/jateng",
+      "url": "https://www.detik.com/jateng",
+      "title": "detikJateng",
+      "image": "https://awscdn.detik.net.id/framebarasset/ic_jateng-3x.webp"
+    },
+    {
+      "id": "https://www.detik.com/jatim",
+      "url": "https://www.detik.com/jatim",
+      "title": "detikJatim",
+      "image": "https://awscdn.detik.net.id/framebarasset/ic_jatim-3x.webp"
+    },
+    {
+      "id": "https://www.detik.com/jabar",
+      "url": "https://www.detik.com/jabar",
+      "title": "detikJabar",
+      "image": "https://awscdn.detik.net.id/framebarasset/ic_jabar-3x.webp"
+    },
+    {
+      "id": "https://www.detik.com/sulsel",
+      "url": "https://www.detik.com/sulsel",
+      "title": "detikSulsel",
+      "image": "https://awscdn.detik.net.id/framebarasset/ic_sulsel-2x.webp"
+    },
+    {
+      "id": "https://www.detik.com/sumut",
+      "url": "https://www.detik.com/sumut",
+      "title": "detikSumut",
+      "image": "https://awscdn.detik.net.id/framebarasset/ic_sumut-3x.webp"
+    },
+    {
+      "id": "https://www.detik.com/bali",
+      "url": "https://www.detik.com/bali",
+      "title": "detikBali",
+      "image": "https://awscdn.detik.net.id/framebarasset/icondetikbali.webp"
+    },
+    {
+      "id": "https://www.detik.com/sumbagsel",
+      "url": "https://www.detik.com/sumbagsel",
+      "title": "detikSumbagsel",
+      "image": "https://awscdn.detik.net.id/framebarasset/ic_sumbagsel-3x.webp"
+    },
+    {
+      "id": "https://www.detik.com/jogja",
+      "url": "https://www.detik.com/jogja",
+      "title": "detikJogja",
+      "image": "https://awscdn.detik.net.id/framebarasset/ic_jogja.webp"
+    },
+    {
+      "id": "https://www.detik.com/kalimantan",
+      "url": "https://www.detik.com/kalimantan",
+      "title": "detikKalimantan",
+      "image": "https://awscdn.detik.net.id/framebarasset/icon-detikkalimantan-69x69.png"
+    }
+  ]
+}

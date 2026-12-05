@@ -41,5 +41,6 @@
     <outline type="rss" text="Lintas Kieraha | Berita Populer Maluku Utara" title="Lintas Kieraha | Berita Populer Maluku Utara" xmlUrl="https://sietekmalut.github.io/feeds/lintas-kieraha-berita-populer-maluku-utara.xml" htmlUrl="https://lintaskieraha.com"/>
     <outline type="rss" text="Facebook Bridge | Main Site" title="Facebook Bridge | Main Site" xmlUrl="https://sietekmalut.github.io/feeds/facebook-bridge-main-site.xml" htmlUrl="https://www.facebook.com/groups/539331537140165?_fb_noscript=1"/>
     <outline type="rss" text="VIVA - Berita Harian Terkini, Terpopuler, Terbaru" title="VIVA - Berita Harian Terkini, Terpopuler, Terbaru" xmlUrl="https://sietekmalut.github.io/feeds/viva-berita-harian-terkini-terpopuler-terbaru.xml" htmlUrl="https://www.viva.co.id"/>
+    <outline type="rss" text="detikcom" title="detikcom" xmlUrl="https://sietekmalut.github.io/feeds/detikcom.xml" htmlUrl="https://www.detik.com"/>
   </body>
 </opml>

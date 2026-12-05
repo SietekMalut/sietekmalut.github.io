@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>detikcom</title>
+    <link>https://www.detik.com/</link>
+    <description>Indeks berita terkini dan terbaru hari ini dari peristiwa, kecelakaan, kriminal, hukum, berita unik, Politik, dan liputan khusus di Indonesia dan Internasional</description>
+    <language>id</language>
+    <lastBuildDate>Sat, 05 Dec 2026 06:03:13 +0000</lastBuildDate>
+    <generator>RSS Feed Desktop</generator>
+    <atom:link href="https://sietekmalut.github.io/feeds/detikcom.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Terpopuler</title>
+      <link>https://www.detik.com/terpopuler</link>
+      <guid isPermaLink="true">https://www.detik.com/terpopuler</guid>
+      <description>Terpopuler</description>
+      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
+      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_Most-3x.webp" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Live TV</title>
+      <link>https://20.detik.com/live</link>
+      <guid isPermaLink="true">https://20.detik.com/live</guid>
+      <description>Live TV</description>
+      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
+      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_livetv.webp" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Kirim Tulisan</title>
+      <link>https://news.detik.com/kolom/kirim</link>
+      <guid isPermaLink="true">https://news.detik.com/kolom/kirim</guid>
+      <description>Kirim Tulisan</description>
+      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
+      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_kirim_tulisan-3x.webp" type="image/jpeg" />
+    </item>
+    <item>
+      <title>detikNews</title>
+      <link>https://news.detik.com/</link>
+      <guid isPermaLink="true">https://news.detik.com/</guid>
+      <description>detikNews</description>
+      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
+      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_detik-3x.webp" type="image/jpeg" />
+    </item>
+    <item>
+      <title>detikFinance</title>
+      <link>https://finance.detik.com/</link>
+      <guid isPermaLink="true">https://finance.detik.com/</guid>
+      <description>detikFinance</description>
+      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
+      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_finance-3x.webp" type="image/jpeg" />
+    </item>
+    <item>
+      <title>detikInet</title>
+      <link>https://inet.detik.com/</link>
+      <guid isPermaLink="true">https://inet.detik.com/</guid>
+      <description>detikInet</description>
+      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
+      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_inet-3x.webp" type="image/jpeg" />
+    </item>
+    <item>
+      <title>detikHot</title>
+      <link>https://hot.detik.com/</link>
+      <guid isPermaLink="true">https://hot.detik.com/</guid>
+      <description>detikHot</description>
+      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
+      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_hot-3x.webp" type="image/jpeg" />
+    </item>
+    <item>
+      <title>detikSport</title>
+      <link>https://sport.detik.com/</link>
+      <guid isPermaLink="true">https://sport.detik.com/</guid>
+      <description>detikSport</description>
+      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
+      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_sport-3x.webp" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Sepakbola</title>
+      <link>https://sport.detik.com/sepakbola</link>
+      <guid isPermaLink="true">https://sport.detik.com/sepakbola</guid>
+      <description>Sepakbola</description>
+      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
+      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_sepakbola-3x.webp" type="image/jpeg" />
+    </item>
+    <item>
+      <title>detikOto</title>
+      <link>https://oto.detik.com/</link>
+      <guid isPermaLink="true">https://oto.detik.com/</guid>
+      <description>detikOto</description>
+      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
+      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_oto-3x.webp" type="image/jpeg" />
+    </item>
+    <item>
+      <title>detikTravel</title>
+      <link>https://travel.detik.com/</link>
+      <guid isPermaLink="true">https://travel.detik.com/</guid>
+      <description>detikTravel</description>
+      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
+      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_travel-3x.webp" type="image/jpeg" />
+    </item>
+    <item>
+      <title>detikFood</title>
+      <link>https://food.detik.com/</link>
+      <guid isPermaLink="true">https://food.detik.com/</guid>
+      <description>detikFood</description>
+      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
+      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_food-3x.webp" type="image/jpeg" />
+    </item>
+    <item>
+      <title>detikHealth</title>
+      <link>https://health.detik.com/</link>
+      <guid isPermaLink="true">https://health.detik.com/</guid>
+      <description>detikHealth</description>
+      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
+      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_health-3x.webp" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Wolipop</title>
+      <link>https://wolipop.detik.com/</link>
+      <guid isPermaLink="true">https://wolipop.detik.com/</guid>
+      <description>Wolipop</description>
+      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
+      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_wolipop-3x.webp" type="image/jpeg" />
+    </item>
+    <item>
+      <title>DetikX</title>
+      <link>https://news.detik.com/x</link>
+      <guid isPermaLink="true">https://news.detik.com/x</guid>
+      <description>DetikX</description>
+      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
+      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_X-3x.webp" type="image/jpeg" />
+    </item>
+    <item>
+      <title>20Detik</title>
+      <link>https://20.detik.com/</link>
+      <guid isPermaLink="true">https://20.detik.com/</guid>
+      <description>20Detik</description>
+      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
+      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_20D-3x.webp" type="image/jpeg" />
+    </item>
+    <item>
+      <title>detikFoto</title>
+      <link>https://foto.detik.com/</link>
+      <guid isPermaLink="true">https://foto.detik.com/</guid>
+      <description>detikFoto</description>
+      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
+      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_foto.webp" type="image/jpeg" />
+    </item>
+    <item>
+      <title>detikEdu</title>
+      <link>https://www.detik.com/edu</link>
+      <guid isPermaLink="true">https://www.detik.com/edu</guid>
+      <description>detikEdu</description>
+      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
+      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_edu-3x.webp" type="image/jpeg" />
+    </item>
+    <item>
+      <title>detikHikmah</title>
+      <link>https://www.detik.com/hikmah</link>
+      <guid isPermaLink="true">https://www.detik.com/hikmah</guid>
+      <description>detikHikmah</description>
+      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
+      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_Hikmah.webp" type="image/jpeg" />
+    </item>
+    <item>
+      <title>detikProperti</title>
+      <link>https://www.detik.com/properti</link>
+      <guid isPermaLink="true">https://www.detik.com/properti</guid>
+      <description>detikProperti</description>
+      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
+      <enclosure url="https://awscdn.detik.net.id/framebarasset/icproperti.webp" type="image/jpeg" />
+    </item>
+    <item>
+      <title>detikPop</title>
+      <link>https://www.detik.com/pop</link>
+      <guid isPermaLink="true">https://www.detik.com/pop</guid>
+      <description>detikPop</description>
+      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
+      <enclosure url="https://awscdn.detik.net.id/framebarasset/iconpop.webp" type="image/jpeg" />
+    </item>
+    <item>
+      <title>detikJateng</title>
+      <link>https://www.detik.com/jateng</link>
+      <guid isPermaLink="true">https://www.detik.com/jateng</guid>
+      <description>detikJateng</description>
+      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
+      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_jateng-3x.webp" type="image/jpeg" />
+    </item>
+    <item>
+      <title>detikJatim</title>
+      <link>https://www.detik.com/jatim</link>
+      <guid isPermaLink="true">https://www.detik.com/jatim</guid>
+      <description>detikJatim</description>
+      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
+      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_jatim-3x.webp" type="image/jpeg" />
+    </item>
+    <item>
+      <title>detikJabar</title>
+      <link>https://www.detik.com/jabar</link>
+      <guid isPermaLink="true">https://www.detik.com/jabar</guid>
+      <description>detikJabar</description>
+      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
+      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_jabar-3x.webp" type="image/jpeg" />
+    </item>
+    <item>
+      <title>detikSulsel</title>
+      <link>https://www.detik.com/sulsel</link>
+      <guid isPermaLink="true">https://www.detik.com/sulsel</guid>
+      <description>detikSulsel</description>
+      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
+      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_sulsel-2x.webp" type="image/jpeg" />
+    </item>
+    <item>
+      <title>detikSumut</title>
+      <link>https://www.detik.com/sumut</link>
+      <guid isPermaLink="true">https://www.detik.com/sumut</guid>
+      <description>detikSumut</description>
+      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
+      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_sumut-3x.webp" type="image/jpeg" />
+    </item>
+    <item>
+      <title>detikBali</title>
+      <link>https://www.detik.com/bali</link>
+      <guid isPermaLink="true">https://www.detik.com/bali</guid>
+      <description>detikBali</description>
+      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
+      <enclosure url="https://awscdn.detik.net.id/framebarasset/icondetikbali.webp" type="image/jpeg" />
+    </item>
+    <item>
+      <title>detikSumbagsel</title>
+      <link>https://www.detik.com/sumbagsel</link>
+      <guid isPermaLink="true">https://www.detik.com/sumbagsel</guid>
+      <description>detikSumbagsel</description>
+      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
+      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_sumbagsel-3x.webp" type="image/jpeg" />
+    </item>
+    <item>
+      <title>detikJogja</title>
+      <link>https://www.detik.com/jogja</link>
+      <guid isPermaLink="true">https://www.detik.com/jogja</guid>
+      <description>detikJogja</description>
+      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
+      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_jogja.webp" type="image/jpeg" />
+    </item>
+    <item>
+      <title>detikKalimantan</title>
+      <link>https://www.detik.com/kalimantan</link>
+      <guid isPermaLink="true">https://www.detik.com/kalimantan</guid>
+      <description>detikKalimantan</description>
+      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
+      <enclosure url="https://awscdn.detik.net.id/framebarasset/icon-detikkalimantan-69x69.png" type="image/jpeg" />
+    </item>
+  </channel>
+</rss>

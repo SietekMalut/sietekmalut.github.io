@@ -297,6 +297,14 @@
       "language": "id",
       "enabled": true,
       "mode": "auto"
+    },
+    {
+      "slug": "detikcom",
+      "name": "detikcom",
+      "url": "detik.com",
+      "language": "id",
+      "enabled": true,
+      "mode": "auto"
     }
   ]
 }
