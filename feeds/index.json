@@ -1,7 +1,7 @@
 {
   "site": "https://sietekmalut.github.io",
-  "generated": "2026-12-05T05:51:02Z",
-  "count": 34,
+  "generated": "2026-12-05T05:57:48Z",
+  "count": 35,
   "feeds": [
     {
       "slug": "cnn-indonesia",
@@ -611,6 +611,24 @@
       "items": 30,
       "latest": "2026-12-05T07:34:59Z",
       "updated": "2026-12-05T05:51:14Z",
+      "status": "ok",
+      "error": "",
+      "stale": false
+    },
+    {
+      "slug": "lintas-kieraha-berita-populer-maluku-utara",
+      "name": "Lintas Kieraha | Berita Populer Maluku Utara",
+      "title": "Lintas Kieraha | Berita Populer Maluku Utara",
+      "description": "Berita populer itu bisa di tambah Maluku Utara jadinya berita populer Maluku Utara",
+      "source_url": "lintaskieraha.com",
+      "site_url": "https://lintaskieraha.com",
+      "xml_url": "https://sietekmalut.github.io/feeds/lintas-kieraha-berita-populer-maluku-utara.xml",
+      "json_url": "https://sietekmalut.github.io/feeds/lintas-kieraha-berita-populer-maluku-utara.json",
+      "mode": "discovered-feed",
+      "language": "id",
+      "items": 10,
+      "latest": "2026-12-04T16:44:57Z",
+      "updated": "2026-12-05T05:57:48Z",
       "status": "ok",
       "error": "",
       "stale": false

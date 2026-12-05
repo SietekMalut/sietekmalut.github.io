@@ -273,6 +273,14 @@
       "language": "id",
       "enabled": true,
       "mode": "auto"
+    },
+    {
+      "slug": "lintas-kieraha-berita-populer-maluku-utara",
+      "name": "Lintas Kieraha | Berita Populer Maluku Utara",
+      "url": "lintaskieraha.com",
+      "language": "id",
+      "enabled": true,
+      "mode": "auto"
     }
   ]
 }
