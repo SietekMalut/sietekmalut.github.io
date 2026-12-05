@@ -224,6 +224,14 @@
       "language": "id",
       "enabled": true,
       "mode": "auto"
+    },
+    {
+      "slug": "kierahapost-com",
+      "name": "kierahapost.com",
+      "url": "kierahapost.com",
+      "language": "id",
+      "enabled": true,
+      "mode": "auto"
     }
   ]
 }

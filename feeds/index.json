@@ -1,7 +1,7 @@
 {
   "site": "https://sietekmalut.github.io",
-  "generated": "2026-12-05T03:05:32Z",
-  "count": 28,
+  "generated": "2026-12-05T05:43:39Z",
+  "count": 29,
   "feeds": [
     {
       "slug": "cnn-indonesia",
@@ -503,6 +503,24 @@
       "items": 10,
       "latest": "2026-10-01T12:28:00Z",
       "updated": "2026-12-05T03:05:29Z",
+      "status": "ok",
+      "error": "",
+      "stale": false
+    },
+    {
+      "slug": "kierahapost-com",
+      "name": "kierahapost.com",
+      "title": "kierahapost.com",
+      "description": "Tajam dan Berkarakter",
+      "source_url": "kierahapost.com",
+      "site_url": "https://www.kierahapost.com",
+      "xml_url": "https://sietekmalut.github.io/feeds/kierahapost-com.xml",
+      "json_url": "https://sietekmalut.github.io/feeds/kierahapost-com.json",
+      "mode": "discovered-feed",
+      "language": "id",
+      "items": 10,
+      "latest": "2026-12-05T05:09:56Z",
+      "updated": "2026-12-05T05:43:39Z",
       "status": "ok",
       "error": "",
       "stale": false
