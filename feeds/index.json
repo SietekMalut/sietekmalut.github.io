@@ -1,6 +1,6 @@
 {
   "site": "https://sietekmalut.github.io",
-  "generated": "2026-12-05T05:47:57Z",
+  "generated": "2026-12-05T05:48:16Z",
   "count": 32,
   "feeds": [
     {
@@ -16,7 +16,7 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-05T12:05:00Z",
-      "updated": "2026-12-05T05:47:14Z",
+      "updated": "2026-12-05T05:48:16Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -34,7 +34,7 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-05T05:39:00Z",
-      "updated": "2026-12-05T05:47:14Z",
+      "updated": "2026-12-05T05:48:16Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -52,10 +52,10 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-05T05:43:16Z",
-      "updated": "2026-12-05T05:47:18Z",
+      "updated": "2026-12-05T05:48:16Z",
       "status": "ok",
-      "error": "",
-      "stale": false
+      "error": "tidak bisa menghubungi https://www.detik.com/: _ssl.c:994: The handshake operation timed out (feed lama dipertahankan)",
+      "stale": true
     },
     {
       "slug": "antaranews",
@@ -70,7 +70,7 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-05T05:41:00Z",
-      "updated": "2026-12-05T05:47:14Z",
+      "updated": "2026-12-05T05:48:16Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -88,7 +88,7 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-04T16:01:00Z",
-      "updated": "2026-12-05T05:47:14Z",
+      "updated": "2026-12-05T05:48:16Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -106,7 +106,7 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-05T03:56:00Z",
-      "updated": "2026-12-05T05:47:14Z",
+      "updated": "2026-12-05T05:48:16Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -124,7 +124,7 @@
       "language": "id",
       "items": 21,
       "latest": "2026-12-03T09:42:00Z",
-      "updated": "2026-12-05T05:47:14Z",
+      "updated": "2026-12-05T05:48:16Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -142,7 +142,7 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-04T10:42:00Z",
-      "updated": "2026-12-05T05:47:14Z",
+      "updated": "2026-12-05T05:48:16Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -160,7 +160,7 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-05T04:09:00Z",
-      "updated": "2026-12-05T05:47:14Z",
+      "updated": "2026-12-05T05:48:16Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -178,7 +178,7 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-05T05:44:00Z",
-      "updated": "2026-12-05T05:47:14Z",
+      "updated": "2026-12-05T05:48:16Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -196,7 +196,7 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-05T00:00:00Z",
-      "updated": "2026-12-05T05:47:14Z",
+      "updated": "2026-12-05T05:48:18Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -214,7 +214,7 @@
       "language": "id",
       "items": 50,
       "latest": "2026-11-20T11:55:00Z",
-      "updated": "2026-12-05T05:47:14Z",
+      "updated": "2026-12-05T05:48:16Z",
       "status": "ok",
       "error": "HTTP 403 dari https://rri.co.id/ternate (feed lama dipertahankan)",
       "stale": true
@@ -232,7 +232,7 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-04T13:01:00Z",
-      "updated": "2026-12-05T05:47:14Z",
+      "updated": "2026-12-05T05:48:16Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -250,7 +250,7 @@
       "language": "id",
       "items": 15,
       "latest": "2026-11-19T12:57:22Z",
-      "updated": "2026-12-05T05:47:14Z",
+      "updated": "2026-12-05T05:48:16Z",
       "status": "ok",
       "error": "HTTP 403 dari https://LidikPost.id (feed lama dipertahankan)",
       "stale": true
@@ -268,7 +268,7 @@
       "language": "id",
       "items": 10,
       "latest": "2026-11-20T10:53:38Z",
-      "updated": "2026-12-05T05:47:14Z",
+      "updated": "2026-12-05T05:48:16Z",
       "status": "ok",
       "error": "HTTP 403 dari https://salawaku.id (feed lama dipertahankan)",
       "stale": true
@@ -286,7 +286,7 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-05T02:59:00Z",
-      "updated": "2026-12-05T05:47:14Z",
+      "updated": "2026-12-05T05:48:16Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -304,7 +304,7 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-05T01:46:00Z",
-      "updated": "2026-12-05T05:47:14Z",
+      "updated": "2026-12-05T05:48:16Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -312,17 +312,17 @@
     {
       "slug": "tandaseru-com-penting-dibaca",
       "name": "tandaseru.com | Penting Dibaca",
-      "title": "tandaseru.com | Penting Dibaca",
+      "title": "tandaseru.com | Penting Dibaca - tandaseru.com",
       "description": "tandaseru.com",
       "source_url": "https://www.tandaseru.com/",
       "site_url": "https://www.tandaseru.com",
       "xml_url": "https://sietekmalut.github.io/feeds/tandaseru-com-penting-dibaca.xml",
       "json_url": "https://sietekmalut.github.io/feeds/tandaseru-com-penting-dibaca.json",
-      "mode": "native",
+      "mode": "html",
       "language": "id",
       "items": 30,
-      "latest": "2026-12-05T02:40:00Z",
-      "updated": "2026-12-05T05:47:14Z",
+      "latest": "2026-12-05T02:48:16Z",
+      "updated": "2026-12-05T05:48:35Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -340,7 +340,7 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-04T10:27:00Z",
-      "updated": "2026-12-05T05:47:14Z",
+      "updated": "2026-12-05T05:48:16Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -358,9 +358,9 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-04T23:55:00Z",
-      "updated": "2026-12-05T05:47:14Z",
+      "updated": "2026-12-05T05:48:16Z",
       "status": "ok",
-      "error": "tidak bisa menghubungi https://seputarmalut.id: _ssl.c:994: The handshake operation timed out (feed lama dipertahankan)",
+      "error": "tidak bisa menghubungi https://seputarmalut.id: [Errno 104] Connection reset by peer (feed lama dipertahankan)",
       "stale": true
     },
     {
@@ -376,7 +376,7 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-05T00:00:00Z",
-      "updated": "2026-12-05T05:47:14Z",
+      "updated": "2026-12-05T05:48:16Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -394,7 +394,7 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-04T13:01:00Z",
-      "updated": "2026-12-05T05:47:14Z",
+      "updated": "2026-12-05T05:48:16Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -412,7 +412,7 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-05T03:21:00Z",
-      "updated": "2026-12-05T05:47:14Z",
+      "updated": "2026-12-05T05:48:16Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -430,10 +430,10 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-05T05:31:00Z",
-      "updated": "2026-12-05T05:47:14Z",
+      "updated": "2026-12-05T05:48:16Z",
       "status": "ok",
-      "error": "",
-      "stale": false
+      "error": "HTTP 429 dari https://wartarepublik.com (feed lama dipertahankan)",
+      "stale": true
     },
     {
       "slug": "bacarita-malut",
@@ -448,7 +448,7 @@
       "language": "id",
       "items": 24,
       "latest": "2026-12-04T05:06:00Z",
-      "updated": "2026-12-05T05:47:14Z",
+      "updated": "2026-12-05T05:48:16Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -466,7 +466,7 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-02T00:00:00Z",
-      "updated": "2026-12-05T05:47:14Z",
+      "updated": "2026-12-05T05:48:16Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -484,7 +484,7 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-04T23:08:00Z",
-      "updated": "2026-12-05T05:47:14Z",
+      "updated": "2026-12-05T05:48:16Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -502,7 +502,7 @@
       "language": "id",
       "items": 10,
       "latest": "2026-10-01T12:28:00Z",
-      "updated": "2026-12-05T05:47:14Z",
+      "updated": "2026-12-05T05:48:16Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -520,7 +520,7 @@
       "language": "id",
       "items": 10,
       "latest": "2026-12-05T05:09:00Z",
-      "updated": "2026-12-05T05:47:14Z",
+      "updated": "2026-12-05T05:48:16Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -538,7 +538,7 @@
       "language": "id",
       "items": 10,
       "latest": "2026-12-05T03:01:00Z",
-      "updated": "2026-12-05T05:47:14Z",
+      "updated": "2026-12-05T05:48:16Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -556,7 +556,7 @@
       "language": "id",
       "items": 10,
       "latest": "2026-12-04T11:48:00Z",
-      "updated": "2026-12-05T05:47:14Z",
+      "updated": "2026-12-05T05:48:16Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -564,17 +564,17 @@
     {
       "slug": "fajarmalut-com",
       "name": "FajarMalut.com",
-      "title": "FajarMalut.com",
-      "description": "Fakta dalam Kata",
+      "title": "HEADLINE - FajarMalut.com",
+      "description": "Ikuti Fajar Malut di Google Berita Ikuti Informasi Terbaru di WhasApp Channel Fajar Malut",
       "source_url": "fajarmalut.com",
       "site_url": "https://fajarmalut.com",
       "xml_url": "https://sietekmalut.github.io/feeds/fajarmalut-com.xml",
       "json_url": "https://sietekmalut.github.io/feeds/fajarmalut-com.json",
-      "mode": "discovered-feed",
+      "mode": "html",
       "language": "id",
-      "items": 10,
-      "latest": "2026-12-04T11:19:01Z",
-      "updated": "2026-12-05T05:47:57Z",
+      "items": 20,
+      "latest": "2026-12-04T11:19:00Z",
+      "updated": "2026-12-05T05:48:40Z",
       "status": "ok",
       "error": "",
       "stale": false

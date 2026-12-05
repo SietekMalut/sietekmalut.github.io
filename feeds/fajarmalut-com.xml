@@ -1,92 +1,169 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
-    <title>FajarMalut.com</title>
-    <link>https://fajarmalut.com/</link>
-    <description>Fakta dalam Kata</description>
+    <title>HEADLINE - FajarMalut.com</title>
+    <link>https://fajarmalut.com</link>
+    <description>Ikuti Fajar Malut di Google Berita Ikuti Informasi Terbaru di WhasApp Channel Fajar Malut</description>
     <language>id</language>
-    <lastBuildDate>Sat, 05 Dec 2026 05:47:54 +0000</lastBuildDate>
-    <generator>RSS Feed Desktop</generator>
-    <atom:link href="https://sietekmalut.github.io/feeds/fajarmalut-com.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 05 Dec 2026 05:48:16 GMT</lastBuildDate>
+    <pubDate>Fri, 04 Dec 2026 11:19:00 GMT</pubDate>
+    <ttl>30</ttl>
+    <generator>SietekMalut RSS Feed Generator</generator>
+    <atom:link href="https://sietekmalut.github.io/feeds/fajarmalut-com.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Kota Tidore Kepulauan Hattrick Juara di Ajang IGA 2026</title>
       <link>https://fajarmalut.com/kota-tidore-kepulauan-hattrick-juara-di-ajang-iga-2026/</link>
-      <guid isPermaLink="true">https://fajarmalut.com/?p=68890</guid>
+      <guid isPermaLink="false">https://fajarmalut.com/?p=68890</guid>
+      <pubDate>Fri, 04 Dec 2026 11:19:00 GMT</pubDate>
       <description>TIDORE – Pemerintah Kota Tidore Kepulauan kembali mendapat kado terindah di penghujung Tahun 2026, tak tanggung-tanggung, tiga kategori penghargaan sekaligus... The post Kota Tidore Kepulauan Hattrick Juara di Ajang IGA 2026 appeared first on FajarMalut.com .</description>
-      <author>FAJAR MALUT</author>
-      <pubDate>Fri, 04 Dec 2026 11:19:01 +0000</pubDate>
     </item>
     <item>
       <title>15 Gram Sabu Lewat Jasa Pengiriman, Oknum Polisi di Ternate Diamankan</title>
       <link>https://fajarmalut.com/15-gram-sabu-lewat-jasa-pengiriman-oknum-polisi-di-ternate-diamankan/</link>
-      <guid isPermaLink="true">https://fajarmalut.com/?p=68887</guid>
-      <description>TERNATE – Upaya penyelundupan narkotika jenis sabu-sabu melalui jasa pengiriman berhasil digagalkan Satuan Reserse Narkoba Polres Ternate. Dalam pengungkapan itu,... The post 15 Gram Sabu Lewat Jasa Pengiriman, Oknum Polisi di Ternate Diamankan appeared first on FajarMalut.com .</description>
-      <author>FAJAR MALUT</author>
-      <pubDate>Fri, 04 Dec 2026 04:57:41 +0000</pubDate>
+      <guid isPermaLink="false">https://fajarmalut.com/15-gram-sabu-lewat-jasa-pengiriman-oknum-polisi-di-ternate-diamankan/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>4 Desember 2026 15 Gram Sabu Lewat Jasa Pengiriman, Oknum Polisi di Ternate Diamankan</description>
+      <enclosure url="https://fajarmalut.com/wp-content/uploads/2026/12/620fa126-d047-4078-90cc-c5f4a2efb0e2-120x67.jpeg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Wali Kota Tidore Dukung Inovasi Daerah Menuju Daya Saing Global di Seminar IGA 2026</title>
       <link>https://fajarmalut.com/wali-kota-tidore-dukung-inovasi-daerah-menuju-daya-saing-global-di-seminar-iga-2026/</link>
-      <guid isPermaLink="true">https://fajarmalut.com/?p=68883</guid>
+      <guid isPermaLink="false">https://fajarmalut.com/?p=68883</guid>
+      <pubDate>Thu, 03 Dec 2026 12:45:00 GMT</pubDate>
       <description>TIDORE – Walikota Tidore Kepulauan Muhammad Sinen, menghadiri Seminar Nasional dan Internasional Innovative Government Award (IGA) 2026 yang diselenggarakan oleh... The post Wali Kota Tidore Dukung Inovasi Daerah Menuju Daya Saing Global di Seminar IGA 2026 appeared first on FajarMalut.com .</description>
-      <author>FAJAR MALUT</author>
-      <pubDate>Thu, 03 Dec 2026 12:45:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>Sertijab Wakapolda, PJU dan Lima Kapolres Jajaran</title>
-      <link>https://fajarmalut.com/sertijab-wakapolda-pju-dan-lima-kapolres-jajaran/</link>
-      <guid isPermaLink="true">https://fajarmalut.com/?p=68880</guid>
-      <description>SOFIFI – Kapolda Maluku Utara, Irjen Pol Arif Budiman, memimpin upacara Serah Terima Jabatan (Sertijab) Wakapolda, sejumlah Pejabat Utama (PJU),... The post Sertijab Wakapolda, PJU dan Lima Kapolres Jajaran appeared first on FajarMalut.com .</description>
-      <author>FAJAR MALUT</author>
-      <pubDate>Thu, 03 Dec 2026 12:17:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>Polres Ternate Sisir Sejumlah Hotel dan Penginapan</title>
-      <link>https://fajarmalut.com/polres-ternate-sisir-sejumlah-hotel-dan-penginapan/</link>
-      <guid isPermaLink="true">https://fajarmalut.com/?p=68877</guid>
-      <description>TERNATE – Dalam rangka menciptakan situasi keamanan dan ketertiban masyarakat (kamtibmas) yang aman dan kondusif menjelang perayaan Natal 2026 dan... The post Polres Ternate Sisir Sejumlah Hotel dan Penginapan appeared first on FajarMalut.com .</description>
-      <author>FAJAR MALUT</author>
-      <pubDate>Thu, 03 Dec 2026 12:13:13 +0000</pubDate>
     </item>
     <item>
       <title>Polsek Ternate Selatan Ungkap Ratusan Peredaran Cap Tikus di Pelabuhan Bastiong</title>
       <link>https://fajarmalut.com/polsek-ternate-selatan-ungkap-ratusan-peredaran-cap-tikus-di-pelabuhan-bastiong/</link>
-      <guid isPermaLink="true">https://fajarmalut.com/?p=68874</guid>
+      <guid isPermaLink="false">https://fajarmalut.com/?p=68874</guid>
+      <pubDate>Thu, 03 Dec 2026 12:08:00 GMT</pubDate>
       <description>TERNATE – Upaya memberantas peredaran minuman keras (miras) ilegal di wilayah hukum Polres Ternate terus dilakukan, Kali Ini personel Polsek... The post Polsek Ternate Selatan Ungkap Ratusan Peredaran Cap Tikus di Pelabuhan Bastiong appeared first on FajarMalut.com .</description>
-      <author>FAJAR MALUT</author>
-      <pubDate>Thu, 03 Dec 2026 12:08:40 +0000</pubDate>
     </item>
     <item>
       <title>Kepedulian NHM Peduli untuk Ibu Herliasta, Hadirkan Rumah Baru dan Harapan Baru di Desa Gayok</title>
       <link>https://fajarmalut.com/kepedulian-nhm-peduli-untuk-ibu-herliasta-hadirkan-rumah-baru-dan-harapan-baru-di-desa-gayok/</link>
-      <guid isPermaLink="true">https://fajarmalut.com/?p=68869</guid>
+      <guid isPermaLink="false">https://fajarmalut.com/?p=68869</guid>
+      <pubDate>Thu, 03 Dec 2026 11:32:00 GMT</pubDate>
       <description>HALUT – NHM Peduli kembali menunjukkan komitmennya dalam membantu masyarakat melalui program Bedah Rumah. Hari ini, Rabu (2/12), NHM Peduli... The post Kepedulian NHM Peduli untuk Ibu Herliasta, Hadirkan Rumah Baru dan Harapan Baru di Desa Gayok appeared first on FajarMalut.com .</description>
-      <author>FAJAR MALUT</author>
-      <pubDate>Thu, 03 Dec 2026 11:32:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>Sertijab Wakapolda, PJU dan Lima Kapolres Jajaran</title>
+      <link>https://fajarmalut.com/sertijab-wakapolda-pju-dan-lima-kapolres-jajaran/</link>
+      <guid isPermaLink="false">https://fajarmalut.com/sertijab-wakapolda-pju-dan-lima-kapolres-jajaran/</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>3 Desember 2026 Sertijab Wakapolda, PJU dan Lima Kapolres Jajaran</description>
+      <enclosure url="https://fajarmalut.com/wp-content/uploads/2026/12/Sertijab-Wakapolda-PJU-dan-Lima-Kapolres-2-120x67.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Polres Ternate Sisir Sejumlah Hotel dan Penginapan</title>
+      <link>https://fajarmalut.com/polres-ternate-sisir-sejumlah-hotel-dan-penginapan/</link>
+      <guid isPermaLink="false">https://fajarmalut.com/polres-ternate-sisir-sejumlah-hotel-dan-penginapan/</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>3 Desember 2026 Polres Ternate Sisir Sejumlah Hotel dan Penginapan</description>
+      <enclosure url="https://fajarmalut.com/wp-content/uploads/2026/12/Polres-Ternate-melaksanakan-Operasi-Kepolisian-Mandiri-Kewilayahan-Pekat-Kie-Raha-2-120x67.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Sen Kiri Belok Kanan! Gerindra Kritik Inkonsistensi Komunikasi Politik Erwin Sutanto</title>
       <link>https://fajarmalut.com/sen-kiri-belok-kanan-gerindra-kritik-inkonsistensi-komunikasi-politik-erwin-sutanto/</link>
-      <guid isPermaLink="true">https://fajarmalut.com/?p=68864</guid>
-      <description>MOROTAI – Sikap Wakil Ketua II DPRD Kabupaten Pulau Morotai, Erwin Sutanto, yang berulang kali menyampaikan alasan berbeda terkait penolakannya... The post Sen Kiri Belok Kanan! Gerindra Kritik Inkonsistensi Komunikasi Politik Erwin Sutanto appeared first on FajarMalut.com .</description>
-      <author>FAJAR MALUT</author>
-      <pubDate>Wed, 02 Dec 2026 23:50:27 +0000</pubDate>
+      <guid isPermaLink="false">https://fajarmalut.com/sen-kiri-belok-kanan-gerindra-kritik-inkonsistensi-komunikasi-politik-erwin-sutanto/</guid>
+      <pubDate>Wed, 02 Dec 2026 23:50:00 GMT</pubDate>
+      <description>3 Desember 2026 Sen Kiri Belok Kanan! Gerindra Kritik Inkonsistensi Komunikasi Politik Erwin Sutanto</description>
+      <enclosure url="https://fajarmalut.com/wp-content/uploads/2026/12/Sekretaris-fraksi-merah-putih-DPRD-Pulau-Morotai-Zulkarnain-Pina-120x67.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>NHM Raih Penghargaan BISRA 2026</title>
       <link>https://fajarmalut.com/nhm-raih-penghargaan-bisra-2026/</link>
-      <guid isPermaLink="true">https://fajarmalut.com/?p=68861</guid>
+      <guid isPermaLink="false">https://fajarmalut.com/?p=68861</guid>
+      <pubDate>Wed, 02 Dec 2026 23:45:00 GMT</pubDate>
       <description>TOBELO – PT Nusa Halmahera Minerals (NHM) mendapatkan penghargaan Special Award “Pathways to Healing: Expanding Access to Quality Healthcare for... The post NHM Raih Penghargaan BISRA 2026 appeared first on FajarMalut.com .</description>
-      <author>FAJAR MALUT</author>
-      <pubDate>Wed, 02 Dec 2026 23:45:53 +0000</pubDate>
     </item>
     <item>
       <title>Dinkes Ternate Perkuat Audit Kematian Ibu dan Bayi, Targetkan Zero Kematian Dapat Dicegah</title>
       <link>https://fajarmalut.com/dinkes-ternate-perkuat-audit-kematian-ibu-dan-bayi-targetkan-zero-kematian-dapat-dicegah/</link>
-      <guid isPermaLink="true">https://fajarmalut.com/?p=68858</guid>
-      <description>TERNATE – Dinas Kesehatan Kota Ternate memperkuat upaya pencegahan kematian ibu dan bayi melalui Pertemuan Audit Maternal Perinatal Surveilans dan... The post Dinkes Ternate Perkuat Audit Kematian Ibu dan Bayi, Targetkan Zero Kematian Dapat Dicegah appeared first on FajarMalut.com .</description>
-      <author>FAJAR MALUT</author>
-      <pubDate>Wed, 02 Dec 2026 12:50:47 +0000</pubDate>
+      <guid isPermaLink="false">https://fajarmalut.com/dinkes-ternate-perkuat-audit-kematian-ibu-dan-bayi-targetkan-zero-kematian-dapat-dicegah/</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description>TERNATE – Dinas Kesehatan Kota Ternate memperkuat upaya pencegahan kematian ibu dan bayi melalui Pertemuan Audit Maternal Perinatal Surveilans dan…</description>
+      <enclosure url="https://fajarmalut.com/wp-content/uploads/2026/12/IMG_20261202_214451_900_x_470_piksel-777x437.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Wali Kota Buka Turnamen Bola Voli Semarakkan Hajat 776</title>
+      <link>https://fajarmalut.com/wali-kota-buka-turnamen-bola-voli-semarakkan-hajat-776/</link>
+      <guid isPermaLink="false">https://fajarmalut.com/wali-kota-buka-turnamen-bola-voli-semarakkan-hajat-776/</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2 Desember 2026 Wali Kota Buka Turnamen Bola Voli Semarakkan Hajat 776</description>
+      <enclosure url="https://fajarmalut.com/wp-content/uploads/2026/12/IMG_20261202_185903_900_x_470_piksel-120x67.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Pemkot Ternate Gelar Penandatanganan Perpanjangan Kontrak PPPK, 46 Orang Tereliminasi</title>
+      <link>https://fajarmalut.com/pemkot-ternate-gelar-penandatanganan-perpanjangan-kontrak-pppk-46-orang-tereliminasi/</link>
+      <guid isPermaLink="false">https://fajarmalut.com/pemkot-ternate-gelar-penandatanganan-perpanjangan-kontrak-pppk-46-orang-tereliminasi/</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description>2 Desember 2026 Pemkot Ternate Gelar Penandatanganan Perpanjangan Kontrak PPPK, 46 Orang Tereliminasi</description>
+      <enclosure url="https://fajarmalut.com/wp-content/uploads/2026/12/IMG_20261202_130634_900_x_470_piksel-120x67.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Pemkot Serahkan SK Perpanjangan Kerja PPPK</title>
+      <link>https://fajarmalut.com/pemkot-serahkan-sk-perpanjangan-kerja-pppk/</link>
+      <guid isPermaLink="false">https://fajarmalut.com/pemkot-serahkan-sk-perpanjangan-kerja-pppk/</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>1 Desember 2026 Pemkot Serahkan SK Perpanjangan Kerja PPPK</description>
+      <enclosure url="https://fajarmalut.com/wp-content/uploads/2026/12/IMG_20261201_130134_900_x_470_piksel-120x67.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>IMS Bangun Kantor Golkar Halteng</title>
+      <link>https://fajarmalut.com/ims-bangun-kantor-golkar-halteng/</link>
+      <guid isPermaLink="false">https://fajarmalut.com/ims-bangun-kantor-golkar-halteng/</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>1 Desember 2026 IMS Bangun Kantor Golkar Halteng</description>
+      <enclosure url="https://fajarmalut.com/wp-content/uploads/2026/12/Ketua-DPD-II-Partai-Golkar-Halteng-Ikram-Malan-Sangadji-bersama-jajaran-pengurus-dan-kader-melakukan-peletakan-batu-pertama-pembangunan-kantor-Golkar-Halteng-120x67.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Gerindra dan PKS Nyatakan Sikap Mosi Tidak Percaya Terhadap Pimpinan DPRD Morotai</title>
+      <link>https://fajarmalut.com/gerindra-dan-pks-nyatakan-sikap-mosi-tidak-percaya-terhadap-pimpinan-dprd-morotai/</link>
+      <guid isPermaLink="false">https://fajarmalut.com/gerindra-dan-pks-nyatakan-sikap-mosi-tidak-percaya-terhadap-pimpinan-dprd-morotai/</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>30 November 2026 Gerindra dan PKS Nyatakan Sikap Mosi Tidak Percaya Terhadap Pimpinan DPRD Morotai</description>
+      <enclosure url="https://fajarmalut.com/wp-content/uploads/2026/11/Ketua-Fraksi-PKS-Darmin-Wairo-dan-Ketua-Ffaksi-Gerindra-Sukri-BS-Rauf-120x67.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>1.000 Peserta JKN Dinonaktifkan, Pemkab Morotai Tetap Biayai 12 Ribu Warga</title>
+      <link>https://fajarmalut.com/1-000-peserta-jkn-dinonaktifkan-pemkab-morotai-tetap-biayai-12-ribu-warga/</link>
+      <guid isPermaLink="false">https://fajarmalut.com/1-000-peserta-jkn-dinonaktifkan-pemkab-morotai-tetap-biayai-12-ribu-warga/</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <description>30 November 2026 1.000 Peserta JKN Dinonaktifkan, Pemkab Morotai Tetap Biayai 12 Ribu Warga</description>
+      <enclosure url="https://fajarmalut.com/wp-content/uploads/2026/11/Kadinsos-Pulau-Morotai-Ansar-Tibu-120x67.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>74 Lulusan Kebidanan UMJ Diwisudakan</title>
+      <link>https://fajarmalut.com/74-lulusan-kebidanan-umj-diwisudakan/</link>
+      <guid isPermaLink="false">https://fajarmalut.com/74-lulusan-kebidanan-umj-diwisudakan/</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <description>29 November 2026 74 Lulusan Kebidanan UMJ Diwisudakan</description>
+      <enclosure url="https://fajarmalut.com/wp-content/uploads/2026/11/Wakil-Bupati-Halut-bersama-Lulusan-kebidanan-UMJ-asal-Halut-120x67.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Pemkot Tidore Rancang Kecamatan Oba Tengah Sebagai Pusat Pertumbuhan Ekonomi Baru</title>
+      <link>https://fajarmalut.com/pemkot-tidore-rancang-kecamatan-oba-tengah-sebagai-pusat-pertumbuhan-ekonomi-baru/</link>
+      <guid isPermaLink="false">https://fajarmalut.com/pemkot-tidore-rancang-kecamatan-oba-tengah-sebagai-pusat-pertumbuhan-ekonomi-baru/</guid>
+      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
+      <description>21 November 2026 Pemkot Tidore Rancang Kecamatan Oba Tengah Sebagai Pusat Pertumbuhan Ekonomi Baru</description>
+      <enclosure url="https://fajarmalut.com/wp-content/uploads/2026/11/Wakil-Walikota-Tidore-Kepulauan-Ahmad-Laiman-Menyampaikan-sambutan-sekaligus-membuka-dengan-resmi-Rapat-Pelaksanaan-KP-1-RDTR-dan-FGD-1-KHLS-WP-Kawasan-Strategis-Oba-Tengah--120x67.jpeg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Wali Kota Ungkap Peran Ternate Bagi Ekonomi Maluku Utara</title>
+      <link>https://fajarmalut.com/wali-kota-ungkap-peran-ternate-bagi-ekonomi-maluku-utara/</link>
+      <guid isPermaLink="false">https://fajarmalut.com/wali-kota-ungkap-peran-ternate-bagi-ekonomi-maluku-utara/</guid>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
+      <description>20 November 2026 Wali Kota Ungkap Peran Ternate Bagi Ekonomi Maluku Utara</description>
+      <enclosure url="https://fajarmalut.com/wp-content/uploads/2026/11/IMG_20261120_170059_900_x_470_piksel-120x67.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Pastikan Bansos Tepat Sasaran, Sekda Tidore Minta Program Digitalisasi Dipercepat</title>
+      <link>https://fajarmalut.com/pastikan-bansos-tepat-sasaran-sekda-tidore-minta-program-digitalisasi-dipercepat/</link>
+      <guid isPermaLink="false">https://fajarmalut.com/pastikan-bansos-tepat-sasaran-sekda-tidore-minta-program-digitalisasi-dipercepat/</guid>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
+      <description>9 November 2026 Pastikan Bansos Tepat Sasaran, Sekda Tidore Minta Program Digitalisasi Dipercepat</description>
+      <enclosure url="https://fajarmalut.com/wp-content/uploads/2026/11/Rapat-pelaksanaan-percepatan-Program-Digitalisasi-Bantuan-Sosial-di-Kota-Tidore-120x67.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
