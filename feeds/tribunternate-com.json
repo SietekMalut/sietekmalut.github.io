@@ -1,34 +1,118 @@
 {
   "version": "https://jsonfeed.org/version/1.1",
-  "title": "Tribunternate.com",
+  "title": "Tribunternate.com - Berita dan video terkini seputar peristiwa, sepak bola, selebriti, kesehatan, travel, hiburan dan wiki dari Ternate dan Sekitarnya",
   "home_page_url": "https://ternate.tribunnews.com",
   "feed_url": "https://sietekmalut.github.io/feeds/tribunternate-com.json",
-  "description": "Berita Terkini dari Tribunternate.com",
+  "description": "Tribunternate.com menyajikan berita dan video terkini seputar peristiwa, sepak bola, Persiter, selebriti, kesehatan, travel, hiburan dan wiki dari Ternate dan Maluku Utara",
   "language": "id",
   "items": [
     {
       "id": "https://ternate.tribunnews.com/maluku-utara/108753/breaking-news-dugaan-penelantaran-anggota-brimob-polda-malut-di-morotai-dilaporkan-istri",
       "url": "https://ternate.tribunnews.com/maluku-utara/108753/breaking-news-dugaan-penelantaran-anggota-brimob-polda-malut-di-morotai-dilaporkan-istri",
       "title": "BREAKING NEWS: Anggota Brimob Polda Malut di Morotai Dilaporkan Istri, Dugaan Penelantaran",
-      "summary": "Istri anggota Brimob berinisial HP melaporkan suaminya, Bripda MSR alias Safresal, ke Propam terkait dugaan penelantaran rumah tangga",
-      "content_text": "Istri anggota Brimob berinisial HP melaporkan suaminya, Bripda MSR alias Safresal, ke Propam terkait dugaan penelantaran rumah tangga",
-      "date_published": "2026-12-05T05:34:59Z"
+      "summary": "Kasus Oknum Polisi BREAKING NEWS: Anggota Brimob Polda Malut di Morotai Dilaporkan Istri, Dugaan Penelantaran Maluku Utara16 menit lalu",
+      "content_text": "Kasus Oknum Polisi BREAKING NEWS: Anggota Brimob Polda Malut di Morotai Dilaporkan Istri, Dugaan Penelantaran Maluku Utara16 menit lalu",
+      "date_published": "2026-12-05T07:34:59Z",
+      "image": "https://asset.tribunnews.com/Lyzz_Tnx0_AMCY4aRrQ4MmZ7Npo=/148x99/filters:quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/ternate/foto/bank/originals/Istri-Bhayangkari-berinisial-HP-melaporkan-suaminya-5122026.jpg"
     },
     {
       "id": "https://ternate.tribunnews.com/lifestyle/108752/5-shio-paling-beruntung-besok-6-desember-2026-tikus-banjir-hoki",
       "url": "https://ternate.tribunnews.com/lifestyle/108752/5-shio-paling-beruntung-besok-6-desember-2026-tikus-banjir-hoki",
       "title": "5 Shio Paling Beruntung Besok 6 Desember 2026, Tikus Banjir Hoki!",
-      "summary": "Ulasan Shio paling beruntung besok Minggu 6 Desember 2026, simak ramalan rezeki dan asmara!",
-      "content_text": "Ulasan Shio paling beruntung besok Minggu 6 Desember 2026, simak ramalan rezeki dan asmara!",
-      "date_published": "2026-12-05T05:32:51Z"
+      "summary": "Ramalan Shio 5 Shio Paling Beruntung Besok 6 Desember 2026, Tikus Banjir Hoki! Lifestyle18 menit lalu",
+      "content_text": "Ramalan Shio 5 Shio Paling Beruntung Besok 6 Desember 2026, Tikus Banjir Hoki! Lifestyle18 menit lalu",
+      "date_published": "2026-12-05T07:32:51Z",
+      "image": "https://asset.tribunnews.com/ud3--0LAg4Q2quKehn8pTk5z97k=/148x99/filters:quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/ternate/foto/bank/originals/RAMALAN-SHIO-Ilustrasi-Imlek-Shio-Naga-Selasa-13102026.jpg"
     },
     {
       "id": "https://ternate.tribunnews.com/lifestyle/108751/ramalan-cinta-12-zodiak-besok-minggu-6-desember-2026-asmara-hubungan-dan-emosi",
       "url": "https://ternate.tribunnews.com/lifestyle/108751/ramalan-cinta-12-zodiak-besok-minggu-6-desember-2026-asmara-hubungan-dan-emosi",
       "title": "Ramalan Cinta 12 Zodiak Besok Minggu 6 Desember 2026: Asmara, Hubungan, dan Emosi",
-      "summary": "Simak prediksi asmara, hubungan, dan dinamika emosimu berdasarkan pergerakan zodiak, besok Minggu 6 Desember 2026.",
-      "content_text": "Simak prediksi asmara, hubungan, dan dinamika emosimu berdasarkan pergerakan zodiak, besok Minggu 6 Desember 2026.",
-      "date_published": "2026-12-05T05:25:52Z"
+      "summary": "Ramalan Zodiak Ramalan Cinta 12 Zodiak Besok Minggu 6 Desember 2026: Asmara, Hubungan, dan Emosi Lifestyle25 menit lalu",
+      "content_text": "Ramalan Zodiak Ramalan Cinta 12 Zodiak Besok Minggu 6 Desember 2026: Asmara, Hubungan, dan Emosi Lifestyle25 menit lalu",
+      "date_published": "2026-12-05T07:25:52Z",
+      "image": "https://asset.tribunnews.com/Kh2N4TonCrAIhMWIsk3fZcfqV4U=/148x99/filters:quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/ternate/foto/bank/originals/ramalan-zodiak-cinta-kamis-26-maret-2026.jpg"
+    },
+    {
+      "id": "https://ternate.tribunnews.com/maluku-utara/108749/maluku-utara-kekurangan-1933-guru-dikbud-dorong-percepatan-pemenuhan-tenaga-pendidik",
+      "url": "https://ternate.tribunnews.com/maluku-utara/108749/maluku-utara-kekurangan-1933-guru-dikbud-dorong-percepatan-pemenuhan-tenaga-pendidik",
+      "title": "Maluku Utara Kekurangan 1.933 Guru, Dikbud Dorong Percepatan Pemenuhan Tenaga Pendidik",
+      "summary": "Pemprov Malut Maluku Utara Kekurangan 1.933 Guru, Dikbud Dorong Percepatan Pemenuhan Tenaga Pendidik Maluku Utara45 menit lalu",
+      "content_text": "Pemprov Malut Maluku Utara Kekurangan 1.933 Guru, Dikbud Dorong Percepatan Pemenuhan Tenaga Pendidik Maluku Utara45 menit lalu",
+      "date_published": "2026-12-05T07:05:33Z",
+      "image": "https://asset.tribunnews.com/wpIzVgzgZ9rUb1c4ts2cSIEFXP8=/148x99/filters:quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/ternate/foto/bank/originals/Kepala-Dinas-Pendidikan-dan-Kebudayaan-Maluku-Utara-Abubakar-Abdullah-2-5122026.jpg"
+    },
+    {
+      "id": "https://ternate.tribunnews.com/lifestyle/108747/ramalan-12-zodiak-besok-minggu-6-desember-2026-siapa-paling-beruntung",
+      "url": "https://ternate.tribunnews.com/lifestyle/108747/ramalan-12-zodiak-besok-minggu-6-desember-2026-siapa-paling-beruntung",
+      "title": "Ramalan 12 Zodiak Besok Minggu 6 Desember 2026, Siapa Paling Beruntung?",
+      "summary": "Ramalan Zodiak Ramalan 12 Zodiak Besok Minggu 6 Desember 2026, Siapa Paling Beruntung? Lifestyle1 jam lalu",
+      "content_text": "Ramalan Zodiak Ramalan 12 Zodiak Besok Minggu 6 Desember 2026, Siapa Paling Beruntung? Lifestyle1 jam lalu",
+      "date_published": "2026-12-05T06:41:47Z",
+      "image": "https://asset.tribunnews.com/EP1F9qLi-HDPKVYJSDhkQaxCAS0=/148x99/filters:quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/ternate/foto/bank/originals/ramalan-zodiak-senin-2-maret-2026_ramalan-bintang-terkuat.jpg"
+    },
+    {
+      "id": "https://ternate.tribunnews.com/maluku-utara/108745/bank-saruma-harumkan-nama-halsel-di-kancah-nasional-raih-penghargaan-best-sharia-rural-bank-2026",
+      "url": "https://ternate.tribunnews.com/maluku-utara/108745/bank-saruma-harumkan-nama-halsel-di-kancah-nasional-raih-penghargaan-best-sharia-rural-bank-2026",
+      "title": "Bank Saruma Harumkan Nama Halsel di Kancah Nasional, Raih Penghargaan Best Sharia Rural Bank 2026",
+      "summary": "Pemkab Halmahera Selatan Bank Saruma Harumkan Nama Halsel di Kancah Nasional, Raih Penghargaan Best Sharia Rural Bank 2026 Maluku Utara1 jam lalu",
+      "content_text": "Pemkab Halmahera Selatan Bank Saruma Harumkan Nama Halsel di Kancah Nasional, Raih Penghargaan Best Sharia Rural Bank 2026 Maluku Utara1 jam lalu",
+      "date_published": "2026-12-05T06:32:13Z",
+      "image": "https://asset.tribunnews.com/jjg0cLeDJ8PXcdgzaucNthcIwU0=/148x99/filters:quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/ternate/foto/bank/originals/Direktur-PT-BPR-Syariah-Saruma-Sejahtera-Halmahera-Selatan-5122026.jpg"
+    },
+    {
+      "id": "https://ternate.tribunnews.com/maluku-utara/108744/dari-villa-gaba-galala-pengunjung-bisa-nikmati-keindahan-laut-dan-pegunungan-jailolo-halbar",
+      "url": "https://ternate.tribunnews.com/maluku-utara/108744/dari-villa-gaba-galala-pengunjung-bisa-nikmati-keindahan-laut-dan-pegunungan-jailolo-halbar",
+      "title": "Dari Villa Gaba Galala, Pengunjung Bisa Nikmati Keindahan Laut dan Pegunungan Jailolo Halbar",
+      "summary": "Halmahera Barat Dari Villa Gaba Galala, Pengunjung Bisa Nikmati Keindahan Laut dan Pegunungan Jailolo Halbar Maluku Utara1 jam lalu",
+      "content_text": "Halmahera Barat Dari Villa Gaba Galala, Pengunjung Bisa Nikmati Keindahan Laut dan Pegunungan Jailolo Halbar Maluku Utara1 jam lalu",
+      "date_published": "2026-12-05T06:25:42Z",
+      "image": "https://asset.tribunnews.com/Fj-sXNAb5bNiUpIVHX_wJc9AG1Q=/148x99/filters:quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/ternate/foto/bank/originals/suasana-pengunjung-suasana-pesisir-dan-panorama-laut-5122026.jpg"
+    },
+    {
+      "id": "https://ternate.tribunnews.com/maluku-utara/108743/pemkab-halbar-siapkan-cctv-dan-pos-keamanan-untuk-cegah-konflik-berulang-di-bobanehena",
+      "url": "https://ternate.tribunnews.com/maluku-utara/108743/pemkab-halbar-siapkan-cctv-dan-pos-keamanan-untuk-cegah-konflik-berulang-di-bobanehena",
+      "title": "Pemkab Halbar Siapkan CCTV dan Pos Keamanan untuk Cegah Konflik Berulang di Bobanehena",
+      "summary": "Pemkab Halmahera Barat Pemkab Halbar Siapkan CCTV dan Pos Keamanan untuk Cegah Konflik Berulang di Bobanehena Maluku Utara1 jam lalu",
+      "content_text": "Pemkab Halmahera Barat Pemkab Halbar Siapkan CCTV dan Pos Keamanan untuk Cegah Konflik Berulang di Bobanehena Maluku Utara1 jam lalu",
+      "date_published": "2026-12-05T06:18:02Z",
+      "image": "https://asset.tribunnews.com/oyyoyIiv-W6SLt8W7ajph6DhcnU=/148x99/filters:quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/ternate/foto/bank/originals/Bupati-Halmahera-Barat-James-Uang-4122026-1.jpg"
+    },
+    {
+      "id": "https://ternate.tribunnews.com/maluku-utara/108742/kasus-pembakaran-mobil-dinas-polisi-saat-konflik-antarkampung-pabos-bobanehena-halbar-tetap-diproses",
+      "url": "https://ternate.tribunnews.com/maluku-utara/108742/kasus-pembakaran-mobil-dinas-polisi-saat-konflik-antarkampung-pabos-bobanehena-halbar-tetap-diproses",
+      "title": "Kasus Pembakaran Mobil Dinas Polisi saat Konflik Antarkampung Pabos-Bobanehena Halbar Tetap Diproses",
+      "summary": "Halmahera Barat Kasus Pembakaran Mobil Dinas Polisi saat Konflik Antarkampung Pabos-Bobanehena Halbar Tetap Diproses Maluku Utara1 jam lalu",
+      "content_text": "Halmahera Barat Kasus Pembakaran Mobil Dinas Polisi saat Konflik Antarkampung Pabos-Bobanehena Halbar Tetap Diproses Maluku Utara1 jam lalu",
+      "date_published": "2026-12-05T06:08:28Z",
+      "image": "https://asset.tribunnews.com/IolSnqvmfo3ZauXwMwodpNNg61c=/148x99/filters:quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/ternate/foto/bank/originals/Kapolres-Halmahera-Barat-AKBP-Muhammad-Musni-5122026.jpg"
+    },
+    {
+      "id": "https://ternate.tribunnews.com/maluku-utara/108741/tambatan-desa-gitang-rusak-parah-warga-harap-direhab-pemkab-halsel-pada-2027",
+      "url": "https://ternate.tribunnews.com/maluku-utara/108741/tambatan-desa-gitang-rusak-parah-warga-harap-direhab-pemkab-halsel-pada-2027",
+      "title": "Tambatan Desa Gitang Rusak Parah, Warga Harap Direhab Pemkab Halsel pada 2027",
+      "summary": "Halmahera Selatan Tambatan Desa Gitang Rusak Parah, Warga Harap Direhab Pemkab Halsel pada 2027 Maluku Utara1 jam lalu",
+      "content_text": "Halmahera Selatan Tambatan Desa Gitang Rusak Parah, Warga Harap Direhab Pemkab Halsel pada 2027 Maluku Utara1 jam lalu",
+      "date_published": "2026-12-05T05:54:43Z",
+      "image": "https://asset.tribunnews.com/_9byTqlbC_tu1ta7oiFYrry7QNk=/148x99/filters:quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/ternate/foto/bank/originals/Kondisi-tambatan-di-Desa-Gitang-412026.jpg"
+    },
+    {
+      "id": "https://ternate.tribunnews.com/lifestyle/108739/12-ramalan-keuangan-shio-besok-minggu-6-desember-2026-karier-bisnis-hoki-finansial",
+      "url": "https://ternate.tribunnews.com/lifestyle/108739/12-ramalan-keuangan-shio-besok-minggu-6-desember-2026-karier-bisnis-hoki-finansial",
+      "title": "12 Ramalan Keuangan Shio Besok Minggu 6 Desember 2026: Karier, Bisnis, Hoki Finansial",
+      "summary": "Ramalan Shio 12 Ramalan Keuangan Shio Besok Minggu 6 Desember 2026: Karier, Bisnis, Hoki Finansial Lifestyle2 jam lalu",
+      "content_text": "Ramalan Shio 12 Ramalan Keuangan Shio Besok Minggu 6 Desember 2026: Karier, Bisnis, Hoki Finansial Lifestyle2 jam lalu",
+      "date_published": "2026-12-05T05:30:27Z",
+      "image": "https://asset.tribunnews.com/pEGvr6erlV7Jie7yGCnkqNgy8y8=/148x99/filters:quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/ternate/foto/bank/originals/Ilustrasi-Ramalan-Shio-uang-keuangan-angpao.jpg"
+    },
+    {
+      "id": "https://ternate.tribunnews.com/maluku-utara/108738/akademisi-unkhair-ternate-sebut-integritas-dan-rekam-jejak-jadi-syarat-wapres-pendamping-prabowo",
+      "url": "https://ternate.tribunnews.com/maluku-utara/108738/akademisi-unkhair-ternate-sebut-integritas-dan-rekam-jejak-jadi-syarat-wapres-pendamping-prabowo",
+      "title": "Akademisi Unkhair Ternate Sebut Integritas dan Rekam Jejak Jadi Syarat Wapres Pendamping Prabowo",
+      "summary": "Maluku Utara2 jam lalu",
+      "content_text": "Maluku Utara2 jam lalu",
+      "date_published": "2026-12-05T05:30:03Z",
+      "image": "https://asset.tribunnews.com/57I48FEvufAhd9ibA-Tr28V1TeQ=/148x99/filters:quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/ternate/foto/bank/originals/Muammil-Sunan-5122026.jpg"
     },
     {
       "id": "https://ternate.tribunnews.com/lifestyle/108750/12-ramalan-shio-lengkap-besok-minggu-6-desember-2026-nomor-hoki-cinta-karier",
@@ -36,15 +120,7 @@
       "title": "12 Ramalan Shio Lengkap Besok Minggu 6 Desember 2026: Nomor Hoki, Cinta, Karier",
       "summary": "Simak ramalan 12 Shio lengkap untuk besok Minggu 6 Desember 2026, cek peruntungan nasib, karier, cinta hingga nomor hokimu.",
       "content_text": "Simak ramalan 12 Shio lengkap untuk besok Minggu 6 Desember 2026, cek peruntungan nasib, karier, cinta hingga nomor hokimu.",
-      "date_published": "2026-12-05T05:11:28Z"
-    },
-    {
-      "id": "https://ternate.tribunnews.com/maluku-utara/108749/maluku-utara-kekurangan-1933-guru-dikbud-dorong-percepatan-pemenuhan-tenaga-pendidik",
-      "url": "https://ternate.tribunnews.com/maluku-utara/108749/maluku-utara-kekurangan-1933-guru-dikbud-dorong-percepatan-pemenuhan-tenaga-pendidik",
-      "title": "Maluku Utara Kekurangan 1.933 Guru, Dikbud Dorong Percepatan Pemenuhan Tenaga Pendidik",
-      "summary": "Kekurangan guru tersebut menjadi salah satu persoalan yang disoroti Kepala Dikbud Maluku Utara, Abubakar Abdullah",
-      "content_text": "Kekurangan guru tersebut menjadi salah satu persoalan yang disoroti Kepala Dikbud Maluku Utara, Abubakar Abdullah",
-      "date_published": "2026-12-05T05:05:33Z"
+      "date_published": "2026-12-05T05:11:00Z"
     },
     {
       "id": "https://ternate.tribunnews.com/maluku-utara/108748/malam-apresiasi-hgn-2026-pemprov-malut-beri-penghargaan-kepada-guru-dan-siswa-berprestasi",
@@ -52,15 +128,7 @@
       "title": "Malam Apresiasi HGN 2026, Pemprov Malut Beri Penghargaan kepada Guru dan Siswa Berprestasi",
       "summary": "Pemprov Maluku Utara menggelar Malam Apresiasi Hari Guru Nasional 2026 di Aula SMK Negeri 2 Ternate, Jumat (4/12/2026), sebagai bentuk penghargaan",
       "content_text": "Pemprov Maluku Utara menggelar Malam Apresiasi Hari Guru Nasional 2026 di Aula SMK Negeri 2 Ternate, Jumat (4/12/2026), sebagai bentuk penghargaan",
-      "date_published": "2026-12-05T04:57:32Z"
-    },
-    {
-      "id": "https://ternate.tribunnews.com/lifestyle/108747/ramalan-12-zodiak-besok-minggu-6-desember-2026-siapa-paling-beruntung",
-      "url": "https://ternate.tribunnews.com/lifestyle/108747/ramalan-12-zodiak-besok-minggu-6-desember-2026-siapa-paling-beruntung",
-      "title": "Ramalan 12 Zodiak Besok Minggu 6 Desember 2026, Siapa Paling Beruntung?",
-      "summary": "Simak ramalan zodiak lengkap untuk besok, Minggu 6 Desember 2026, cek peruntungan dan nasibmu.",
-      "content_text": "Simak ramalan zodiak lengkap untuk besok, Minggu 6 Desember 2026, cek peruntungan dan nasibmu.",
-      "date_published": "2026-12-05T04:41:47Z"
+      "date_published": "2026-12-05T04:57:00Z"
     },
     {
       "id": "https://ternate.tribunnews.com/maluku-utara/108746/pemkab-halmahera-selatan-segera-serahkan-sk-perpanjang-kontrak-pppk-paruh-waktu",
@@ -68,47 +136,16 @@
       "title": "Pemkab Halmahera Selatan Segera Serahkan SK Perpanjang Kontrak PPPK Paruh Waktu",
       "summary": "Pemkab Halmahera Selatan menjadwalkan penyerahan SK perpanjangan kontrak PPPK paruh waktu yang masa kontraknya berakhir pada 2026",
       "content_text": "Pemkab Halmahera Selatan menjadwalkan penyerahan SK perpanjangan kontrak PPPK paruh waktu yang masa kontraknya berakhir pada 2026",
-      "date_published": "2026-12-05T04:37:15Z"
+      "date_published": "2026-12-05T04:37:00Z"
     },
     {
-      "id": "https://ternate.tribunnews.com/maluku-utara/108745/bank-saruma-harumkan-nama-halsel-di-kancah-nasional-raih-penghargaan-best-sharia-rural-bank-2026",
-      "url": "https://ternate.tribunnews.com/maluku-utara/108745/bank-saruma-harumkan-nama-halsel-di-kancah-nasional-raih-penghargaan-best-sharia-rural-bank-2026",
-      "title": "Bank Saruma Harumkan Nama Halsel di Kancah Nasional, Raih Penghargaan Best Sharia Rural Bank 2026",
-      "summary": "PT BPR Syariah Saruma Sejahtera atau Bank Saruma Halmahera Selatan meraih penghargaan Best Sharia Rural Bank 2026",
-      "content_text": "PT BPR Syariah Saruma Sejahtera atau Bank Saruma Halmahera Selatan meraih penghargaan Best Sharia Rural Bank 2026",
-      "date_published": "2026-12-05T04:32:13Z"
-    },
-    {
-      "id": "https://ternate.tribunnews.com/maluku-utara/108744/dari-villa-gaba-galala-pengunjung-bisa-nikmati-keindahan-laut-dan-pegunungan-jailolo-halbar",
-      "url": "https://ternate.tribunnews.com/maluku-utara/108744/dari-villa-gaba-galala-pengunjung-bisa-nikmati-keindahan-laut-dan-pegunungan-jailolo-halbar",
-      "title": "Dari Villa Gaba Galala, Pengunjung Bisa Nikmati Keindahan Laut dan Pegunungan Jailolo Halbar",
-      "summary": "Villa Gaba di pesisir Desa Galala, Jailolo, menawarkan panorama laut dan pegunungan yang menjadi daya tarik pengunjung",
-      "content_text": "Villa Gaba di pesisir Desa Galala, Jailolo, menawarkan panorama laut dan pegunungan yang menjadi daya tarik pengunjung",
-      "date_published": "2026-12-05T04:25:42Z"
-    },
-    {
-      "id": "https://ternate.tribunnews.com/maluku-utara/108743/pemkab-halbar-siapkan-cctv-dan-pos-keamanan-untuk-cegah-konflik-berulang-di-bobanehena",
-      "url": "https://ternate.tribunnews.com/maluku-utara/108743/pemkab-halbar-siapkan-cctv-dan-pos-keamanan-untuk-cegah-konflik-berulang-di-bobanehena",
-      "title": "Pemkab Halbar Siapkan CCTV dan Pos Keamanan untuk Cegah Konflik Berulang di Bobanehena",
-      "summary": "Pemkab siap menindaklanjuti tuntutan warga Bobanehena pascakonflik dengan kelompok Pabos, di antaranya pemasangan CCTV dan penempatan pos keamanan",
-      "content_text": "Pemkab siap menindaklanjuti tuntutan warga Bobanehena pascakonflik dengan kelompok Pabos, di antaranya pemasangan CCTV dan penempatan pos keamanan",
-      "date_published": "2026-12-05T04:18:02Z"
-    },
-    {
-      "id": "https://ternate.tribunnews.com/maluku-utara/108742/kasus-pembakaran-mobil-dinas-polisi-saat-konflik-antarkampung-pabos-bobanehena-halbar-tetap-diproses",
-      "url": "https://ternate.tribunnews.com/maluku-utara/108742/kasus-pembakaran-mobil-dinas-polisi-saat-konflik-antarkampung-pabos-bobanehena-halbar-tetap-diproses",
-      "title": "Kasus Pembakaran Mobil Dinas Polisi saat Konflik Antarkampung Pabos-Bobanehena Halbar Tetap Diproses",
-      "summary": "Kapolres Halmahera Barat AKBP Muhammad Musni memastikan proses hukum kasus pembakaran dua kendaraan dinas Polres Halbar saat konflik",
-      "content_text": "Kapolres Halmahera Barat AKBP Muhammad Musni memastikan proses hukum kasus pembakaran dua kendaraan dinas Polres Halbar saat konflik",
-      "date_published": "2026-12-05T04:08:28Z"
-    },
-    {
-      "id": "https://ternate.tribunnews.com/maluku-utara/108741/tambatan-desa-gitang-rusak-parah-warga-harap-direhab-pemkab-halsel-pada-2027",
-      "url": "https://ternate.tribunnews.com/maluku-utara/108741/tambatan-desa-gitang-rusak-parah-warga-harap-direhab-pemkab-halsel-pada-2027",
-      "title": "Tambatan Desa Gitang Rusak Parah, Warga Harap Direhab Pemkab Halsel pada 2027",
-      "summary": "Tambatan perahu di Desa Gitang, Kecamatan Pulau Makian, Halmahera Selatan, mengalami kerusakan parah. Sebagian besar lantai kayu telah rapuh",
-      "content_text": "Tambatan perahu di Desa Gitang, Kecamatan Pulau Makian, Halmahera Selatan, mengalami kerusakan parah. Sebagian besar lantai kayu telah rapuh",
-      "date_published": "2026-12-05T03:54:43Z"
+      "id": "https://ternate.tribunnews.com/maluku-utara/108734/pln-perkuat-penerapan-k3l-di-maluku-dan-malut-komitmen-tingkatkan-kualitas-pelayanan-pelanggan",
+      "url": "https://ternate.tribunnews.com/maluku-utara/108734/pln-perkuat-penerapan-k3l-di-maluku-dan-malut-komitmen-tingkatkan-kualitas-pelayanan-pelanggan",
+      "title": "PLN Perkuat Penerapan K3L di Maluku dan Malut, Komitmen Tingkatkan Kualitas Pelayanan Pelanggan",
+      "summary": "PLN PLN Perkuat Penerapan K3L di Maluku dan Malut, Komitmen Tingkatkan Kualitas Pelayanan Pelanggan Maluku Utara4 jam lalu",
+      "content_text": "PLN PLN Perkuat Penerapan K3L di Maluku dan Malut, Komitmen Tingkatkan Kualitas Pelayanan Pelanggan Maluku Utara4 jam lalu",
+      "date_published": "2026-12-05T03:42:39Z",
+      "image": "https://asset.tribunnews.com/5PtL8U3862lqW5kc1QPS3riz_JU=/148x99/filters:quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/ternate/foto/bank/originals/pln-komitmen-2-4122026.jpg"
     },
     {
       "id": "https://ternate.tribunnews.com/maluku-utara/108740/rsud-chasan-boesoirie-ternate-tangani-tumor-otak-kompleks-dengan-operasi-lewat-rongga-hidung",
@@ -116,23 +153,16 @@
       "title": "RSUD Chasan Boesoirie Ternate Tangani Tumor Otak Kompleks dengan Operasi Lewat Rongga Hidung",
       "summary": "Kasus ini tergolong kompleks karena jaringan tumor telah melingkupi dua pembuluh darah utama yang memasok darah ke otak",
       "content_text": "Kasus ini tergolong kompleks karena jaringan tumor telah melingkupi dua pembuluh darah utama yang memasok darah ke otak",
-      "date_published": "2026-12-05T03:39:10Z"
+      "date_published": "2026-12-05T03:39:00Z"
     },
     {
-      "id": "https://ternate.tribunnews.com/lifestyle/108739/12-ramalan-keuangan-shio-besok-minggu-6-desember-2026-karier-bisnis-hoki-finansial",
-      "url": "https://ternate.tribunnews.com/lifestyle/108739/12-ramalan-keuangan-shio-besok-minggu-6-desember-2026-karier-bisnis-hoki-finansial",
-      "title": "12 Ramalan Keuangan Shio Besok Minggu 6 Desember 2026: Karier, Bisnis, Hoki Finansial",
-      "summary": "Berikut ini prediksi keuangan dan karier 12 Shio untuk hari Minggu 6 Desember 2026, simak Shio paling beruntung.",
-      "content_text": "Berikut ini prediksi keuangan dan karier 12 Shio untuk hari Minggu 6 Desember 2026, simak Shio paling beruntung.",
-      "date_published": "2026-12-05T03:30:27Z"
-    },
-    {
-      "id": "https://ternate.tribunnews.com/maluku-utara/108738/akademisi-unkhair-ternate-sebut-integritas-dan-rekam-jejak-jadi-syarat-wapres-pendamping-prabowo",
-      "url": "https://ternate.tribunnews.com/maluku-utara/108738/akademisi-unkhair-ternate-sebut-integritas-dan-rekam-jejak-jadi-syarat-wapres-pendamping-prabowo",
-      "title": "Akademisi Unkhair Ternate Sebut Integritas dan Rekam Jejak Jadi Syarat Wapres Pendamping Prabowo",
-      "summary": "Akademisi Unkhair Ternate Muammil Sunan, menilai calon wakil presiden pendamping Prabowo harus memiliki integritas, rekam jejak baik",
-      "content_text": "Akademisi Unkhair Ternate Muammil Sunan, menilai calon wakil presiden pendamping Prabowo harus memiliki integritas, rekam jejak baik",
-      "date_published": "2026-12-05T03:30:03Z"
+      "id": "https://ternate.tribunnews.com/lifestyle/108733/4-zodiak-paling-beruntung-sabtu-5-desember-2026-taurus-cancer-virgo-capricorn",
+      "url": "https://ternate.tribunnews.com/lifestyle/108733/4-zodiak-paling-beruntung-sabtu-5-desember-2026-taurus-cancer-virgo-capricorn",
+      "title": "4 Zodiak Paling Beruntung Sabtu 5 Desember 2026: Taurus, Cancer, Virgo, Capricorn",
+      "summary": "Ramalan Zodiak 4 Zodiak Paling Beruntung Sabtu 5 Desember 2026: Taurus, Cancer, Virgo, Capricorn Lifestyle4 jam lalu",
+      "content_text": "Ramalan Zodiak 4 Zodiak Paling Beruntung Sabtu 5 Desember 2026: Taurus, Cancer, Virgo, Capricorn Lifestyle4 jam lalu",
+      "date_published": "2026-12-05T03:25:20Z",
+      "image": "https://asset.tribunnews.com/vTcfvK0HfEp17F2DUgkKM9NZt_o=/148x99/filters:quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/ternate/foto/bank/originals/ilustrasi_ramalan-zodiak-kamis-29-januari-2026_2.jpg"
     },
     {
       "id": "https://ternate.tribunnews.com/lifestyle/108737/4-ramalan-shio-besok-minggu-6-desember-2026-monyet-ayam-anjing-babi",
@@ -140,7 +170,16 @@
       "title": "4 Ramalan Shio Besok Minggu 6 Desember 2026: Monyet, Ayam, Anjing, Babi",
       "summary": "Berikut ramalan besok, Minggu 6 Desember 2026 untuk Shio Monyet, Shio Ayam, Shio Anjing dan Shio Babi.",
       "content_text": "Berikut ramalan besok, Minggu 6 Desember 2026 untuk Shio Monyet, Shio Ayam, Shio Anjing dan Shio Babi.",
-      "date_published": "2026-12-05T03:01:21Z"
+      "date_published": "2026-12-05T03:01:00Z"
+    },
+    {
+      "id": "https://ternate.tribunnews.com/lifestyle/108731/4-shio-paling-beruntung-mulai-sabtu-5-desember-2026-hidup-baru-di-mulai",
+      "url": "https://ternate.tribunnews.com/lifestyle/108731/4-shio-paling-beruntung-mulai-sabtu-5-desember-2026-hidup-baru-di-mulai",
+      "title": "4 Shio Paling Beruntung Mulai Sabtu 5 Desember 2026, Hidup Baru di Mulai",
+      "summary": "Ramalan Shio 4 Shio Paling Beruntung Mulai Sabtu 5 Desember 2026, Hidup Baru di Mulai Lifestyle5 jam lalu",
+      "content_text": "Ramalan Shio 4 Shio Paling Beruntung Mulai Sabtu 5 Desember 2026, Hidup Baru di Mulai Lifestyle5 jam lalu",
+      "date_published": "2026-12-05T02:48:34Z",
+      "image": "https://asset.tribunnews.com/eFHEPZ-eSvUyJN6Z5f1lGb4jJLY=/148x99/filters:quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/ternate/foto/bank/originals/Ilustrasi-kebahagiaan-teman-zodiak-shio.jpg"
     },
     {
       "id": "https://ternate.tribunnews.com/lifestyle/108736/4-ramalan-shio-besok-minggu-6-desember-2026-naga-ular-kuda-kambing",
@@ -148,7 +187,16 @@
       "title": "4 Ramalan Shio Besok Minggu 6 Desember 2026: Naga, Ular, Kuda, Kambing",
       "summary": "Berikut ramalan besok, Minggu 6 Desember 2026 untuk Shio Naga, Shio Ular, Shio Kuda, dan Shio Kambing.",
       "content_text": "Berikut ramalan besok, Minggu 6 Desember 2026 untuk Shio Naga, Shio Ular, Shio Kuda, dan Shio Kambing.",
-      "date_published": "2026-12-05T02:29:41Z"
+      "date_published": "2026-12-05T02:29:00Z"
+    },
+    {
+      "id": "https://ternate.tribunnews.com/lifestyle/108729/ramalan-12-zodiak-hari-ini-sabtu-5-desember-2026-nasib-rezeki-dan-peluang",
+      "url": "https://ternate.tribunnews.com/lifestyle/108729/ramalan-12-zodiak-hari-ini-sabtu-5-desember-2026-nasib-rezeki-dan-peluang",
+      "title": "Ramalan 12 Zodiak Hari Ini Sabtu 5 Desember 2026: Nasib, Rezeki dan Peluang",
+      "summary": "Ramalan Zodiak Ramalan 12 Zodiak Hari Ini Sabtu 5 Desember 2026: Nasib, Rezeki dan Peluang Lifestyle5 jam lalu",
+      "content_text": "Ramalan Zodiak Ramalan 12 Zodiak Hari Ini Sabtu 5 Desember 2026: Nasib, Rezeki dan Peluang Lifestyle5 jam lalu",
+      "date_published": "2026-12-05T02:06:37Z",
+      "image": "https://asset.tribunnews.com/U6JZc4WHXohWTc4euVzIQlqqUH0=/148x99/filters:quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/ternate/foto/bank/originals/Jam-astronomi-yang-menunjukkan-konstelasi-zodiak-di-Kota-Tua-Praha-Ceko.jpg"
     },
     {
       "id": "https://ternate.tribunnews.com/lifestyle/108735/4-ramalan-shio-besok-minggu-6-desember-2026-tikus-kerbau-macan-kelinci",
@@ -156,15 +204,70 @@
       "title": "4 Ramalan Shio Besok Minggu 6 Desember 2026: Tikus, Kerbau, Macan, Kelinci",
       "summary": "Simak ramalan Shio besok, Minggu 6 Desember 2026 untuk Shio Tikus, Shio Kerbau, Shio Macan, dan Shio Kelinci.",
       "content_text": "Simak ramalan Shio besok, Minggu 6 Desember 2026 untuk Shio Tikus, Shio Kerbau, Shio Macan, dan Shio Kelinci.",
-      "date_published": "2026-12-05T02:02:53Z"
+      "date_published": "2026-12-05T02:02:00Z"
     },
     {
-      "id": "https://ternate.tribunnews.com/maluku-utara/108734/pln-perkuat-penerapan-k3l-di-maluku-dan-malut-komitmen-tingkatkan-kualitas-pelayanan-pelanggan",
-      "url": "https://ternate.tribunnews.com/maluku-utara/108734/pln-perkuat-penerapan-k3l-di-maluku-dan-malut-komitmen-tingkatkan-kualitas-pelayanan-pelanggan",
-      "title": "PLN Perkuat Penerapan K3L di Maluku dan Malut, Komitmen Tingkatkan Kualitas Pelayanan Pelanggan",
-      "summary": "Penerapan budaya keselamatan merupakan fondasi penting dalam mendukung keandalan operasional dan peningkatan kualitas pelayanan kepada masyarakat",
-      "content_text": "Penerapan budaya keselamatan merupakan fondasi penting dalam mendukung keandalan operasional dan peningkatan kualitas pelayanan kepada masyarakat",
-      "date_published": "2026-12-05T01:42:39Z"
+      "id": "https://ternate.tribunnews.com/techno/108728/terbaru-kode-redeem-mobile-legends-hari-ini-sabtu-5-desember-2026",
+      "url": "https://ternate.tribunnews.com/techno/108728/terbaru-kode-redeem-mobile-legends-hari-ini-sabtu-5-desember-2026",
+      "title": "Terbaru! Kode Redeem Mobile Legends Hari Ini Sabtu 5 Desember 2026",
+      "summary": "Kode Redeem Terbaru! Kode Redeem Mobile Legends Hari Ini Sabtu 5 Desember 2026 Techno 5 jam lalu",
+      "content_text": "Kode Redeem Terbaru! Kode Redeem Mobile Legends Hari Ini Sabtu 5 Desember 2026 Techno 5 jam lalu",
+      "date_published": "2026-12-05T01:53:15Z",
+      "image": "https://asset.tribunnews.com/pzpHo_7qiLL1Q2J5m7SqM71GSyE=/148x99/filters:quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/ternate/foto/bank/originals/Ilustrasi-gim-Mobile-Legends-Kamis-1222026.jpg"
+    },
+    {
+      "id": "https://ternate.tribunnews.com/lifestyle/108727/ramalan-12-shio-hari-ini-sabtu-5-desember-2026-cinta-karier-nomor-hoki",
+      "url": "https://ternate.tribunnews.com/lifestyle/108727/ramalan-12-shio-hari-ini-sabtu-5-desember-2026-cinta-karier-nomor-hoki",
+      "title": "Ramalan 12 Shio Hari Ini Sabtu 5 Desember 2026: Cinta, Karier, Nomor Hoki",
+      "summary": "Ramalan Shio Ramalan 12 Shio Hari Ini Sabtu 5 Desember 2026: Cinta, Karier, Nomor Hoki Lifestyle6 jam lalu",
+      "content_text": "Ramalan Shio Ramalan 12 Shio Hari Ini Sabtu 5 Desember 2026: Cinta, Karier, Nomor Hoki Lifestyle6 jam lalu",
+      "date_published": "2026-12-05T01:31:25Z",
+      "image": "https://asset.tribunnews.com/WnriDUd26g_LtZFh8I7EBdnTsBs=/148x99/filters:quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/ternate/foto/bank/originals/Ilustrasi-Ramalan-Shio-Macan-20102026.jpg"
+    },
+    {
+      "id": "https://ternate.tribunnews.com/techno/108726/kode-redeem-ff-terbaru-hari-ini-sabtu-5-desember-2026-gratis-item-eksklusif-free-fire",
+      "url": "https://ternate.tribunnews.com/techno/108726/kode-redeem-ff-terbaru-hari-ini-sabtu-5-desember-2026-gratis-item-eksklusif-free-fire",
+      "title": "Kode Redeem FF Terbaru Hari Ini Sabtu 5 Desember 2026, Gratis Item Eksklusif Free Fire",
+      "summary": "Kode Redeem Kode Redeem FF Terbaru Hari Ini Sabtu 5 Desember 2026, Gratis Item Eksklusif Free Fire Techno 7 jam lalu",
+      "content_text": "Kode Redeem Kode Redeem FF Terbaru Hari Ini Sabtu 5 Desember 2026, Gratis Item Eksklusif Free Fire Techno 7 jam lalu",
+      "date_published": "2026-12-05T00:42:44Z",
+      "image": "https://asset.tribunnews.com/9SiY8SpSbXI2zCOwvAuP0WkqTrA=/148x99/filters:quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/ternate/foto/bank/originals/KODE-REDEEM-Ilustrasi-tampilan-gim-Free-Fire-diunggah-Senin-892025.jpg"
+    },
+    {
+      "id": "https://ternate.tribunnews.com/maluku-utara/108725/dinas-pertanian-taliabu-salurkan-bibit-kelapa-untuk-59-kelompok-tani",
+      "url": "https://ternate.tribunnews.com/maluku-utara/108725/dinas-pertanian-taliabu-salurkan-bibit-kelapa-untuk-59-kelompok-tani",
+      "title": "Dinas Pertanian Taliabu Salurkan Bibit Kelapa untuk 50 Kelompok Tani",
+      "summary": "Pemkab Pulau Taliabu Dinas Pertanian Taliabu Salurkan Bibit Kelapa untuk 50 Kelompok Tani Maluku Utara15 jam lalu",
+      "content_text": "Pemkab Pulau Taliabu Dinas Pertanian Taliabu Salurkan Bibit Kelapa untuk 50 Kelompok Tani Maluku Utara15 jam lalu",
+      "date_published": "2026-12-04T15:54:20Z",
+      "image": "https://asset.tribunnews.com/Dw3u8wfUCvOQw86vQhSXBMi-Quw=/148x99/filters:quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/ternate/foto/bank/originals/Bantuan-bibit-kelapa-di-Pulau-Taliabu.jpg"
+    },
+    {
+      "id": "https://ternate.tribunnews.com/maluku-utara/108724/matangkan-hakordia-2026-di-ternate-pemprov-maluku-utara-rakor-bersama-kpk",
+      "url": "https://ternate.tribunnews.com/maluku-utara/108724/matangkan-hakordia-2026-di-ternate-pemprov-maluku-utara-rakor-bersama-kpk",
+      "title": "Matangkan Hakordia 2026 di Ternate, Pemprov Maluku Utara Rakor Bersama KPK",
+      "summary": "Pemprov Malut Matangkan Hakordia 2026 di Ternate, Pemprov Maluku Utara Rakor Bersama KPK Maluku Utara16 jam lalu",
+      "content_text": "Pemprov Malut Matangkan Hakordia 2026 di Ternate, Pemprov Maluku Utara Rakor Bersama KPK Maluku Utara16 jam lalu",
+      "date_published": "2026-12-04T15:36:53Z",
+      "image": "https://asset.tribunnews.com/wSspR-7W1Ki9ystytZtZcdQWIhA=/148x99/filters:quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/ternate/foto/bank/originals/Pemprov-Malut-Rakor-Finalisasi-bersama-KPK-Jumat-4122026.jpg"
+    },
+    {
+      "id": "https://ternate.tribunnews.com/maluku-utara/108722/cakades-taliabu-ditetapkan-hari-ini-begini-mekanisme-jika-muncul-protes",
+      "url": "https://ternate.tribunnews.com/maluku-utara/108722/cakades-taliabu-ditetapkan-hari-ini-begini-mekanisme-jika-muncul-protes",
+      "title": "Cakades Taliabu Ditetapkan Hari Ini, Begini Mekanisme Jika Muncul Protes",
+      "summary": "Pilkades di Taliabu Cakades Taliabu Ditetapkan Hari Ini, Begini Mekanisme Jika Muncul Protes Maluku Utara16 jam lalu",
+      "content_text": "Pilkades di Taliabu Cakades Taliabu Ditetapkan Hari Ini, Begini Mekanisme Jika Muncul Protes Maluku Utara16 jam lalu",
+      "date_published": "2026-12-04T15:04:36Z",
+      "image": "https://asset.tribunnews.com/bxXDqOJ6_Hcq_2H4cgRKLKuhf60=/148x99/filters:quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/ternate/foto/bank/originals/ilustrasi-pilkades-24112026.jpg"
+    },
+    {
+      "id": "https://ternate.tribunnews.com/maluku-utara/108721/akademisi-soroti-sikap-ketua-fraksi-gerindra-dprd-halmahera-selatan-eliya-bachmid-terhadap-wartawan",
+      "url": "https://ternate.tribunnews.com/maluku-utara/108721/akademisi-soroti-sikap-ketua-fraksi-gerindra-dprd-halmahera-selatan-eliya-bachmid-terhadap-wartawan",
+      "title": "Akademisi Soroti Sikap Ketua Fraksi Gerindra DPRD Halmahera Selatan Eliya Bachmid Terhadap Wartawan",
+      "summary": "Unjuk Rasa Wartawan Halsel Akademisi Soroti Sikap Ketua Fraksi Gerindra DPRD Halmahera Selatan Eliya Bachmid Terhadap Wartawan Maluku Utara16 jam lalu",
+      "content_text": "Unjuk Rasa Wartawan Halsel Akademisi Soroti Sikap Ketua Fraksi Gerindra DPRD Halmahera Selatan Eliya Bachmid Terhadap Wartawan Maluku Utara16 jam lalu",
+      "date_published": "2026-12-04T14:59:13Z",
+      "image": "https://asset.tribunnews.com/hCG_Myg-f_bQX5mouSCyMf4vILs=/148x99/filters:quality(30):format(webp):focal(0.5x0.5:0.5x0.5)/ternate/foto/bank/originals/Akademisi-ISDIK-Kie-Raha-Maluku-Utara-Sahril-R-Torano.jpg"
     }
   ]
 }
