@@ -257,6 +257,14 @@
       "language": "id",
       "enabled": true,
       "mode": "auto"
+    },
+    {
+      "slug": "mimbar-kieraha",
+      "name": "Mimbar Kieraha",
+      "url": "mimbarkieraha.com",
+      "language": "id",
+      "enabled": true,
+      "mode": "auto"
     }
   ]
 }
