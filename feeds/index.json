@@ -1,7 +1,7 @@
 {
   "site": "https://sietekmalut.github.io",
-  "generated": "2026-12-05T05:49:36Z",
-  "count": 33,
+  "generated": "2026-12-05T05:50:33Z",
+  "count": 34,
   "feeds": [
     {
       "slug": "cnn-indonesia",
@@ -593,6 +593,24 @@
       "items": 25,
       "latest": "2026-12-04T07:14:10Z",
       "updated": "2026-12-05T05:49:50Z",
+      "status": "ok",
+      "error": "",
+      "stale": false
+    },
+    {
+      "slug": "tribunternate-com",
+      "name": "Tribunternate.com",
+      "title": "Tribunternate.com",
+      "description": "Berita Terkini dari Tribunternate.com",
+      "source_url": "https://ternate.tribunnews.com/",
+      "site_url": "https://ternate.tribunnews.com",
+      "xml_url": "https://sietekmalut.github.io/feeds/tribunternate-com.xml",
+      "json_url": "https://sietekmalut.github.io/feeds/tribunternate-com.json",
+      "mode": "discovered-feed",
+      "language": "id",
+      "items": 20,
+      "latest": "2026-12-05T05:34:59Z",
+      "updated": "2026-12-05T05:50:33Z",
       "status": "ok",
       "error": "",
       "stale": false

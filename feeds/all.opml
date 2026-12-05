@@ -37,5 +37,6 @@
     <outline type="rss" text="Radar Malut" title="Radar Malut" xmlUrl="https://sietekmalut.github.io/feeds/radar-malut.xml" htmlUrl="https://www.radarmalut.com"/>
     <outline type="rss" text="FajarMalut.com" title="FajarMalut.com" xmlUrl="https://sietekmalut.github.io/feeds/fajarmalut-com.xml" htmlUrl="https://fajarmalut.com"/>
     <outline type="rss" text="Mimbar Kieraha" title="Mimbar Kieraha" xmlUrl="https://sietekmalut.github.io/feeds/mimbar-kieraha.xml" htmlUrl="https://www.mimbarkieraha.com"/>
+    <outline type="rss" text="Tribunternate.com" title="Tribunternate.com" xmlUrl="https://sietekmalut.github.io/feeds/tribunternate-com.xml" htmlUrl="https://ternate.tribunnews.com"/>
   </body>
 </opml>

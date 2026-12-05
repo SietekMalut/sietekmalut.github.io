@@ -265,6 +265,14 @@
       "language": "id",
       "enabled": true,
       "mode": "auto"
+    },
+    {
+      "slug": "tribunternate-com",
+      "name": "Tribunternate.com",
+      "url": "https://ternate.tribunnews.com/",
+      "language": "id",
+      "enabled": true,
+      "mode": "auto"
     }
   ]
 }
