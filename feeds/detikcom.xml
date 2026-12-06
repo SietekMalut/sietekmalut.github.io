@@ -1,252 +1,227 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
-    <title>detikcom</title>
-    <link>https://www.detik.com/</link>
+    <title>detikcom - Informasi Berita Terkini dan Terbaru Hari Ini</title>
+    <link>https://www.detik.com</link>
     <description>Indeks berita terkini dan terbaru hari ini dari peristiwa, kecelakaan, kriminal, hukum, berita unik, Politik, dan liputan khusus di Indonesia dan Internasional</description>
     <language>id</language>
-    <lastBuildDate>Sat, 05 Dec 2026 06:03:13 +0000</lastBuildDate>
-    <generator>RSS Feed Desktop</generator>
-    <atom:link href="https://sietekmalut.github.io/feeds/detikcom.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sun, 06 Dec 2026 01:26:03 GMT</lastBuildDate>
+    <pubDate>Sun, 06 Dec 2026 01:19:03 GMT</pubDate>
+    <ttl>30</ttl>
+    <generator>SietekMalut RSS Feed Generator</generator>
+    <atom:link href="https://sietekmalut.github.io/feeds/detikcom.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Terpopuler</title>
-      <link>https://www.detik.com/terpopuler</link>
-      <guid isPermaLink="true">https://www.detik.com/terpopuler</guid>
-      <description>Terpopuler</description>
-      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
-      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_Most-3x.webp" type="image/jpeg" />
+      <title>10 Momen Absurd Orang Amerika Kurang Informasi, Bikin Garuk Kepala</title>
+      <link>https://inet.detik.com/fotoinet/d-8785188/10-momen-absurd-orang-amerika-kurang-informasi-bikin-garuk-kepala</link>
+      <guid isPermaLink="false">https://inet.detik.com/fotoinet/d-8785188/10-momen-absurd-orang-amerika-kurang-informasi-bikin-garuk-kepala</guid>
+      <pubDate>Sun, 06 Dec 2026 01:19:03 GMT</pubDate>
+      <description>10 Foto FotoINET 10 Momen Absurd Orang Amerika Kurang Informasi, Bikin Garuk Kepala 7 menit yang lalu</description>
     </item>
     <item>
-      <title>Live TV</title>
-      <link>https://20.detik.com/live</link>
-      <guid isPermaLink="true">https://20.detik.com/live</guid>
-      <description>Live TV</description>
-      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
-      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_livetv.webp" type="image/jpeg" />
+      <title>Momen Romantis Faby Marcelia Pacaran di Bromo Sama Kevin Pua</title>
+      <link>https://hot.detik.com/celeb/d-8785157/momen-romantis-faby-marcelia-pacaran-di-bromo-sama-kevin-pua</link>
+      <guid isPermaLink="false">https://hot.detik.com/celeb/d-8785157/momen-romantis-faby-marcelia-pacaran-di-bromo-sama-kevin-pua</guid>
+      <pubDate>Sun, 06 Dec 2026 01:10:03 GMT</pubDate>
+      <description>4 Foto Hot Photo Momen Romantis Faby Marcelia Pacaran di Bromo Sama Kevin Pua 16 menit yang lalu</description>
     </item>
     <item>
-      <title>Kirim Tulisan</title>
-      <link>https://news.detik.com/kolom/kirim</link>
-      <guid isPermaLink="true">https://news.detik.com/kolom/kirim</guid>
-      <description>Kirim Tulisan</description>
-      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
-      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_kirim_tulisan-3x.webp" type="image/jpeg" />
+      <title>48 Hotel Archipelago Lokasinya Strategis, Dekat dengan Bandara</title>
+      <link>https://travel.detik.com/domestic-destination/d-8785054/48-hotel-archipelago-lokasinya-strategis-dekat-dengan-bandara</link>
+      <guid isPermaLink="false">https://travel.detik.com/domestic-destination/d-8785054/48-hotel-archipelago-lokasinya-strategis-dekat-dengan-bandara</guid>
+      <pubDate>Sun, 06 Dec 2026 01:10:03 GMT</pubDate>
+      <description>16 menit yang lalu</description>
     </item>
     <item>
-      <title>detikNews</title>
-      <link>https://news.detik.com/</link>
-      <guid isPermaLink="true">https://news.detik.com/</guid>
-      <description>detikNews</description>
-      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
-      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_detik-3x.webp" type="image/jpeg" />
+      <title>Sering 'Skip' Sarapan Buat Turunkan BB? Dokter Gizi Ungkap Dampaknya</title>
+      <link>https://health.detik.com/diet/d-8783763/sering-skip-sarapan-buat-turunkan-bb-dokter-gizi-ungkap-dampaknya</link>
+      <guid isPermaLink="false">https://health.detik.com/diet/d-8783763/sering-skip-sarapan-buat-turunkan-bb-dokter-gizi-ungkap-dampaknya</guid>
+      <pubDate>Sun, 06 Dec 2026 01:08:03 GMT</pubDate>
+      <description>18 menit yang lalu</description>
     </item>
     <item>
-      <title>detikFinance</title>
-      <link>https://finance.detik.com/</link>
-      <guid isPermaLink="true">https://finance.detik.com/</guid>
-      <description>detikFinance</description>
-      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
-      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_finance-3x.webp" type="image/jpeg" />
+      <title>Skutik Petualang RW155 Bakal Dijual di Indonesia? Ini Kata Yamaha</title>
+      <link>https://oto.detik.com/motor/d-8785156/skutik-petualang-rw155-bakal-dijual-di-indonesia-ini-kata-yamaha</link>
+      <guid isPermaLink="false">https://oto.detik.com/motor/d-8785156/skutik-petualang-rw155-bakal-dijual-di-indonesia-ini-kata-yamaha</guid>
+      <pubDate>Sun, 06 Dec 2026 01:03:03 GMT</pubDate>
+      <description>23 menit yang lalu</description>
     </item>
     <item>
-      <title>detikInet</title>
-      <link>https://inet.detik.com/</link>
-      <guid isPermaLink="true">https://inet.detik.com/</guid>
-      <description>detikInet</description>
-      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
-      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_inet-3x.webp" type="image/jpeg" />
+      <title>Senja di Pegunungan Himalaya Tampak Berkilau Emas, Kok Bisa?</title>
+      <link>https://www.detik.com/edu/detikpedia/d-8784966/senja-di-pegunungan-himalaya-tampak-berkilau-emas-kok-bisa</link>
+      <guid isPermaLink="false">https://www.detik.com/edu/detikpedia/d-8784966/senja-di-pegunungan-himalaya-tampak-berkilau-emas-kok-bisa</guid>
+      <pubDate>Sun, 06 Dec 2026 01:03:03 GMT</pubDate>
+      <description>23 menit yang lalu</description>
     </item>
     <item>
-      <title>detikHot</title>
-      <link>https://hot.detik.com/</link>
-      <guid isPermaLink="true">https://hot.detik.com/</guid>
-      <description>detikHot</description>
-      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
-      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_hot-3x.webp" type="image/jpeg" />
+      <title>Rian Banjir Air Mata, Area Konser D'MASIV Ciledug Banget</title>
+      <link>https://www.detik.com/pop/music/d-8785174/rian-banjir-air-mata-area-konser-dmasiv-ciledug-banget</link>
+      <guid isPermaLink="false">https://www.detik.com/pop/music/d-8785174/rian-banjir-air-mata-area-konser-dmasiv-ciledug-banget</guid>
+      <pubDate>Sun, 06 Dec 2026 01:03:03 GMT</pubDate>
+      <description>23 menit yang lalu</description>
     </item>
     <item>
-      <title>detikSport</title>
-      <link>https://sport.detik.com/</link>
-      <guid isPermaLink="true">https://sport.detik.com/</guid>
-      <description>detikSport</description>
-      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
-      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_sport-3x.webp" type="image/jpeg" />
+      <title>Kursi di Parlemen Samai Partai Netanyahu, Eisenkot Makin Dekat Jadi PM Israel</title>
+      <link>https://news.detik.com/internasional/d-8785185/kursi-di-parlemen-samai-partai-netanyahu-eisenkot-makin-dekat-jadi-pm-israel</link>
+      <guid isPermaLink="false">https://news.detik.com/internasional/d-8785185/kursi-di-parlemen-samai-partai-netanyahu-eisenkot-makin-dekat-jadi-pm-israel</guid>
+      <pubDate>Sun, 06 Dec 2026 01:02:03 GMT</pubDate>
+      <description>detikNews | 24 menit yang lalu</description>
+      <enclosure url="https://awsimages.detik.net.id/community/media/visual/2026/11/23/eisenkot-sebut-kekerasan-pemukim-di-tepi-barat-terorisme-yahudi-1795427789045_169.jpeg?w=700&amp;q=90" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>Sepakbola</title>
-      <link>https://sport.detik.com/sepakbola</link>
-      <guid isPermaLink="true">https://sport.detik.com/sepakbola</guid>
-      <description>Sepakbola</description>
-      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
-      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_sepakbola-3x.webp" type="image/jpeg" />
+      <title>Couple of the Year! Song Hye Kyo &amp; Gong Yoo Tampil Serasi Bintangi Tantara</title>
+      <link>https://wolipop.detik.com/foto-entertainment/d-8784989/couple-of-the-year-song-hye-kyo-gong-yoo-tampil-serasi-bintangi-tantara</link>
+      <guid isPermaLink="false">https://wolipop.detik.com/foto-entertainment/d-8784989/couple-of-the-year-song-hye-kyo-gong-yoo-tampil-serasi-bintangi-tantara</guid>
+      <pubDate>Sun, 06 Dec 2026 01:02:03 GMT</pubDate>
+      <description>8 Foto Couple of the Year! Song Hye Kyo &amp; Gong Yoo Tampil Serasi Bintangi Tantara 24 menit yang lalu</description>
     </item>
     <item>
-      <title>detikOto</title>
-      <link>https://oto.detik.com/</link>
-      <guid isPermaLink="true">https://oto.detik.com/</guid>
-      <description>detikOto</description>
-      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
-      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_oto-3x.webp" type="image/jpeg" />
+      <title>Bukan Cuma Kopi! Jacoweek 2026 Meriah dengan Deretan Dessert Kekinian</title>
+      <link>https://food.detik.com/foto-kuliner/d-8785085/bukan-cuma-kopi-jacoweek-2026-meriah-dengan-deretan-dessert-kekinian</link>
+      <guid isPermaLink="false">https://food.detik.com/foto-kuliner/d-8785085/bukan-cuma-kopi-jacoweek-2026-meriah-dengan-deretan-dessert-kekinian</guid>
+      <pubDate>Sun, 06 Dec 2026 01:02:03 GMT</pubDate>
+      <description>10 Foto Galeri Foto Bukan Cuma Kopi! Jacoweek 2026 Meriah dengan Deretan Dessert Kekinian 24 menit yang lalu</description>
     </item>
     <item>
-      <title>detikTravel</title>
-      <link>https://travel.detik.com/</link>
-      <guid isPermaLink="true">https://travel.detik.com/</guid>
-      <description>detikTravel</description>
-      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
-      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_travel-3x.webp" type="image/jpeg" />
+      <title>Infografis Hikmah</title>
+      <link>https://www.detik.com/hikmah/infografis/d-8784117/arti-mimpi-bertemu-orang-meninggal-menurut-islam</link>
+      <guid isPermaLink="false">https://www.detik.com/hikmah/infografis/d-8784117/arti-mimpi-bertemu-orang-meninggal-menurut-islam</guid>
+      <pubDate>Sun, 06 Dec 2026 01:02:03 GMT</pubDate>
+      <description>Arti Mimpi Bertemu Orang Meninggal Menurut Islam 24 menit yang lalu</description>
     </item>
     <item>
-      <title>detikFood</title>
-      <link>https://food.detik.com/</link>
-      <guid isPermaLink="true">https://food.detik.com/</guid>
-      <description>detikFood</description>
-      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
-      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_food-3x.webp" type="image/jpeg" />
+      <title>Ada Diskon Gede Kulkas Side by Side Polytron di Transmart Full Day Sale</title>
+      <link>https://inet.detik.com/consumer/d-8785016/ada-diskon-gede-kulkas-side-by-side-polytron-di-transmart-full-day-sale</link>
+      <guid isPermaLink="false">https://inet.detik.com/consumer/d-8785016/ada-diskon-gede-kulkas-side-by-side-polytron-di-transmart-full-day-sale</guid>
+      <pubDate>Sun, 06 Dec 2026 01:02:03 GMT</pubDate>
+      <description>24 menit yang lalu</description>
     </item>
     <item>
-      <title>detikHealth</title>
-      <link>https://health.detik.com/</link>
-      <guid isPermaLink="true">https://health.detik.com/</guid>
-      <description>detikHealth</description>
-      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
-      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_health-3x.webp" type="image/jpeg" />
+      <title>The Reds Kalah Gara-gara Lelah?</title>
+      <link>https://sport.detik.com/sepakbola/liga-inggris/d-8785130/the-reds-kalah-gara-gara-lelah</link>
+      <guid isPermaLink="false">https://sport.detik.com/sepakbola/liga-inggris/d-8785130/the-reds-kalah-gara-gara-lelah</guid>
+      <pubDate>Sun, 06 Dec 2026 01:01:03 GMT</pubDate>
+      <description>25 menit yang lalu</description>
     </item>
     <item>
-      <title>Wolipop</title>
-      <link>https://wolipop.detik.com/</link>
-      <guid isPermaLink="true">https://wolipop.detik.com/</guid>
-      <description>Wolipop</description>
-      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
-      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_wolipop-3x.webp" type="image/jpeg" />
+      <title>Terungkap Penyebab Dolar AS Terus Gencet Rupiah</title>
+      <link>https://finance.detik.com/bursa-dan-valas/d-8785055/terungkap-penyebab-dolar-as-terus-gencet-rupiah</link>
+      <guid isPermaLink="false">https://finance.detik.com/bursa-dan-valas/d-8785055/terungkap-penyebab-dolar-as-terus-gencet-rupiah</guid>
+      <pubDate>Sun, 06 Dec 2026 01:01:03 GMT</pubDate>
+      <description>25 menit yang lalu</description>
     </item>
     <item>
-      <title>DetikX</title>
-      <link>https://news.detik.com/x</link>
-      <guid isPermaLink="true">https://news.detik.com/x</guid>
-      <description>DetikX</description>
-      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
-      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_X-3x.webp" type="image/jpeg" />
+      <title>Video Hansi Flick: Tidak Mudah Bermain Tanpa Lamine Yamal</title>
+      <link>https://20.detik.com/detikupdate/20261206-261206002/video-hansi-flick-tidak-mudah-bermain-tanpa-lamine-yamal</link>
+      <guid isPermaLink="false">https://20.detik.com/detikupdate/20261206-261206002/video-hansi-flick-tidak-mudah-bermain-tanpa-lamine-yamal</guid>
+      <pubDate>Sun, 06 Dec 2026 00:45:03 GMT</pubDate>
+      <description>41 menit yang lalu</description>
     </item>
     <item>
-      <title>20Detik</title>
-      <link>https://20.detik.com/</link>
-      <guid isPermaLink="true">https://20.detik.com/</guid>
-      <description>20Detik</description>
-      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
-      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_20D-3x.webp" type="image/jpeg" />
+      <title>Pramono dan Ketua KPK Buka Jakin Run 2026, Titip Pelari Jaga Integritas</title>
+      <link>https://news.detik.com/berita/d-8785171/pramono-dan-ketua-kpk-buka-jakin-run-2026-titip-pelari-jaga-integritas</link>
+      <guid isPermaLink="false">https://news.detik.com/berita/d-8785171/pramono-dan-ketua-kpk-buka-jakin-run-2026-titip-pelari-jaga-integritas</guid>
+      <pubDate>Sun, 06 Dec 2026 00:44:03 GMT</pubDate>
+      <description>42 menit yang lalu</description>
     </item>
     <item>
-      <title>detikFoto</title>
-      <link>https://foto.detik.com/</link>
-      <guid isPermaLink="true">https://foto.detik.com/</guid>
-      <description>detikFoto</description>
-      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
-      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_foto.webp" type="image/jpeg" />
+      <title>Presiden LaLiga: Real Madrid tuh Maunya Dicap Korban Wasit</title>
+      <link>https://sport.detik.com/sepakbola/liga-spanyol/d-8784739/presiden-laliga-real-madrid-tuh-maunya-dicap-korban-wasit</link>
+      <guid isPermaLink="false">https://sport.detik.com/sepakbola/liga-spanyol/d-8784739/presiden-laliga-real-madrid-tuh-maunya-dicap-korban-wasit</guid>
+      <pubDate>Sun, 06 Dec 2026 00:42:03 GMT</pubDate>
+      <description>44 menit yang lalu</description>
     </item>
     <item>
-      <title>detikEdu</title>
-      <link>https://www.detik.com/edu</link>
-      <guid isPermaLink="true">https://www.detik.com/edu</guid>
-      <description>detikEdu</description>
-      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
-      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_edu-3x.webp" type="image/jpeg" />
+      <title>Aksi Bikin Onar WNA 'Spider-Man' di Jalan dan Mal Berujung Deportasi</title>
+      <link>https://news.detik.com/berita/d-8785162/aksi-bikin-onar-wna-spider-man-di-jalan-dan-mal-berujung-deportasi</link>
+      <guid isPermaLink="false">https://news.detik.com/berita/d-8785162/aksi-bikin-onar-wna-spider-man-di-jalan-dan-mal-berujung-deportasi</guid>
+      <pubDate>Sun, 06 Dec 2026 00:35:03 GMT</pubDate>
+      <description>#3 Aksi Bikin Onar WNA 'Spider-Man' di Jalan dan Mal Berujung Deportasi detikNews | 51 menit yang lalu</description>
     </item>
     <item>
-      <title>detikHikmah</title>
-      <link>https://www.detik.com/hikmah</link>
-      <guid isPermaLink="true">https://www.detik.com/hikmah</guid>
-      <description>detikHikmah</description>
-      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
-      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_Hikmah.webp" type="image/jpeg" />
+      <title>Smart TV 50 Inch di Transmart Full Day Sale Diskon sampai 70%</title>
+      <link>https://inet.detik.com/consumer/d-8785010/smart-tv-50-inch-di-transmart-full-day-sale-diskon-sampai-70</link>
+      <guid isPermaLink="false">https://inet.detik.com/consumer/d-8785010/smart-tv-50-inch-di-transmart-full-day-sale-diskon-sampai-70</guid>
+      <pubDate>Sun, 06 Dec 2026 00:32:03 GMT</pubDate>
+      <description>54 menit yang lalu</description>
     </item>
     <item>
-      <title>detikProperti</title>
-      <link>https://www.detik.com/properti</link>
-      <guid isPermaLink="true">https://www.detik.com/properti</guid>
-      <description>detikProperti</description>
-      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
-      <enclosure url="https://awscdn.detik.net.id/framebarasset/icproperti.webp" type="image/jpeg" />
+      <title>Video Terpopuler Sepekan: Kerusuhan Papua hingga Jokowi Bantah Terlibat Makar</title>
+      <link>https://20.detik.com/detikupdate/20261205-261205028/video-terpopuler-sepekan-kerusuhan-papua-hingga-jokowi-bantah-terlibat-makar</link>
+      <guid isPermaLink="false">https://20.detik.com/detikupdate/20261205-261205028/video-terpopuler-sepekan-kerusuhan-papua-hingga-jokowi-bantah-terlibat-makar</guid>
+      <pubDate>Sun, 06 Dec 2026 00:26:03 GMT</pubDate>
+      <description>02:17 Video Terpopuler Sepekan: Kerusuhan Papua hingga Jokowi Bantah Terlibat Makar 1 jam yang lalu</description>
+      <enclosure url="https://cdnv.detik.com/videoservice/AdminTV/2026/12/05/058c2288467f4e30999d0a8855f77db6-20261205161823-0s.jpg?w=250&amp;q=90" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>detikPop</title>
-      <link>https://www.detik.com/pop</link>
-      <guid isPermaLink="true">https://www.detik.com/pop</guid>
-      <description>detikPop</description>
-      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
-      <enclosure url="https://awscdn.detik.net.id/framebarasset/iconpop.webp" type="image/jpeg" />
+      <title>Video Top 5: Mark GOT7 Menikah hingga CEO NVIDIA Tegaskan Tak Cinta Alice Huang</title>
+      <link>https://20.detik.com/detikupdate/20261204-261204069/video-top-5-mark-got7-menikah-hingga-ceo-nvidia-tegaskan-tak-cinta-alice-huang</link>
+      <guid isPermaLink="false">https://20.detik.com/detikupdate/20261204-261204069/video-top-5-mark-got7-menikah-hingga-ceo-nvidia-tegaskan-tak-cinta-alice-huang</guid>
+      <pubDate>Sun, 06 Dec 2026 00:26:03 GMT</pubDate>
+      <description>02:34 Video Top 5: Mark GOT7 Menikah hingga CEO NVIDIA Tegaskan Tak Cinta Alice Huang 1 jam yang lalu</description>
+      <enclosure url="https://cdnv.detik.com/videoservice/AdminTV/2026/12/04/1a0d544d84b8483a85965af8c2fa2934-20261204215720-0s.jpg?w=250&amp;q=90" type="image/jpeg" length="0"/>
     </item>
     <item>
-      <title>detikJateng</title>
-      <link>https://www.detik.com/jateng</link>
-      <guid isPermaLink="true">https://www.detik.com/jateng</guid>
-      <description>detikJateng</description>
-      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
-      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_jateng-3x.webp" type="image/jpeg" />
+      <title>Minibus 'Nangkring' di Tengah Jalan Usai Tabrak Separator di Tebet</title>
+      <link>https://news.detik.com/berita/d-8785152/minibus-nangkring-di-tengah-jalan-usai-tabrak-separator-di-tebet</link>
+      <guid isPermaLink="false">https://news.detik.com/berita/d-8785152/minibus-nangkring-di-tengah-jalan-usai-tabrak-separator-di-tebet</guid>
+      <pubDate>Sun, 06 Dec 2026 00:26:03 GMT</pubDate>
+      <description>1 jam yang lalu</description>
     </item>
     <item>
-      <title>detikJatim</title>
-      <link>https://www.detik.com/jatim</link>
-      <guid isPermaLink="true">https://www.detik.com/jatim</guid>
-      <description>detikJatim</description>
-      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
-      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_jatim-3x.webp" type="image/jpeg" />
+      <title>Stasiun Klender Baru Diusulkan Berganti Nama Jadi Stasiun Pondok Kopi</title>
+      <link>https://news.detik.com/berita/d-8785146/stasiun-klender-baru-diusulkan-berganti-nama-jadi-stasiun-pondok-kopi</link>
+      <guid isPermaLink="false">https://news.detik.com/berita/d-8785146/stasiun-klender-baru-diusulkan-berganti-nama-jadi-stasiun-pondok-kopi</guid>
+      <pubDate>Sun, 06 Dec 2026 00:26:03 GMT</pubDate>
+      <description>1 jam yang lalu</description>
     </item>
     <item>
-      <title>detikJabar</title>
-      <link>https://www.detik.com/jabar</link>
-      <guid isPermaLink="true">https://www.detik.com/jabar</guid>
-      <description>detikJabar</description>
-      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
-      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_jabar-3x.webp" type="image/jpeg" />
+      <title>Ini Kata Konsumen Indonesia Usai Pakai Motor OMOWAY OMO-X</title>
+      <link>https://oto.detik.com/motor-listrik/d-8785155/ini-kata-konsumen-indonesia-usai-pakai-motor-omoway-omo-x</link>
+      <guid isPermaLink="false">https://oto.detik.com/motor-listrik/d-8785155/ini-kata-konsumen-indonesia-usai-pakai-motor-omoway-omo-x</guid>
+      <pubDate>Sun, 06 Dec 2026 00:26:03 GMT</pubDate>
+      <description>1 jam yang lalu</description>
     </item>
     <item>
-      <title>detikSulsel</title>
-      <link>https://www.detik.com/sulsel</link>
-      <guid isPermaLink="true">https://www.detik.com/sulsel</guid>
-      <description>detikSulsel</description>
-      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
-      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_sulsel-2x.webp" type="image/jpeg" />
+      <title>Kartu Merah Jadi Petaka! Liverpool Tumbang di Kandang Chelsea</title>
+      <link>https://sport.detik.com/sepakbola/foto-sepakbola/d-8785109/kartu-merah-jadi-petaka-liverpool-tumbang-di-kandang-chelsea</link>
+      <guid isPermaLink="false">https://sport.detik.com/sepakbola/foto-sepakbola/d-8785109/kartu-merah-jadi-petaka-liverpool-tumbang-di-kandang-chelsea</guid>
+      <pubDate>Sun, 06 Dec 2026 00:26:03 GMT</pubDate>
+      <description>8 Foto Foto Sepakbola Kartu Merah Jadi Petaka! Liverpool Tumbang di Kandang Chelsea 1 jam yang lalu</description>
     </item>
     <item>
-      <title>detikSumut</title>
-      <link>https://www.detik.com/sumut</link>
-      <guid isPermaLink="true">https://www.detik.com/sumut</guid>
-      <description>detikSumut</description>
-      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
-      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_sumut-3x.webp" type="image/jpeg" />
+      <title>Kim Soo Hyun Menang di Asia Artist Awards 2026 , Skandalnya Kembali Disorot</title>
+      <link>https://wolipop.detik.com/entertainment-news/d-8785153/kim-soo-hyun-menang-di-asia-artist-awards-2026-skandalnya-kembali-disorot</link>
+      <guid isPermaLink="false">https://wolipop.detik.com/entertainment-news/d-8785153/kim-soo-hyun-menang-di-asia-artist-awards-2026-skandalnya-kembali-disorot</guid>
+      <pubDate>Sun, 06 Dec 2026 00:26:03 GMT</pubDate>
+      <description>1 jam yang lalu</description>
     </item>
     <item>
-      <title>detikBali</title>
-      <link>https://www.detik.com/bali</link>
-      <guid isPermaLink="true">https://www.detik.com/bali</guid>
-      <description>detikBali</description>
-      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
-      <enclosure url="https://awscdn.detik.net.id/framebarasset/icondetikbali.webp" type="image/jpeg" />
+      <title>Kalajengking Baru Ditemukan di Tempat Terkering di Bumi</title>
+      <link>https://inet.detik.com/science/d-8785147/kalajengking-baru-ditemukan-di-tempat-terkering-di-bumi</link>
+      <guid isPermaLink="false">https://inet.detik.com/science/d-8785147/kalajengking-baru-ditemukan-di-tempat-terkering-di-bumi</guid>
+      <pubDate>Sun, 06 Dec 2026 00:26:03 GMT</pubDate>
+      <description>1 jam yang lalu</description>
     </item>
     <item>
-      <title>detikSumbagsel</title>
-      <link>https://www.detik.com/sumbagsel</link>
-      <guid isPermaLink="true">https://www.detik.com/sumbagsel</guid>
-      <description>detikSumbagsel</description>
-      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
-      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_sumbagsel-3x.webp" type="image/jpeg" />
+      <title>Noda Membandel di Sofa Auto Hilang Cukup Pakai 2 Bahan Ini</title>
+      <link>https://www.detik.com/properti/tips-dan-panduan/d-8785082/noda-membandel-di-sofa-auto-hilang-cukup-pakai-2-bahan-ini</link>
+      <guid isPermaLink="false">https://www.detik.com/properti/tips-dan-panduan/d-8785082/noda-membandel-di-sofa-auto-hilang-cukup-pakai-2-bahan-ini</guid>
+      <pubDate>Sun, 06 Dec 2026 00:26:03 GMT</pubDate>
+      <description>1 jam yang lalu</description>
     </item>
     <item>
-      <title>detikJogja</title>
-      <link>https://www.detik.com/jogja</link>
-      <guid isPermaLink="true">https://www.detik.com/jogja</guid>
-      <description>detikJogja</description>
-      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
-      <enclosure url="https://awscdn.detik.net.id/framebarasset/ic_jogja.webp" type="image/jpeg" />
+      <title>Tasya Farasya Tak Lagi Persoalkan Uang, Hanya Ingin Keadilan</title>
+      <link>https://hot.detik.com/celeb/d-8784960/tasya-farasya-tak-lagi-persoalkan-uang-hanya-ingin-keadilan</link>
+      <guid isPermaLink="false">https://hot.detik.com/celeb/d-8784960/tasya-farasya-tak-lagi-persoalkan-uang-hanya-ingin-keadilan</guid>
+      <pubDate>Sun, 06 Dec 2026 00:26:03 GMT</pubDate>
+      <description>1 jam yang lalu</description>
     </item>
     <item>
-      <title>detikKalimantan</title>
-      <link>https://www.detik.com/kalimantan</link>
-      <guid isPermaLink="true">https://www.detik.com/kalimantan</guid>
-      <description>detikKalimantan</description>
-      <pubDate>Sat, 05 Dec 2026 06:03:13 +0000</pubDate>
-      <enclosure url="https://awscdn.detik.net.id/framebarasset/icon-detikkalimantan-69x69.png" type="image/jpeg" />
+      <title>Tarif Parkir Tak Wajar di Museum Geologi Bandung Viral, Digetok Rp 75 Ribu</title>
+      <link>https://travel.detik.com/travel-news/d-8785047/tarif-parkir-tak-wajar-di-museum-geologi-bandung-viral-digetok-rp-75-ribu</link>
+      <guid isPermaLink="false">https://travel.detik.com/travel-news/d-8785047/tarif-parkir-tak-wajar-di-museum-geologi-bandung-viral-digetok-rp-75-ribu</guid>
+      <pubDate>Sun, 06 Dec 2026 00:26:03 GMT</pubDate>
+      <description>1 jam yang lalu</description>
     </item>
   </channel>
 </rss>
