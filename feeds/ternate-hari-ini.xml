@@ -5,11 +5,27 @@
     <link>https://www.ternatehariini.com</link>
     <description>Feed RSS otomatis untuk Ternate Hari ini.</description>
     <language>id</language>
-    <lastBuildDate>Sat, 05 Dec 2026 11:53:08 GMT</lastBuildDate>
-    <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+    <lastBuildDate>Sun, 06 Dec 2026 09:11:47 GMT</lastBuildDate>
+    <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
     <ttl>30</ttl>
     <generator>SietekMalut RSS Feed Generator</generator>
     <atom:link href="https://sietekmalut.github.io/feeds/ternate-hari-ini.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Wali Santri Gotong Royong Cor Teras Masjid Yayasan Ibadurrahman di Wasile Timur</title>
+      <link>https://www.ternatehariini.com/2026/12/06/wali-santri-gotong-royong-cor-teras-masjid-yayasan-ibadurrahman-di-wasile-timur/</link>
+      <guid isPermaLink="false">https://www.ternatehariini.com/2026/12/06/wali-santri-gotong-royong-cor-teras-masjid-yayasan-ibadurrahman-di-wasile-timur/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Publik Wali Santri Gotong Royong Cor Teras Masjid Yayasan Ibadurrahman di Wasile Timur</description>
+      <enclosure url="https://www.ternatehariini.com/wp-content/uploads/2026/12/IMG-20261206-WA0009.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Siswa SMAN 2 Haltim Raih Medali Emas Ajang SIIF 2026 di Korea Selatan</title>
+      <link>https://www.ternatehariini.com/2026/12/06/siswa-sman-2-haltim-raih-medali-emas-ajang-siif-2026-di-korea-selatan/</link>
+      <guid isPermaLink="false">https://www.ternatehariini.com/2026/12/06/siswa-sman-2-haltim-raih-medali-emas-ajang-siif-2026-di-korea-selatan/</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Publik Siswa SMAN 2 Haltim Raih Medali Emas Ajang SIIF 2026 di Korea Selatan</description>
+      <enclosure url="https://www.ternatehariini.com/wp-content/uploads/2026/12/IMG-20261205-WA0030.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>Pemprov Malut Beri Penghargaan kepada Guru dan Pelajar Berprestasi</title>
       <link>https://www.ternatehariini.com/2026/12/05/pemprov-malut-beri-penghargaan-kepada-guru-dan-pelajar-berprestasi/</link>
@@ -31,7 +47,7 @@
       <link>https://www.ternatehariini.com/2026/12/05/dikbud-malut-ungkap-data-6-496-guru-kekurangan-tenaga-pendidik-capai-1-933-orang/</link>
       <guid isPermaLink="false">https://www.ternatehariini.com/2026/12/05/dikbud-malut-ungkap-data-6-496-guru-kekurangan-tenaga-pendidik-capai-1-933-orang/</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Maluku Utara Dikbud Malut Ungkap Data 6.496 Guru, Kekurangan Tenaga Pendidik Capai 1.933 Orang</description>
+      <description>Maluku Utara Dikbud Malut Ungkap Data 6.496 Guru, Kekurangan Tenaga Pendidik Capai 1.933 Orang Desember 5, 2026</description>
       <enclosure url="https://www.ternatehariini.com/wp-content/uploads/2026/12/IMG-20261205-WA0002.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
@@ -39,7 +55,7 @@
       <link>https://www.ternatehariini.com/2026/12/05/pemprov-malut-dan-kpk-matangkan-persiapan-hakordia-2026-di-ternate/</link>
       <guid isPermaLink="false">https://www.ternatehariini.com/2026/12/05/pemprov-malut-dan-kpk-matangkan-persiapan-hakordia-2026-di-ternate/</guid>
       <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Maluku Utara Pemprov Malut dan KPK Matangkan Persiapan Hakordia 2026 di Ternate</description>
+      <description>Maluku Utara Pemprov Malut dan KPK Matangkan Persiapan Hakordia 2026 di Ternate redaksi|Desember 5, 2026</description>
       <enclosure url="https://www.ternatehariini.com/wp-content/uploads/2026/12/IMG-20261205-WA0000.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
@@ -47,7 +63,7 @@
       <link>https://www.ternatehariini.com/2026/12/04/haltim-raih-dua-penghargaan-iga-2026/</link>
       <guid isPermaLink="false">https://www.ternatehariini.com/2026/12/04/haltim-raih-dua-penghargaan-iga-2026/</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Parlementaria Haltim Raih Dua Penghargaan IGA 2026 Desember 4, 2026</description>
+      <description>Parlementaria Haltim Raih Dua Penghargaan IGA 2026 redaksi|Desember 4, 2026</description>
       <enclosure url="https://www.ternatehariini.com/wp-content/uploads/2026/12/IMG-20261204-WA0083.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
@@ -79,16 +95,14 @@
       <link>https://www.ternatehariini.com/2026/12/03/46-pppk-paruh-waktu-ternate-tak-diperpanjang/</link>
       <guid isPermaLink="false">https://www.ternatehariini.com/2026/12/03/46-pppk-paruh-waktu-ternate-tak-diperpanjang/</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Ternate 46 PPPK Paruh Waktu Ternate Tak Diperpanjang redaksi|Desember 3, 2026</description>
-      <enclosure url="https://www.ternatehariini.com/wp-content/uploads/2026/12/preview_bynoutg_a1mb7brx.jpeg" type="image/jpeg" length="0"/>
+      <description>Desember 3, 2026</description>
     </item>
     <item>
       <title>Dua Paket Air Bersih BPBPK Malut Rampung, Tiga Ditargetkan Selesai Akhir 2026</title>
       <link>https://www.ternatehariini.com/2026/12/03/dua-paket-air-bersih-bpbpk-malut-rampung-tiga-ditargetkan-selesai-akhir-2026/</link>
       <guid isPermaLink="false">https://www.ternatehariini.com/2026/12/03/dua-paket-air-bersih-bpbpk-malut-rampung-tiga-ditargetkan-selesai-akhir-2026/</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Maluku Utara Dua Paket Air Bersih BPBPK Malut Rampung, Tiga Ditargetkan Selesai Akhir 2026 redaksi|Desember 3, 2026</description>
-      <enclosure url="https://www.ternatehariini.com/wp-content/uploads/2026/12/IMG-20261203-WA0024.jpg" type="image/jpeg" length="0"/>
+      <description>Desember 3, 2026</description>
     </item>
     <item>
       <title>Ini yang Akan Dilakukan Polres Haltim Jelang Nataru 2027</title>
@@ -215,20 +229,6 @@
       <guid isPermaLink="false">https://www.ternatehariini.com/2026/11/26/sarbin-sehe-nahkodai-makayoa-program-musyawarah-jadi-acuan/</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
       <description>November 26, 2026</description>
-    </item>
-    <item>
-      <title>Bupati Ubaid Apresiasi Catatan Fraksi DPRD atas RAPBD 2027 Haltim</title>
-      <link>https://www.ternatehariini.com/2026/11/26/bupati-ubaid-apresiasi-catatan-fraksi-dprd-atas-rapbd-2027-haltim/</link>
-      <guid isPermaLink="false">https://www.ternatehariini.com/2026/11/26/bupati-ubaid-apresiasi-catatan-fraksi-dprd-atas-rapbd-2027-haltim/</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Parlementaria Bupati Ubaid Apresiasi Catatan Fraksi DPRD atas RAPBD 2027 Haltim redaksi|November 26, 2026</description>
-    </item>
-    <item>
-      <title>Wagub Sarbin Tekankan Integritas dan Profesionalisme ASN</title>
-      <link>https://www.ternatehariini.com/2026/11/25/wagub-sarbin-tekankan-integritas-dan-profesionalisme-asn/</link>
-      <guid isPermaLink="false">https://www.ternatehariini.com/2026/11/25/wagub-sarbin-tekankan-integritas-dan-profesionalisme-asn/</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Maluku Utara Wagub Sarbin Tekankan Integritas dan Profesionalisme ASN redaksi|November 25, 2026</description>
     </item>
   </channel>
 </rss>
