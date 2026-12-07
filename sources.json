@@ -313,6 +313,14 @@
       "language": "id",
       "enabled": true,
       "mode": "auto"
+    },
+    {
+      "slug": "ternatestreet-com",
+      "name": "ternatestreet.com",
+      "url": "ternatestreet.com",
+      "language": "id",
+      "enabled": true,
+      "mode": "auto"
     }
   ]
 }

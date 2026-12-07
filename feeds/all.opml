@@ -43,5 +43,6 @@
     <outline type="rss" text="VIVA - Berita Harian Terkini, Terpopuler, Terbaru" title="VIVA - Berita Harian Terkini, Terpopuler, Terbaru" xmlUrl="https://sietekmalut.github.io/feeds/viva-berita-harian-terkini-terpopuler-terbaru.xml" htmlUrl="https://www.viva.co.id"/>
     <outline type="rss" text="detikcom" title="detikcom" xmlUrl="https://sietekmalut.github.io/feeds/detikcom.xml" htmlUrl="https://www.detik.com"/>
     <outline type="rss" text="Usman Sergi" title="Usman Sergi" xmlUrl="https://sietekmalut.github.io/feeds/usman-sergi.xml" htmlUrl="https://www.facebook.com/usman.sergi.2025"/>
+    <outline type="rss" text="ternatestreet.com" title="ternatestreet.com" xmlUrl="https://sietekmalut.github.io/feeds/ternatestreet-com.xml" htmlUrl="https://ternatestreet.com"/>
   </body>
 </opml>
