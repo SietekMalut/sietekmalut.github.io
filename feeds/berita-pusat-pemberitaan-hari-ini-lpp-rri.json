@@ -1,280 +1,280 @@
 {
   "version": "https://jsonfeed.org/version/1.1",
-  "title": "Berita Ternate Terkini Hari Ini: Ratusan Anak PAUD se-Ternate Warnai Ikon Kota, Meriahkan HAJAT ke-776",
+  "title": "Berita Ternate Terkini Hari Ini: FTJ Kembali Raih Penghargaan API, Pemkab Halbar Perkuat Sektor Pariwisata",
   "home_page_url": "https://rri.co.id",
   "feed_url": "https://sietekmalut.github.io/feeds/berita-pusat-pemberitaan-hari-ini-lpp-rri.json",
-  "description": "Update berita Ternate: politik, ekonomi, olahraga, hukum, hingga budaya. Ratusan Anak PAUD se-Ternate Warnai Ikon Kota, Meriahkan HAJAT ke-776. Liputan langsung dari RRI Ternate, sejak 1945.",
+  "description": "Update berita Ternate: politik, ekonomi, olahraga, hukum, hingga budaya. FTJ Kembali Raih Penghargaan API, Pemkab Halbar Perkuat Sektor Pariwisata. Liputan langsung dari RRI Ternate, sejak 1945.",
   "language": "id",
   "items": [
+    {
+      "id": "https://rri.co.id/ternate/kesehatan/2967913/manfaat-konsumsi-jeruk-untuk-kesehatan-anak",
+      "url": "https://rri.co.id/ternate/kesehatan/2967913/manfaat-konsumsi-jeruk-untuk-kesehatan-anak",
+      "title": "Manfaat Konsumsi Jeruk untuk Kesehatan Anak",
+      "summary": "Kesehatan Oleh Fazlurrahman B. Soleman 17 menit yang lalu.",
+      "content_text": "Kesehatan Oleh Fazlurrahman B. Soleman 17 menit yang lalu.",
+      "date_published": "2026-12-10T06:50:23Z",
+      "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b19c82ce485b8.16515326.webp"
+    },
+    {
+      "id": "https://rri.co.id/ternate/regional/2967645/bunda-literasi-tidore-tekankan-pentingnya-adab-dalam-membangun-budaya-literasi-a",
+      "url": "https://rri.co.id/ternate/regional/2967645/bunda-literasi-tidore-tekankan-pentingnya-adab-dalam-membangun-budaya-literasi-a",
+      "title": "Bunda Literasi Tidore Tekankan Pentingnya Adab dalam Membangun Budaya Literasi A",
+      "summary": "Regional Oleh Faisal Amin 40 menit yang lalu.",
+      "content_text": "Regional Oleh Faisal Amin 40 menit yang lalu.",
+      "date_published": "2026-12-10T06:27:23Z",
+      "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b1966f5284c41.46003960.webp"
+    },
+    {
+      "id": "https://rri.co.id/ternate/regional/2969046/hut-ke-27-dwp-unkhair-dorong-perempuan-berdaya-dan-inspiratif",
+      "url": "https://rri.co.id/ternate/regional/2969046/hut-ke-27-dwp-unkhair-dorong-perempuan-berdaya-dan-inspiratif",
+      "title": "HUT ke-27 DWP Unkhair Dorong Perempuan Berdaya dan Inspiratif",
+      "summary": "Regional Oleh Khairiyatul Mahmudah 44 menit yang lalu.",
+      "content_text": "Regional Oleh Khairiyatul Mahmudah 44 menit yang lalu.",
+      "date_published": "2026-12-10T06:23:23Z",
+      "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b1a37ec776790.11635016.webp"
+    },
+    {
+      "id": "https://rri.co.id/ternate/kesehatan/2968988/cara-mengatasi-post-series-depression-setelah-menamatkan-film-favorit",
+      "url": "https://rri.co.id/ternate/kesehatan/2968988/cara-mengatasi-post-series-depression-setelah-menamatkan-film-favorit",
+      "title": "Cara Mengatasi Post-Series Depression setelah Menamatkan Film Favorit",
+      "summary": "Kesehatan Oleh Chaidar Abdul Karim 2 jam yang lalu.",
+      "content_text": "Kesehatan Oleh Chaidar Abdul Karim 2 jam yang lalu.",
+      "date_published": "2026-12-10T05:07:23Z",
+      "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b1a3398d92710.10403763.webp"
+    },
+    {
+      "id": "https://rri.co.id/ternate/kesehatan/2968899/beragam-respons-setelah-mengalami-post-series-depression",
+      "url": "https://rri.co.id/ternate/kesehatan/2968899/beragam-respons-setelah-mengalami-post-series-depression",
+      "title": "Beragam Respons setelah Mengalami Post-Series Depression",
+      "summary": "Kesehatan Oleh Chaidar Abdul Karim 2 jam yang lalu.",
+      "content_text": "Kesehatan Oleh Chaidar Abdul Karim 2 jam yang lalu.",
+      "date_published": "2026-12-10T05:07:23Z",
+      "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b1a2e7be82875.92855759.webp"
+    },
+    {
+      "id": "https://rri.co.id/ternate/hiburan/2968823/post-series-depression-rasa-hampa-setelah-menamatkan-film-atau-serial",
+      "url": "https://rri.co.id/ternate/hiburan/2968823/post-series-depression-rasa-hampa-setelah-menamatkan-film-atau-serial",
+      "title": "Post-Series Depression, Rasa Hampa setelah Menamatkan Film atau Serial",
+      "summary": "Hiburan Oleh Chaidar Abdul Karim 3 jam yang lalu.",
+      "content_text": "Hiburan Oleh Chaidar Abdul Karim 3 jam yang lalu.",
+      "date_published": "2026-12-10T04:07:23Z",
+      "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b1a26cf406a39.79060482.webp"
+    },
+    {
+      "id": "https://rri.co.id/ternate/regional/2968530/polisi-bersama-masyarakat-kapolres-ternate-ajak-komunitas-speedboat-jaga-kamtib",
+      "url": "https://rri.co.id/ternate/regional/2968530/polisi-bersama-masyarakat-kapolres-ternate-ajak-komunitas-speedboat-jaga-kamtib",
+      "title": "Polisi Bersama Masyarakat, Kapolres Ternate Ajak Komunitas Speedboat Jaga Kamtib",
+      "summary": "Regional Oleh Irwan Djailan 4 jam yang lalu.",
+      "content_text": "Regional Oleh Irwan Djailan 4 jam yang lalu.",
+      "date_published": "2026-12-10T03:07:23Z",
+      "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b1a147e9ef808.27929020.webp"
+    },
+    {
+      "id": "https://rri.co.id/ternate/info-pemda/2968946/sekda-haltim-buka-bimtek-peningkatan-kapasitas-sdm-koperasi",
+      "url": "https://rri.co.id/ternate/info-pemda/2968946/sekda-haltim-buka-bimtek-peningkatan-kapasitas-sdm-koperasi",
+      "title": "Sekda Haltim Buka Bimtek Peningkatan Kapasitas SDM Koperasi",
+      "summary": "Info Pemda Oleh Thuraiqiyyah Syamsudin 4 jam yang lalu.",
+      "content_text": "Info Pemda Oleh Thuraiqiyyah Syamsudin 4 jam yang lalu.",
+      "date_published": "2026-12-10T03:07:23Z",
+      "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b1a30a2cf7bf8.18215788.webp"
+    },
+    {
+      "id": "https://rri.co.id/ternate/info-kementerian/2968489/kakanwil-ditjenpas-gandeng-polda-maluku-utara-perkuat-sinergi-keamanan-pemasyar",
+      "url": "https://rri.co.id/ternate/info-kementerian/2968489/kakanwil-ditjenpas-gandeng-polda-maluku-utara-perkuat-sinergi-keamanan-pemasyar",
+      "title": "Kakanwil Ditjenpas Gandeng Polda Maluku Utara Perkuat Sinergi Keamanan Pemasyar",
+      "summary": "Info Kementerian Oleh Irwan Djailan 4 jam yang lalu.",
+      "content_text": "Info Kementerian Oleh Irwan Djailan 4 jam yang lalu.",
+      "date_published": "2026-12-10T03:07:23Z",
+      "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b1a1139f0ba81.24063554.webp"
+    },
+    {
+      "id": "https://rri.co.id/ternate/info-pemda/2967627/hadiri-hakordia-2026-wali-kota-tidore-apresiasi-kinerja-kpk",
+      "url": "https://rri.co.id/ternate/info-pemda/2967627/hadiri-hakordia-2026-wali-kota-tidore-apresiasi-kinerja-kpk",
+      "title": "Hadiri Hakordia 2026, Wali Kota Tidore Apresiasi Kinerja KPK",
+      "summary": "Info Pemda Oleh Faisal Amin 8 jam yang lalu.",
+      "content_text": "Info Pemda Oleh Faisal Amin 8 jam yang lalu.",
+      "date_published": "2026-12-09T23:07:23Z",
+      "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b1964a0cdb672.17022032.webp"
+    },
+    {
+      "id": "https://rri.co.id/ternate/regional/2967648/kodim-morotai-dukung-gpm-serentak-bantu-warga-dapat-sembako-murah-jelang-natal",
+      "url": "https://rri.co.id/ternate/regional/2967648/kodim-morotai-dukung-gpm-serentak-bantu-warga-dapat-sembako-murah-jelang-natal",
+      "title": "Kodim Morotai Dukung GPM Serentak, Bantu Warga Dapat Sembako Murah Jelang Natal",
+      "summary": "Regional Oleh Suyati 8 jam yang lalu.",
+      "content_text": "Regional Oleh Suyati 8 jam yang lalu.",
+      "date_published": "2026-12-09T23:07:23Z",
+      "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b196798babdb5.02942797.webp"
+    },
+    {
+      "id": "https://rri.co.id/ternate/regional/2967602/percepat-pembangunan-kdkmp-babinsa-daruba-aktif-dampingi-pekerja",
+      "url": "https://rri.co.id/ternate/regional/2967602/percepat-pembangunan-kdkmp-babinsa-daruba-aktif-dampingi-pekerja",
+      "title": "Percepat Pembangunan KDKMP, Babinsa Daruba Aktif Dampingi Pekerja",
+      "summary": "Regional Oleh Suyati 8 jam yang lalu.",
+      "content_text": "Regional Oleh Suyati 8 jam yang lalu.",
+      "date_published": "2026-12-09T23:07:23Z",
+      "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b1962bae08e89.76728165.webp"
+    },
+    {
+      "id": "https://rri.co.id/ternate/info-pemda/2967577/pemkot-tidore-matangkan-rdtr-bandara-sultan-nuku-dan-kawasan-strategis-oba-tengah",
+      "url": "https://rri.co.id/ternate/info-pemda/2967577/pemkot-tidore-matangkan-rdtr-bandara-sultan-nuku-dan-kawasan-strategis-oba-tengah",
+      "title": "Pemkot Tidore Matangkan RDTR Bandara Sultan Nuku dan Kawasan Strategis Oba Tengah",
+      "summary": "Info Pemda Oleh Faisal Amin 8 jam yang lalu.",
+      "content_text": "Info Pemda Oleh Faisal Amin 8 jam yang lalu.",
+      "date_published": "2026-12-09T23:07:23Z",
+      "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b1960e91947d8.91571027.webp"
+    },
+    {
+      "id": "https://rri.co.id/ternate/regional/2967569/sambut-hari-juang-tni-ad-kodim-1514morotai-ajak-warga-jaga-kebersihan-lingkungan",
+      "url": "https://rri.co.id/ternate/regional/2967569/sambut-hari-juang-tni-ad-kodim-1514morotai-ajak-warga-jaga-kebersihan-lingkungan",
+      "title": "Sambut Hari Juang TNI AD, Kodim 1514/Morotai Ajak Warga Jaga Kebersihan Lingkungan",
+      "summary": "Regional Oleh Suyati 8 jam yang lalu.",
+      "content_text": "Regional Oleh Suyati 8 jam yang lalu.",
+      "date_published": "2026-12-09T23:07:23Z",
+      "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b19ddad7390d7.92428934.webp"
+    },
+    {
+      "id": "https://rri.co.id/ternate/regional/2967145/perkuat-sinergi-antar-upt-kalapas-tobelo-kunjungi-imigrasi",
+      "url": "https://rri.co.id/ternate/regional/2967145/perkuat-sinergi-antar-upt-kalapas-tobelo-kunjungi-imigrasi",
+      "title": "Perkuat Sinergi Antar-UPT, Kalapas Tobelo Kunjungi Imigrasi",
+      "summary": "Regional Oleh Noviyanti 8 jam yang lalu.",
+      "content_text": "Regional Oleh Noviyanti 8 jam yang lalu.",
+      "date_published": "2026-12-09T23:07:23Z",
+      "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b1937a35832f7.67096109.webp"
+    },
     {
       "id": "https://rri.co.id/ternate/asta-cita/2967124/rutan-soasiu-panen-kangkung-pasarkan-hasilnya-kepada-masyarakat",
       "url": "https://rri.co.id/ternate/asta-cita/2967124/rutan-soasiu-panen-kangkung-pasarkan-hasilnya-kepada-masyarakat",
       "title": "Rutan Soasiu Panen Kangkung, Pasarkan Hasilnya kepada Masyarakat",
-      "summary": "Asta Cita Oleh Noviyanti 7 jam yang lalu.",
-      "content_text": "Asta Cita Oleh Noviyanti 7 jam yang lalu.",
-      "date_published": "2026-12-09T10:35:47Z",
+      "summary": "Asta Cita Oleh Noviyanti 20 jam yang lalu.",
+      "content_text": "Asta Cita Oleh Noviyanti 20 jam yang lalu.",
+      "date_published": "2026-12-09T10:35:00Z",
       "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b193561d3b8f7.70907580.webp"
     },
     {
       "id": "https://rri.co.id/ternate/regional/2967112/kalapas-tobelo-bangun-komunikasi-humanis-bersama-warga-binaan",
       "url": "https://rri.co.id/ternate/regional/2967112/kalapas-tobelo-bangun-komunikasi-humanis-bersama-warga-binaan",
       "title": "Kalapas Tobelo Bangun Komunikasi Humanis Bersama Warga Binaan",
-      "summary": "Regional Oleh Noviyanti 7 jam yang lalu.",
-      "content_text": "Regional Oleh Noviyanti 7 jam yang lalu.",
-      "date_published": "2026-12-09T10:35:47Z",
+      "summary": "Regional Oleh Noviyanti 20 jam yang lalu.",
+      "content_text": "Regional Oleh Noviyanti 20 jam yang lalu.",
+      "date_published": "2026-12-09T10:35:00Z",
       "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b19341e58d701.19951605.webp"
     },
     {
       "id": "https://rri.co.id/ternate/asta-cita/2967097/manfaatkan-lahan-sempit-rutan-soasiu-kembali-panen-kangkung",
       "url": "https://rri.co.id/ternate/asta-cita/2967097/manfaatkan-lahan-sempit-rutan-soasiu-kembali-panen-kangkung",
       "title": "Manfaatkan Lahan Sempit, Rutan Soasiu Kembali Panen Kangkung",
-      "summary": "Asta Cita Oleh Noviyanti 7 jam yang lalu.",
-      "content_text": "Asta Cita Oleh Noviyanti 7 jam yang lalu.",
-      "date_published": "2026-12-09T10:35:47Z",
+      "summary": "Asta Cita Oleh Noviyanti 20 jam yang lalu.",
+      "content_text": "Asta Cita Oleh Noviyanti 20 jam yang lalu.",
+      "date_published": "2026-12-09T10:35:00Z",
       "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b1932d92f2004.66100812.webp"
     },
     {
       "id": "https://rri.co.id/ternate/regional/2967087/rutan-soasiu-bagikan-perlengkapan-mandi-kepada-seluruh-warga-binaan",
       "url": "https://rri.co.id/ternate/regional/2967087/rutan-soasiu-bagikan-perlengkapan-mandi-kepada-seluruh-warga-binaan",
       "title": "Rutan Soasiu Bagikan Perlengkapan Mandi kepada Seluruh Warga Binaan",
-      "summary": "Regional Oleh Noviyanti 7 jam yang lalu.",
-      "content_text": "Regional Oleh Noviyanti 7 jam yang lalu.",
-      "date_published": "2026-12-09T10:35:47Z",
+      "summary": "Regional Oleh Noviyanti 20 jam yang lalu.",
+      "content_text": "Regional Oleh Noviyanti 20 jam yang lalu.",
+      "date_published": "2026-12-09T10:35:00Z",
       "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b1931ff7b89b0.31887795.webp"
     },
     {
       "id": "https://rri.co.id/ternate/regional/2967047/waspada-tinggi-gelombang-di-perairan-ternate-dan-beberapa-wilayah-lainnya",
       "url": "https://rri.co.id/ternate/regional/2967047/waspada-tinggi-gelombang-di-perairan-ternate-dan-beberapa-wilayah-lainnya",
       "title": "Waspada Tinggi Gelombang di Perairan Ternate dan Beberapa Wilayah Lainnya",
-      "summary": "Regional Oleh Rima 7 jam yang lalu.",
-      "content_text": "Regional Oleh Rima 7 jam yang lalu.",
-      "date_published": "2026-12-09T10:35:47Z",
+      "summary": "Regional Oleh Rima 20 jam yang lalu.",
+      "content_text": "Regional Oleh Rima 20 jam yang lalu.",
+      "date_published": "2026-12-09T10:35:00Z",
       "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b192de8855368.51856201.webp"
     },
     {
       "id": "https://rri.co.id/ternate/regional/2967027/hujan-lebat-berpotensi-terjadi-malam-ini-di-kota-ternate",
       "url": "https://rri.co.id/ternate/regional/2967027/hujan-lebat-berpotensi-terjadi-malam-ini-di-kota-ternate",
       "title": "Hujan Lebat Berpotensi Terjadi Malam Ini di Kota Ternate",
-      "summary": "Regional Oleh Rima 7 jam yang lalu.",
-      "content_text": "Regional Oleh Rima 7 jam yang lalu.",
-      "date_published": "2026-12-09T10:35:47Z",
+      "summary": "Regional Oleh Rima 21 jam yang lalu.",
+      "content_text": "Regional Oleh Rima 21 jam yang lalu.",
+      "date_published": "2026-12-09T10:35:00Z",
       "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b192c3e4bab17.22986038.webp"
     },
     {
       "id": "https://rri.co.id/ternate/regional/2967056/pemprov-malut-perkuat-kapasitas-aparatur-pengadaan-barang-dan-jasa",
       "url": "https://rri.co.id/ternate/regional/2967056/pemprov-malut-perkuat-kapasitas-aparatur-pengadaan-barang-dan-jasa",
       "title": "Pemprov Malut Perkuat Kapasitas Aparatur Pengadaan Barang dan Jasa",
-      "summary": "Regional Oleh WAHYUDI YAHYA 7 jam yang lalu.",
-      "content_text": "Regional Oleh WAHYUDI YAHYA 7 jam yang lalu.",
-      "date_published": "2026-12-09T10:35:47Z",
+      "summary": "Regional Oleh WAHYUDI YAHYA 21 jam yang lalu.",
+      "content_text": "Regional Oleh WAHYUDI YAHYA 21 jam yang lalu.",
+      "date_published": "2026-12-09T10:35:00Z",
       "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b192edfe10939.82538940.webp"
     },
     {
       "id": "https://rri.co.id/ternate/regional/2967041/nasri-abubakar-terima-sk-ketua-demokrat-maluku-utara",
       "url": "https://rri.co.id/ternate/regional/2967041/nasri-abubakar-terima-sk-ketua-demokrat-maluku-utara",
       "title": "Nasri Abubakar Terima SK Ketua Demokrat Maluku Utara",
-      "summary": "Regional Oleh Sofyan A. Togubu 7 jam yang lalu.",
-      "content_text": "Regional Oleh Sofyan A. Togubu 7 jam yang lalu.",
-      "date_published": "2026-12-09T10:35:47Z",
+      "summary": "Regional Oleh Sofyan A. Togubu 21 jam yang lalu.",
+      "content_text": "Regional Oleh Sofyan A. Togubu 21 jam yang lalu.",
+      "date_published": "2026-12-09T10:35:00Z",
       "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b192cf441e734.88499172.webp"
     },
     {
       "id": "https://rri.co.id/ternate/regional/2967003/hakordia-kapolda-dan-wakajati-buka-ruang-pelaporan-korupsi-di-maluku-utara",
       "url": "https://rri.co.id/ternate/regional/2967003/hakordia-kapolda-dan-wakajati-buka-ruang-pelaporan-korupsi-di-maluku-utara",
       "title": "Hakordia, Kapolda dan Wakajati Buka Ruang Pelaporan Korupsi di Maluku Utara",
-      "summary": "Regional Oleh Irwan Djailan 7 jam yang lalu.",
-      "content_text": "Regional Oleh Irwan Djailan 7 jam yang lalu.",
-      "date_published": "2026-12-09T10:35:47Z",
+      "summary": "Regional Oleh Irwan Djailan 21 jam yang lalu.",
+      "content_text": "Regional Oleh Irwan Djailan 21 jam yang lalu.",
+      "date_published": "2026-12-09T10:35:00Z",
       "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b192912b7bc67.53288596.webp"
     },
     {
       "id": "https://rri.co.id/ternate/regional/2966987/nikel-halmahera-timur-masuk-rantai-industri-baterai-dunia",
       "url": "https://rri.co.id/ternate/regional/2966987/nikel-halmahera-timur-masuk-rantai-industri-baterai-dunia",
       "title": "Nikel Halmahera Timur Masuk Rantai Industri Baterai Dunia",
-      "summary": "Regional Oleh WAHYUDI YAHYA 7 jam yang lalu.",
-      "content_text": "Regional Oleh WAHYUDI YAHYA 7 jam yang lalu.",
-      "date_published": "2026-12-09T10:35:47Z",
+      "summary": "Regional Oleh WAHYUDI YAHYA 21 jam yang lalu.",
+      "content_text": "Regional Oleh WAHYUDI YAHYA 21 jam yang lalu.",
+      "date_published": "2026-12-09T10:35:00Z",
       "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b1927b15fa4b4.37619757.webp"
     },
     {
       "id": "https://rri.co.id/ternate/regional/2966866/bmkg-keluarkan-peringatan-dini-cuaca-3-harian-maluku-utara",
       "url": "https://rri.co.id/ternate/regional/2966866/bmkg-keluarkan-peringatan-dini-cuaca-3-harian-maluku-utara",
       "title": "BMKG Keluarkan Peringatan Dini Cuaca 3 Harian Maluku Utara",
-      "summary": "Regional Oleh Rima 8 jam yang lalu.",
-      "content_text": "Regional Oleh Rima 8 jam yang lalu.",
-      "date_published": "2026-12-09T09:35:47Z",
+      "summary": "Regional Oleh Rima 22 jam yang lalu.",
+      "content_text": "Regional Oleh Rima 22 jam yang lalu.",
+      "date_published": "2026-12-09T09:35:00Z",
       "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b191ee1d47460.29389860.webp"
-    },
-    {
-      "id": "https://rri.co.id/ternate/regional/2966260/hakordia-2026-ditreskrimsus-malut-tuntaskan-tiga-perkara-korupsi-tunggakan",
-      "url": "https://rri.co.id/ternate/regional/2966260/hakordia-2026-ditreskrimsus-malut-tuntaskan-tiga-perkara-korupsi-tunggakan",
-      "title": "Hakordia 2026, Ditreskrimsus Malut Tuntaskan Tiga Perkara Korupsi Tunggakan",
-      "summary": "Regional Oleh Irwan Djailan 11 jam yang lalu.",
-      "content_text": "Regional Oleh Irwan Djailan 11 jam yang lalu.",
-      "date_published": "2026-12-09T06:35:47Z",
-      "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b18f4633a82b7.79292729.webp"
-    },
-    {
-      "id": "https://rri.co.id/ternate/info-pemda/2966026/bupati-halut-pimpin-rapat-persiapan-natal-nasional-gmki-2026",
-      "url": "https://rri.co.id/ternate/info-pemda/2966026/bupati-halut-pimpin-rapat-persiapan-natal-nasional-gmki-2026",
-      "title": "Bupati Halut Pimpin Rapat Persiapan Natal Nasional GMKI 2026",
-      "summary": "Info Pemda Oleh Noviyanti 12 jam yang lalu.",
-      "content_text": "Info Pemda Oleh Noviyanti 12 jam yang lalu.",
-      "date_published": "2026-12-09T05:35:47Z",
-      "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b18e143ebe936.32999264.webp"
     },
     {
       "id": "https://rri.co.id/ternate/info-pemda/2966004/pemkab-halut-matangkan-persiapan-bazar-umkm-natal-nasional-gmki",
       "url": "https://rri.co.id/ternate/info-pemda/2966004/pemkab-halut-matangkan-persiapan-bazar-umkm-natal-nasional-gmki",
       "title": "Pemkab Halut Matangkan Persiapan Bazar UMKM Natal Nasional GMKI",
-      "summary": "Info Pemda Oleh Noviyanti 13 jam yang lalu.",
-      "content_text": "Info Pemda Oleh Noviyanti 13 jam yang lalu.",
-      "date_published": "2026-12-09T04:35:47Z",
+      "summary": "Info Pemda Oleh Noviyanti 1 hari yang lalu.",
+      "content_text": "Info Pemda Oleh Noviyanti 1 hari yang lalu.",
+      "date_published": "2026-12-09T07:07:23Z",
       "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b18df044d7040.36022445.webp"
     },
     {
       "id": "https://rri.co.id/ternate/info-pemda/2965975/pemda-taliabu-susun-sop-tingkatkan-kualitas-pelayanan-publik",
       "url": "https://rri.co.id/ternate/info-pemda/2965975/pemda-taliabu-susun-sop-tingkatkan-kualitas-pelayanan-publik",
       "title": "Pemda Taliabu Susun SOP, Tingkatkan Kualitas Pelayanan Publik",
-      "summary": "Info Pemda Oleh Noviyanti 13 jam yang lalu.",
-      "content_text": "Info Pemda Oleh Noviyanti 13 jam yang lalu.",
-      "date_published": "2026-12-09T04:35:47Z",
+      "summary": "Info Pemda Oleh Noviyanti 1 hari yang lalu.",
+      "content_text": "Info Pemda Oleh Noviyanti 1 hari yang lalu.",
+      "date_published": "2026-12-09T07:07:23Z",
       "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b18db60ef14c0.65175235.webp"
     },
     {
-      "id": "https://rri.co.id/ternate/info-pemda/2965943/disdikbud-taliabu-borong-dua-juara-pertama-tingkat-provinsi-malut",
-      "url": "https://rri.co.id/ternate/info-pemda/2965943/disdikbud-taliabu-borong-dua-juara-pertama-tingkat-provinsi-malut",
-      "title": "Disdikbud Taliabu Borong Dua Juara Pertama Tingkat Provinsi Malut",
-      "summary": "Info Pemda Oleh Noviyanti 13 jam yang lalu.",
-      "content_text": "Info Pemda Oleh Noviyanti 13 jam yang lalu.",
-      "date_published": "2026-12-09T04:35:47Z",
-      "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b18da29ed27d2.54189312.webp"
+      "id": "https://rri.co.id/ternate/regional/2966260/hakordia-2026-ditreskrimsus-malut-tuntaskan-tiga-perkara-korupsi-tunggakan",
+      "url": "https://rri.co.id/ternate/regional/2966260/hakordia-2026-ditreskrimsus-malut-tuntaskan-tiga-perkara-korupsi-tunggakan",
+      "title": "Hakordia 2026, Ditreskrimsus Malut Tuntaskan Tiga Perkara Korupsi Tunggakan",
+      "summary": "Regional Oleh Irwan Djailan 1 hari yang lalu.",
+      "content_text": "Regional Oleh Irwan Djailan 1 hari yang lalu.",
+      "date_published": "2026-12-09T06:35:00Z",
+      "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b18f4633a82b7.79292729.webp"
     },
     {
-      "id": "https://rri.co.id/ternate/info-pemda/2965922/pemkab-pulau-taliabu-apresiasi-bantuan-kaki-palsu-bagi-disabilitas",
-      "url": "https://rri.co.id/ternate/info-pemda/2965922/pemkab-pulau-taliabu-apresiasi-bantuan-kaki-palsu-bagi-disabilitas",
-      "title": "Pemkab Pulau Taliabu Apresiasi Bantuan Kaki Palsu bagi Disabilitas",
-      "summary": "Info Pemda Oleh Noviyanti 13 jam yang lalu.",
-      "content_text": "Info Pemda Oleh Noviyanti 13 jam yang lalu.",
-      "date_published": "2026-12-09T04:35:47Z",
-      "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b18d90a987c04.97684733.webp"
-    },
-    {
-      "id": "https://rri.co.id/ternate/regional/2965884/di-balik-panggung-hakordia-2026-modiv-buka-ruang-anak-muda-belajar-industri-event",
-      "url": "https://rri.co.id/ternate/regional/2965884/di-balik-panggung-hakordia-2026-modiv-buka-ruang-anak-muda-belajar-industri-event",
-      "title": "Di Balik Panggung HAKORDIA 2026, Modiv Buka Ruang Anak Muda Belajar Industri Event",
-      "summary": "Regional Oleh WAHYUDI YAHYA 13 jam yang lalu.",
-      "content_text": "Regional Oleh WAHYUDI YAHYA 13 jam yang lalu.",
-      "date_published": "2026-12-09T04:35:47Z",
-      "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b18d65941a105.95832966.webp"
-    },
-    {
-      "id": "https://rri.co.id/ternate/info-pemda/2964349/pemkot-tidore-perkuat-penanggulangan-tbc-capaian-pengobatan-jadi-perhatian",
-      "url": "https://rri.co.id/ternate/info-pemda/2964349/pemkot-tidore-perkuat-penanggulangan-tbc-capaian-pengobatan-jadi-perhatian",
-      "title": "Pemkot Tidore Perkuat Penanggulangan TBC, Capaian Pengobatan Jadi Perhatian",
-      "summary": "Info Pemda Oleh Faisal Amin 13 jam yang lalu.",
-      "content_text": "Info Pemda Oleh Faisal Amin 13 jam yang lalu.",
-      "date_published": "2026-12-09T04:35:47Z",
-      "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b18015e448340.64705080.webp"
-    },
-    {
-      "id": "https://rri.co.id/ternate/regional/2965820/kejari-perdalam-dugaan-korupsi-tunjangan-dprd-ternate",
-      "url": "https://rri.co.id/ternate/regional/2965820/kejari-perdalam-dugaan-korupsi-tunjangan-dprd-ternate",
-      "title": "Kejari Perdalam Dugaan Korupsi Tunjangan DPRD Ternate",
-      "summary": "Regional Oleh Irwan Djailan 13 jam yang lalu.",
-      "content_text": "Regional Oleh Irwan Djailan 13 jam yang lalu.",
-      "date_published": "2026-12-09T04:35:47Z",
-      "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b18d2254e72b3.30428540.webp"
-    },
-    {
-      "id": "https://rri.co.id/ternate/regional/2965695/puluhan-anggota-dprd-ternate-diperiksa-polisi-bidik-perjadin-2024-2025",
-      "url": "https://rri.co.id/ternate/regional/2965695/puluhan-anggota-dprd-ternate-diperiksa-polisi-bidik-perjadin-2024-2025",
-      "title": "Puluhan Anggota DPRD Ternate Diperiksa, Polisi Bidik Perjadin 2024-2025",
-      "summary": "Regional Oleh Irwan Djailan 14 jam yang lalu.",
-      "content_text": "Regional Oleh Irwan Djailan 14 jam yang lalu.",
-      "date_published": "2026-12-09T03:35:47Z",
-      "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b18cb06a6be29.19442120.webp"
-    },
-    {
-      "id": "https://rri.co.id/ternate/info-pemda/2965731/hadiri-hakordia-wali-kota-tidore-ajak-asn-perkuat-integritas-dan-tolak-korupsi",
-      "url": "https://rri.co.id/ternate/info-pemda/2965731/hadiri-hakordia-wali-kota-tidore-ajak-asn-perkuat-integritas-dan-tolak-korupsi",
-      "title": "Hadiri Hakordia, Wali Kota Tidore Ajak ASN Perkuat Integritas dan Tolak Korupsi",
-      "summary": "Info Pemda Oleh Faisal Amin 14 jam yang lalu.",
-      "content_text": "Info Pemda Oleh Faisal Amin 14 jam yang lalu.",
-      "date_published": "2026-12-09T03:35:47Z",
-      "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b18cd4d525ab0.79784107.webp"
-    },
-    {
-      "id": "https://rri.co.id/ternate/regional/2965643/hakordia-2026-perkara-korupsi-jadi-atensi-khusus-kapolda-maluku-utara",
-      "url": "https://rri.co.id/ternate/regional/2965643/hakordia-2026-perkara-korupsi-jadi-atensi-khusus-kapolda-maluku-utara",
-      "title": "Hakordia 2026, Perkara Korupsi Jadi Atensi Khusus Kapolda Maluku Utara",
-      "summary": "Regional Oleh Irwan Djailan 14 jam yang lalu.",
-      "content_text": "Regional Oleh Irwan Djailan 14 jam yang lalu.",
-      "date_published": "2026-12-09T03:35:47Z",
-      "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b18c6d01dcb07.05114170.webp"
-    },
-    {
-      "id": "https://rri.co.id/ternate/regional/2965358/wakajati-malut-paparkan-tiga-poin-pemberantasan-korupsi-di-hakordia-2026",
-      "url": "https://rri.co.id/ternate/regional/2965358/wakajati-malut-paparkan-tiga-poin-pemberantasan-korupsi-di-hakordia-2026",
-      "title": "Wakajati Malut Paparkan Tiga Poin Pemberantasan Korupsi di Hakordia 2026",
-      "summary": "Regional Oleh Irwan Djailan 15 jam yang lalu.",
-      "content_text": "Regional Oleh Irwan Djailan 15 jam yang lalu.",
-      "date_published": "2026-12-09T02:35:47Z",
-      "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b18b9a8867176.98091212.webp"
-    },
-    {
-      "id": "https://rri.co.id/ternate/regional/2965308/jaga-pesisir-dari-sampah-ditpolairud-maluku-utara-gelar-bersih-pantai",
-      "url": "https://rri.co.id/ternate/regional/2965308/jaga-pesisir-dari-sampah-ditpolairud-maluku-utara-gelar-bersih-pantai",
-      "title": "Jaga Pesisir dari Sampah, Ditpolairud Maluku Utara Gelar Bersih Pantai",
-      "summary": "Regional Oleh Irwan Djailan 15 jam yang lalu.",
-      "content_text": "Regional Oleh Irwan Djailan 15 jam yang lalu.",
-      "date_published": "2026-12-09T02:35:47Z",
-      "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b18b5ed1375a3.76814256.webp"
-    },
-    {
-      "id": "https://rri.co.id/ternate/regional/2965314/lomba-debat-hakordia-libatkan-mahasiswa-sejumlah-kampus-di-maluku-utara",
-      "url": "https://rri.co.id/ternate/regional/2965314/lomba-debat-hakordia-libatkan-mahasiswa-sejumlah-kampus-di-maluku-utara",
-      "title": "Lomba Debat Hakordia Libatkan Mahasiswa Sejumlah Kampus di Maluku Utara",
-      "summary": "Regional Oleh Ryan Ahmad 15 jam yang lalu.",
-      "content_text": "Regional Oleh Ryan Ahmad 15 jam yang lalu.",
-      "date_published": "2026-12-09T02:35:47Z",
-      "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b18b680cffaa6.88754570.webp"
-    },
-    {
-      "id": "https://rri.co.id/ternate/regional/2965133/hakordia-2026-pemprov-malut-perkuat-transparansi-apbd-lewat-aplikasi-juara",
-      "url": "https://rri.co.id/ternate/regional/2965133/hakordia-2026-pemprov-malut-perkuat-transparansi-apbd-lewat-aplikasi-juara",
-      "title": "Hakordia 2026, Pemprov Malut Perkuat Transparansi APBD lewat Aplikasi JUARA",
-      "summary": "Regional Oleh Khairiyatul Mahmudah 16 jam yang lalu.",
-      "content_text": "Regional Oleh Khairiyatul Mahmudah 16 jam yang lalu.",
-      "date_published": "2026-12-09T01:35:47Z",
-      "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b18a973331382.86371329.webp"
-    },
-    {
-      "id": "https://rri.co.id/ternate/info-pemda/2964948/pemkab-taliabu-tambah-modal-bank-malut-jadi-rp6-miliar",
-      "url": "https://rri.co.id/ternate/info-pemda/2964948/pemkab-taliabu-tambah-modal-bank-malut-jadi-rp6-miliar",
-      "title": "Pemkab Taliabu Tambah Modal Bank Malut Jadi Rp6 Miliar",
-      "summary": "Info Pemda Oleh Noviyanti 17 jam yang lalu.",
-      "content_text": "Info Pemda Oleh Noviyanti 17 jam yang lalu.",
-      "date_published": "2026-12-09T00:35:47Z",
-      "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b18975c21c175.87452533.webp"
-    },
-    {
-      "id": "https://rri.co.id/ternate/regional/2964874/operasi-pekat-polres-ternate-tingkatkan-patroli-di-titik-kumpul-masyarakat",
-      "url": "https://rri.co.id/ternate/regional/2964874/operasi-pekat-polres-ternate-tingkatkan-patroli-di-titik-kumpul-masyarakat",
-      "title": "Operasi Pekat, Polres Ternate Tingkatkan Patroli di Titik Kumpul Masyarakat",
-      "summary": "Regional Oleh Irwan Djailan 18 jam yang lalu.",
-      "content_text": "Regional Oleh Irwan Djailan 18 jam yang lalu.",
-      "date_published": "2026-12-08T23:35:47Z",
-      "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b188314b0cd77.73277507.webp"
-    },
-    {
-      "id": "https://rri.co.id/ternate/regional/2964869/kolaborasi-pangdam-xxviiiimkr-dengan-ditjenpas-malut-hingga-asabri",
-      "url": "https://rri.co.id/ternate/regional/2964869/kolaborasi-pangdam-xxviiiimkr-dengan-ditjenpas-malut-hingga-asabri",
-      "title": "Kolaborasi Pangdam XXVIIII/Mkr dengan Ditjenpas Malut hingga Asabri",
-      "summary": "Regional Oleh Irwan Djailan 19 jam yang lalu.",
-      "content_text": "Regional Oleh Irwan Djailan 19 jam yang lalu.",
-      "date_published": "2026-12-08T22:35:47Z",
-      "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b1880679682d6.45205433.webp"
+      "id": "https://rri.co.id/ternate/info-pemda/2966026/bupati-halut-pimpin-rapat-persiapan-natal-nasional-gmki-2026",
+      "url": "https://rri.co.id/ternate/info-pemda/2966026/bupati-halut-pimpin-rapat-persiapan-natal-nasional-gmki-2026",
+      "title": "Bupati Halut Pimpin Rapat Persiapan Natal Nasional GMKI 2026",
+      "summary": "Info Pemda Oleh Noviyanti 1 hari yang lalu.",
+      "content_text": "Info Pemda Oleh Noviyanti 1 hari yang lalu.",
+      "date_published": "2026-12-09T05:35:00Z",
+      "image": "https://rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com/upload/berita/image/ternate/thumbs/sm_file_6b18e143ebe936.32999264.webp"
     }
   ]
 }
