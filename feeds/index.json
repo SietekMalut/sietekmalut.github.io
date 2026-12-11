@@ -1,6 +1,6 @@
 {
   "site": "https://sietekmalut.github.io",
-  "generated": "2026-12-11T00:07:04Z",
+  "generated": "2026-12-11T15:00:05Z",
   "count": 40,
   "feeds": [
     {
@@ -15,8 +15,8 @@
       "mode": "native",
       "language": "id",
       "items": 30,
-      "latest": "2026-12-11T07:02:00Z",
-      "updated": "2026-12-11T00:07:05Z",
+      "latest": "2026-12-11T18:47:00Z",
+      "updated": "2026-12-11T15:00:06Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -33,8 +33,8 @@
       "mode": "html",
       "language": "id",
       "items": 30,
-      "latest": "2026-12-11T00:07:04Z",
-      "updated": "2026-12-11T00:07:05Z",
+      "latest": "2026-12-11T14:42:05Z",
+      "updated": "2026-12-11T15:00:06Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -52,10 +52,10 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-11T00:05:04Z",
-      "updated": "2026-12-11T00:07:06Z",
+      "updated": "2026-12-11T15:00:05Z",
       "status": "ok",
-      "error": "",
-      "stale": false
+      "error": "tidak bisa menghubungi https://www.detik.com/: _ssl.c:994: The handshake operation timed out (feed lama dipertahankan)",
+      "stale": true
     },
     {
       "slug": "antaranews",
@@ -69,8 +69,8 @@
       "mode": "html",
       "language": "id",
       "items": 30,
-      "latest": "2026-12-10T16:07:04Z",
-      "updated": "2026-12-11T00:07:06Z",
+      "latest": "2026-12-11T14:45:05Z",
+      "updated": "2026-12-11T15:00:07Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -87,8 +87,8 @@
       "mode": "native",
       "language": "id",
       "items": 30,
-      "latest": "2026-12-10T14:50:00Z",
-      "updated": "2026-12-11T00:07:07Z",
+      "latest": "2026-12-11T06:18:00Z",
+      "updated": "2026-12-11T15:00:09Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -105,8 +105,8 @@
       "mode": "native",
       "language": "id",
       "items": 30,
-      "latest": "2026-12-10T23:57:00Z",
-      "updated": "2026-12-11T00:07:24Z",
+      "latest": "2026-12-11T14:56:00Z",
+      "updated": "2026-12-11T15:00:14Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -124,7 +124,7 @@
       "language": "id",
       "items": 22,
       "latest": "2026-12-07T13:05:00Z",
-      "updated": "2026-12-11T00:07:04Z",
+      "updated": "2026-12-11T15:00:05Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -142,7 +142,7 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-10T14:31:00Z",
-      "updated": "2026-12-11T00:07:08Z",
+      "updated": "2026-12-11T15:00:05Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -159,8 +159,8 @@
       "mode": "native",
       "language": "id",
       "items": 30,
-      "latest": "2026-12-10T08:42:00Z",
-      "updated": "2026-12-11T00:07:13Z",
+      "latest": "2026-12-11T09:37:00Z",
+      "updated": "2026-12-11T15:00:15Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -177,8 +177,8 @@
       "mode": "html",
       "language": "id",
       "items": 30,
-      "latest": "2026-12-10T00:00:00Z",
-      "updated": "2026-12-11T00:07:10Z",
+      "latest": "2026-12-11T00:00:00Z",
+      "updated": "2026-12-11T15:00:13Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -196,7 +196,7 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-11T00:00:00Z",
-      "updated": "2026-12-11T00:07:05Z",
+      "updated": "2026-12-11T15:00:06Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -214,9 +214,9 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-10T06:50:23Z",
-      "updated": "2026-12-11T00:07:04Z",
+      "updated": "2026-12-11T15:00:05Z",
       "status": "ok",
-      "error": "timeout saat mengambil https://rri.co.id/ternate (feed lama dipertahankan)",
+      "error": "HTTP 403 dari https://rri.co.id/ternate (feed lama dipertahankan)",
       "stale": true
     },
     {
@@ -231,8 +231,8 @@
       "mode": "native",
       "language": "id",
       "items": 30,
-      "latest": "2026-12-10T23:54:00Z",
-      "updated": "2026-12-11T00:07:12Z",
+      "latest": "2026-12-11T11:14:00Z",
+      "updated": "2026-12-11T15:00:12Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -250,7 +250,7 @@
       "language": "id",
       "items": 15,
       "latest": "2026-11-19T12:57:22Z",
-      "updated": "2026-12-11T00:07:04Z",
+      "updated": "2026-12-11T15:00:05Z",
       "status": "ok",
       "error": "HTTP 403 dari https://LidikPost.id (feed lama dipertahankan)",
       "stale": true
@@ -268,7 +268,7 @@
       "language": "id",
       "items": 10,
       "latest": "2026-11-20T10:53:38Z",
-      "updated": "2026-12-11T00:07:04Z",
+      "updated": "2026-12-11T15:00:05Z",
       "status": "ok",
       "error": "HTTP 403 dari https://salawaku.id (feed lama dipertahankan)",
       "stale": true
@@ -285,8 +285,8 @@
       "mode": "native",
       "language": "id",
       "items": 30,
-      "latest": "2026-12-10T23:49:00Z",
-      "updated": "2026-12-11T00:07:14Z",
+      "latest": "2026-12-11T11:09:00Z",
+      "updated": "2026-12-11T15:00:13Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -303,8 +303,8 @@
       "mode": "html",
       "language": "id",
       "items": 30,
-      "latest": "2026-12-10T00:00:00Z",
-      "updated": "2026-12-11T00:07:21Z",
+      "latest": "2026-12-11T00:00:00Z",
+      "updated": "2026-12-11T15:00:22Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -322,10 +322,10 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-10T23:18:00Z",
-      "updated": "2026-12-11T00:07:15Z",
+      "updated": "2026-12-11T15:00:05Z",
       "status": "ok",
-      "error": "",
-      "stale": false
+      "error": "tidak ada artikel yang bisa diekstrak (halaman mungkin butuh JavaScript) (feed lama dipertahankan)",
+      "stale": true
     },
     {
       "slug": "marahainews-id",
@@ -339,8 +339,8 @@
       "mode": "native",
       "language": "id",
       "items": 30,
-      "latest": "2026-12-10T11:15:00Z",
-      "updated": "2026-12-11T00:07:10Z",
+      "latest": "2026-12-11T14:21:00Z",
+      "updated": "2026-12-11T15:00:13Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -358,7 +358,7 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-10T06:58:00Z",
-      "updated": "2026-12-11T00:07:04Z",
+      "updated": "2026-12-11T15:00:05Z",
       "status": "ok",
       "error": "tidak bisa menghubungi https://seputarmalut.id: [Errno 104] Connection reset by peer (feed lama dipertahankan)",
       "stale": true
@@ -375,8 +375,8 @@
       "mode": "html",
       "language": "id",
       "items": 30,
-      "latest": "2026-12-10T00:00:00Z",
-      "updated": "2026-12-11T00:07:18Z",
+      "latest": "2026-12-11T00:00:00Z",
+      "updated": "2026-12-11T15:00:18Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -393,8 +393,8 @@
       "mode": "native",
       "language": "id",
       "items": 30,
-      "latest": "2026-12-10T11:59:00Z",
-      "updated": "2026-12-11T00:07:14Z",
+      "latest": "2026-12-11T10:59:00Z",
+      "updated": "2026-12-11T15:00:15Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -411,8 +411,8 @@
       "mode": "native",
       "language": "id",
       "items": 30,
-      "latest": "2026-12-10T10:41:00Z",
-      "updated": "2026-12-11T00:07:15Z",
+      "latest": "2026-12-11T11:11:00Z",
+      "updated": "2026-12-11T15:00:15Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -426,11 +426,11 @@
       "site_url": "https://www.wartarepublik.com",
       "xml_url": "https://sietekmalut.github.io/feeds/warta-republik.xml",
       "json_url": "https://sietekmalut.github.io/feeds/warta-republik.json",
-      "mode": "native",
+      "mode": "html",
       "language": "id",
       "items": 30,
-      "latest": "2026-12-10T22:41:43Z",
-      "updated": "2026-12-11T00:07:15Z",
+      "latest": "2026-12-10T22:41:00Z",
+      "updated": "2026-12-11T15:00:05Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -438,17 +438,17 @@
     {
       "slug": "bacarita-malut",
       "name": "Bacarita Malut",
-      "title": "Bacarita Malut » BACA BERITAMU",
+      "title": "Bacarita Malut",
       "description": "BACA BERITAMU",
       "source_url": "https://bacaritamalut.com/",
       "site_url": "https://bacaritamalut.com",
       "xml_url": "https://sietekmalut.github.io/feeds/bacarita-malut.xml",
       "json_url": "https://sietekmalut.github.io/feeds/bacarita-malut.json",
-      "mode": "html",
+      "mode": "native",
       "language": "id",
       "items": 30,
-      "latest": "2026-12-10T11:39:25Z",
-      "updated": "2026-12-11T00:07:18Z",
+      "latest": "2026-12-10T11:39:00Z",
+      "updated": "2026-12-11T15:00:05Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -466,7 +466,7 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-10T00:00:00Z",
-      "updated": "2026-12-11T00:07:20Z",
+      "updated": "2026-12-11T15:00:05Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -483,8 +483,8 @@
       "mode": "html",
       "language": "id",
       "items": 30,
-      "latest": "2026-12-10T21:44:57Z",
-      "updated": "2026-12-11T00:07:17Z",
+      "latest": "2026-12-11T12:52:54Z",
+      "updated": "2026-12-11T15:00:17Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -502,7 +502,7 @@
       "language": "id",
       "items": 10,
       "latest": "2026-10-01T12:28:00Z",
-      "updated": "2026-12-11T00:07:04Z",
+      "updated": "2026-12-11T15:00:05Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -519,8 +519,8 @@
       "mode": "native",
       "language": "id",
       "items": 30,
-      "latest": "2026-12-10T14:07:00Z",
-      "updated": "2026-12-11T00:07:25Z",
+      "latest": "2026-12-11T12:42:00Z",
+      "updated": "2026-12-11T15:00:25Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -537,8 +537,8 @@
       "mode": "native",
       "language": "id",
       "items": 30,
-      "latest": "2026-12-10T08:57:00Z",
-      "updated": "2026-12-11T00:07:21Z",
+      "latest": "2026-12-11T13:38:00Z",
+      "updated": "2026-12-11T15:00:22Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -554,9 +554,9 @@
       "json_url": "https://sietekmalut.github.io/feeds/radar-malut.json",
       "mode": "native",
       "language": "id",
-      "items": 12,
-      "latest": "2026-12-07T05:57:00Z",
-      "updated": "2026-12-11T00:07:04Z",
+      "items": 13,
+      "latest": "2026-12-11T09:23:00Z",
+      "updated": "2026-12-11T15:00:23Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -573,8 +573,8 @@
       "mode": "html",
       "language": "id",
       "items": 30,
-      "latest": "2026-12-09T00:00:00Z",
-      "updated": "2026-12-11T00:07:04Z",
+      "latest": "2026-12-11T00:00:00Z",
+      "updated": "2026-12-11T15:00:30Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -590,9 +590,9 @@
       "json_url": "https://sietekmalut.github.io/feeds/mimbar-kieraha.json",
       "mode": "native",
       "language": "id",
-      "items": 27,
-      "latest": "2026-12-08T13:09:00Z",
-      "updated": "2026-12-11T00:07:04Z",
+      "items": 28,
+      "latest": "2026-12-11T04:28:56Z",
+      "updated": "2026-12-11T15:00:21Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -610,7 +610,7 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-05T07:34:59Z",
-      "updated": "2026-12-11T00:07:04Z",
+      "updated": "2026-12-11T15:00:05Z",
       "status": "ok",
       "error": "tidak ada artikel yang bisa diekstrak (halaman mungkin butuh JavaScript) (feed lama dipertahankan)",
       "stale": true
@@ -628,7 +628,7 @@
       "language": "id",
       "items": 17,
       "latest": "2026-12-10T10:28:00Z",
-      "updated": "2026-12-11T00:07:24Z",
+      "updated": "2026-12-11T15:00:05Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -646,7 +646,7 @@
       "language": "id",
       "items": 1,
       "latest": "2026-12-05T05:59:50Z",
-      "updated": "2026-12-11T00:07:04Z",
+      "updated": "2026-12-11T15:00:05Z",
       "status": "ok",
       "error": "HTTP 400 dari https://www.facebook.com/groups/539331537140165 (feed lama dipertahankan)",
       "stale": true
@@ -663,8 +663,8 @@
       "mode": "native",
       "language": "id",
       "items": 30,
-      "latest": "2026-12-11T07:02:00Z",
-      "updated": "2026-12-11T00:07:22Z",
+      "latest": "2026-12-11T19:00:00Z",
+      "updated": "2026-12-11T15:00:23Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -681,11 +681,11 @@
       "mode": "html",
       "language": "id",
       "items": 30,
-      "latest": "2026-12-07T18:10:20Z",
-      "updated": "2026-12-11T00:07:04Z",
+      "latest": "2026-12-11T14:56:05Z",
+      "updated": "2026-12-11T15:00:24Z",
       "status": "ok",
-      "error": "tidak bisa menghubungi https://detik.com: _ssl.c:994: The handshake operation timed out (feed lama dipertahankan)",
-      "stale": true
+      "error": "",
+      "stale": false
     },
     {
       "slug": "usman-sergi",
@@ -700,7 +700,7 @@
       "language": "id",
       "items": 1,
       "latest": "2026-12-05T06:07:42Z",
-      "updated": "2026-12-11T00:07:04Z",
+      "updated": "2026-12-11T15:00:05Z",
       "status": "ok",
       "error": "HTTP 400 dari https://www.facebook.com/usman.sergi.2025/ (feed lama dipertahankan)",
       "stale": true
@@ -717,8 +717,8 @@
       "mode": "html",
       "language": "id",
       "items": 30,
-      "latest": "2026-12-10T09:19:04Z",
-      "updated": "2026-12-11T00:07:31Z",
+      "latest": "2026-12-11T08:51:59Z",
+      "updated": "2026-12-11T15:00:28Z",
       "status": "ok",
       "error": "",
       "stale": false
