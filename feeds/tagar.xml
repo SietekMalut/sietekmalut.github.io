@@ -5,11 +5,21 @@
     <link>https://www.tagar.id</link>
     <description>Situs berita online Indonesia Tagar News, sajikan kabar terkini dari Jakarta dan daerah, beragam rubrik dan cerita menarik.</description>
     <language>id</language>
-    <lastBuildDate>Mon, 14 Dec 2026 01:54:04 GMT</lastBuildDate>
-    <pubDate>Mon, 14 Dec 2026 00:19:00 GMT</pubDate>
+    <lastBuildDate>Mon, 14 Dec 2026 16:46:02 GMT</lastBuildDate>
+    <pubDate>Mon, 14 Dec 2026 07:57:00 GMT</pubDate>
     <ttl>30</ttl>
     <generator>SietekMalut RSS Feed Generator</generator>
     <atom:link href="https://sietekmalut.github.io/feeds/tagar.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cari Tempat Top Up Game yang Lengkap? IndoTopup Punya Beragam Pilihan untuk Gamer Indonesia</title>
+      <link>https://www.tagar.id/cari-tempat-top-up-game-yang-lengkap-indotopup-punya-beragam-pilihan-untuk-gamer-indonesia</link>
+      <guid isPermaLink="false">https://www.tagar.id/cari-tempat-top-up-game-yang-lengkap-indotopup-punya-beragam-pilihan-untuk-gamer-indonesia</guid>
+      <pubDate>Mon, 14 Dec 2026 07:57:00 GMT</pubDate>
+      <description>Aktivitas bermain game saat ini tidak hanya berkaitan dengan menyelesaikan misi atau memenangkan pertandingan. Banyak permainan juga menghadirkan berbagai fitur tambahan yang dapat diakses melalui pembelian digital.</description>
+      <dc:creator>Mila Yefriza</dc:creator>
+      <category>Teknologi</category>
+      <enclosure url="https://www.tagar.id/uploads/2026/12/14/1797235061462-65781a38f0a0d-edited.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>Arsenal Menang Telak Atas Bournemouth di Liga Premier Inggris 2026/2027</title>
       <link>https://www.tagar.id/arsenal-menang-telak-atas-bournemouth-di-liga-premier-inggris-2026-2027</link>
@@ -299,16 +309,6 @@
       <dc:creator>Syaiful W Harahap</dc:creator>
       <category>Bola</category>
       <enclosure url="https://www.tagar.id/uploads/2026/12/07/1796600190184-sundulan-gabriel-edited.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Bagaimana AI Mengubah Cara Karyawan di Kantor Berkolaborasi</title>
-      <link>https://www.tagar.id/bagaimana-ai-mengubah-cara-karyawan-di-kantor-berkolaborasi</link>
-      <guid isPermaLink="false">https://www.tagar.id/bagaimana-ai-mengubah-cara-karyawan-di-kantor-berkolaborasi</guid>
-      <pubDate>Fri, 04 Dec 2026 16:01:00 GMT</pubDate>
-      <description>AI bukan lagi sekadar alat bantu produktivitas, tetapi telah menjadi katalis yang mengubah cara tim berkolaborasi, berbagi informasi, dan mengambil keputusan.</description>
-      <dc:creator>Mila Yefriza</dc:creator>
-      <category>Teknologi</category>
-      <enclosure url="https://www.tagar.id/uploads/2026/12/04/1796400088236-unnamed-1-edited.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
