@@ -7,13 +7,192 @@
   "language": "id",
   "items": [
     {
+      "id": "https://www.antaranews.com/berita/5924624/pertamina-siagakan-spbu-modular-di-ruas-tol-fungsional-yogyakarta",
+      "url": "https://www.antaranews.com/berita/5924624/pertamina-siagakan-spbu-modular-di-ruas-tol-fungsional-yogyakarta",
+      "title": "Pertamina siagakan SPBU modular di ruas tol fungsional Yogyakarta",
+      "summary": "3 jam lalu",
+      "content_text": "3 jam lalu",
+      "date_published": "2026-12-16T14:36:36Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/16/IMG_20261216_202736.jpg"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5924600/bakom-ajak-siswa-sma-unggul-garuda-ceritakan-indonesia-lewat-tulisan",
+      "url": "https://www.antaranews.com/berita/5924600/bakom-ajak-siswa-sma-unggul-garuda-ceritakan-indonesia-lewat-tulisan",
+      "title": "Bakom ajak siswa SMA Unggul Garuda ceritakan Indonesia lewat tulisan",
+      "summary": "3 jam lalu",
+      "content_text": "3 jam lalu",
+      "date_published": "2026-12-16T14:36:36Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/16/1000499295.jpg"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5924546/wamenesdmgeomarin-v-buka-peluang-perluas-layanan-survei-migas",
+      "url": "https://www.antaranews.com/berita/5924546/wamenesdmgeomarin-v-buka-peluang-perluas-layanan-survei-migas",
+      "title": "Wamen ESDM: Geomarin V buka peluang perluas layanan survei migas",
+      "summary": "4 jam lalu",
+      "content_text": "4 jam lalu",
+      "date_published": "2026-12-16T13:36:36Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/16/WhatsApp-Image-2026-12-16-at-12.08.39.jpeg"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5924459/ahy-motivasi-410-siswa-sekolah-rakyat-pacitan",
+      "url": "https://www.antaranews.com/berita/5924459/ahy-motivasi-410-siswa-sekolah-rakyat-pacitan",
+      "title": "AHY motivasi 410 siswa Sekolah Rakyat Pacitan",
+      "summary": "4 jam lalu",
+      "content_text": "4 jam lalu",
+      "date_published": "2026-12-16T13:36:36Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/16/955536.jpg"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5924327/pln-percepat-pengembangan-energi-bersih-untuk-kemandirian-energi",
+      "url": "https://www.antaranews.com/berita/5924327/pln-percepat-pengembangan-energi-bersih-untuk-kemandirian-energi",
+      "title": "PLN percepat pengembangan energi bersih untuk kemandirian energi",
+      "summary": "5 jam lalu",
+      "content_text": "5 jam lalu",
+      "date_published": "2026-12-16T12:36:36Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/16/WhatsApp-Image-2026-12-16-at-17.53.05.jpeg"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5924240/prabowo-paparkan-capaian-pemerataan-listrik-dalam-ktt-g20",
+      "url": "https://www.antaranews.com/berita/5924240/prabowo-paparkan-capaian-pemerataan-listrik-dalam-ktt-g20",
+      "title": "Prabowo paparkan capaian pemerataan listrik dalam KTT G20",
+      "summary": "6 jam lalu",
+      "content_text": "6 jam lalu",
+      "date_published": "2026-12-16T11:36:36Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/16/IMG_5699.jpeg"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5924096/bi-intensifkan-pengendalian-inflasi-pangan-jelang-idulfitri-2027",
+      "url": "https://www.antaranews.com/berita/5924096/bi-intensifkan-pengendalian-inflasi-pangan-jelang-idulfitri-2027",
+      "title": "BI intensifkan pengendalian inflasi pangan jelang Idulfitri 2027",
+      "summary": "7 jam lalu",
+      "content_text": "7 jam lalu",
+      "date_published": "2026-12-16T10:36:36Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/16/1000248189.jpg"
+    },
+    {
+      "id": "https://www.antaranews.com/video/5924033/agribisnis-sapi-di-sumbawa-barat-perkuat-ketahanan-pangan-lokal",
+      "url": "https://www.antaranews.com/video/5924033/agribisnis-sapi-di-sumbawa-barat-perkuat-ketahanan-pangan-lokal",
+      "title": "Agribisnis sapi di Sumbawa Barat perkuat ketahanan pangan lokal",
+      "summary": "7 jam lalu",
+      "content_text": "7 jam lalu",
+      "date_published": "2026-12-16T10:36:36Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/AGRIBISNIS-SAPI-DI-SUMBAWA-BARAT-PERKUAT-KETAHANAN-PANGAN-LOKAL.jpg"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5924069/mind-id-brin-perkuat-riset-untuk-hilirisasi-berkelanjutan",
+      "url": "https://www.antaranews.com/berita/5924069/mind-id-brin-perkuat-riset-untuk-hilirisasi-berkelanjutan",
+      "title": "MIND ID-BRIN perkuat riset untuk hilirisasi berkelanjutan",
+      "summary": "7 jam lalu",
+      "content_text": "7 jam lalu",
+      "date_published": "2026-12-16T10:36:36Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/16/IMG-20261211-WA0042.jpg"
+    },
+    {
+      "id": "https://www.antaranews.com/video/5924012/bkkbn-sumbar-luncurkan-konseling-remaja-di-sekolah-rakyat",
+      "url": "https://www.antaranews.com/video/5924012/bkkbn-sumbar-luncurkan-konseling-remaja-di-sekolah-rakyat",
+      "title": "BKKBN Sumbar luncurkan konseling remaja di Sekolah Rakyat",
+      "summary": "7 jam lalu",
+      "content_text": "7 jam lalu",
+      "date_published": "2026-12-16T10:36:36Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/SANS_BKKBN-SUMBAR-LUNCURKAN-KONSELING-REMAJA-DI-SEKOLAH-RAKYAT.jpg"
+    },
+    {
+      "id": "https://www.antaranews.com/video/5923958/zulhas-13569-kopdes-merah-putih-sudah-beroperasi",
+      "url": "https://www.antaranews.com/video/5923958/zulhas-13569-kopdes-merah-putih-sudah-beroperasi",
+      "title": "Zulhas: 13.569 Kopdes Merah Putih sudah beroperasi",
+      "summary": "7 jam lalu",
+      "content_text": "7 jam lalu",
+      "date_published": "2026-12-16T10:36:36Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/ZULHAS-13.569-KOPDES-MERAH-PUTIH-SUDAH-BEROPERASI.jpg"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5923982/sppg-diingatkan-potensi-risiko-lantai-licin-di-area-kerja-dapur-mbg",
+      "url": "https://www.antaranews.com/berita/5923982/sppg-diingatkan-potensi-risiko-lantai-licin-di-area-kerja-dapur-mbg",
+      "title": "SPPG diingatkan potensi risiko lantai licin di area kerja dapur MBG",
+      "summary": "8 jam lalu",
+      "content_text": "8 jam lalu",
+      "date_published": "2026-12-16T09:36:36Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/16/1182051.jpg"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5923931/petrokimia-gresik-perkuat-tata-kelola-dukung-ketahanan-pangan",
+      "url": "https://www.antaranews.com/berita/5923931/petrokimia-gresik-perkuat-tata-kelola-dukung-ketahanan-pangan",
+      "title": "Petrokimia Gresik perkuat tata kelola dukung ketahanan pangan",
+      "summary": "8 jam lalu",
+      "content_text": "8 jam lalu",
+      "date_published": "2026-12-16T09:36:36Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/16/WhatsApp-Image-2026-12-16-at-16.01.57.jpeg"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5923865/indef-nilai-perlu-penataan-kebijakan-harga-gas-bumi",
+      "url": "https://www.antaranews.com/berita/5923865/indef-nilai-perlu-penataan-kebijakan-harga-gas-bumi",
+      "title": "INDEF nilai perlu penataan kebijakan harga gas bumi",
+      "summary": "8 jam lalu",
+      "content_text": "8 jam lalu",
+      "date_published": "2026-12-16T09:36:36Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2021/10/22/abra.jpg"
+    },
+    {
+      "id": "https://www.antaranews.com/video/5923790/bulog-jamin-bantuan-pangan-tepat-sasaran-dan-tuntas-sebelum-nataru",
+      "url": "https://www.antaranews.com/video/5923790/bulog-jamin-bantuan-pangan-tepat-sasaran-dan-tuntas-sebelum-nataru",
+      "title": "Bulog jamin bantuan pangan tepat sasaran dan tuntas sebelum Nataru",
+      "summary": "8 jam lalu",
+      "content_text": "8 jam lalu",
+      "date_published": "2026-12-16T09:36:36Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/BULOG-JAMIN-BANTUAN-PANGAN-TEPAT-SASARAN-DAN-TUNTAS-SEBELUM-NATARU.jpg"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5923751/petrokimia-gresik-siapkan-regenerasi-petani-lewat-inovasi-smk",
+      "url": "https://www.antaranews.com/berita/5923751/petrokimia-gresik-siapkan-regenerasi-petani-lewat-inovasi-smk",
+      "title": "Petrokimia Gresik siapkan regenerasi petani lewat inovasi SMK",
+      "summary": "9 jam lalu",
+      "content_text": "9 jam lalu",
+      "date_published": "2026-12-16T08:36:36Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/16/Perwakilan-Petrokimia-Gresik-bersama-para-juara-kategori-Inovasi-dan-Teknologi-Pertanian-dalam-acara-puncak-HARVESTION-2026-kompetisi-pertanian-yang-diikuti-74-SMK-se-Jawa-Timur.jpg.jpeg"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5923679/inovasi-pertamina-jatimbalinusperkuat-keandalan-pasokan-energi",
+      "url": "https://www.antaranews.com/berita/5923679/inovasi-pertamina-jatimbalinusperkuat-keandalan-pasokan-energi",
+      "title": "Inovasi Pertamina Jatimbalinus perkuat keandalan pasokan energi",
+      "summary": "9 jam lalu",
+      "content_text": "9 jam lalu",
+      "date_published": "2026-12-16T08:36:36Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/16/WhatsApp-Image-2026-12-10-at-08.18.05_2.jpeg"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5923664/esdm-harga-batu-bara-acuan-tembus-13648-dolar-as-per-ton",
+      "url": "https://www.antaranews.com/berita/5923664/esdm-harga-batu-bara-acuan-tembus-13648-dolar-as-per-ton",
+      "title": "ESDM: Harga batu bara acuan tembus 136,48 dolar AS per ton",
+      "summary": "10 jam lalu",
+      "content_text": "10 jam lalu",
+      "date_published": "2026-12-16T07:36:36Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/09/22/harga-batu-bara-acuan-periode.jpg"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5923643/menko-pangan-harap-30-ribu-kdkmp-beroperasi-setelah-lebaran-2027",
+      "url": "https://www.antaranews.com/berita/5923643/menko-pangan-harap-30-ribu-kdkmp-beroperasi-setelah-lebaran-2027",
+      "title": "Menko Pangan harap 30 ribu KDKMP beroperasi setelah Lebaran 2027",
+      "summary": "10 jam lalu",
+      "content_text": "10 jam lalu",
+      "date_published": "2026-12-16T07:36:36Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/16/1001682693.jpg"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5923625/pgn-layani-65-ribu-rumah-tangga-dengan-gas-bumi-di-surabaya-gresik",
+      "url": "https://www.antaranews.com/berita/5923625/pgn-layani-65-ribu-rumah-tangga-dengan-gas-bumi-di-surabaya-gresik",
+      "title": "PGN layani 65 ribu rumah tangga dengan gas bumi di Surabaya-Gresik",
+      "summary": "10 jam lalu",
+      "content_text": "10 jam lalu",
+      "date_published": "2026-12-16T07:36:36Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/16/WhatsApp-Image-2026-12-14-at-08.24.45.jpeg"
+    },
+    {
       "id": "https://www.antaranews.com/berita/5923505/pramono-lepas-armada-gerakan-pangan-murah-siap-jangkau-675-titik",
       "url": "https://www.antaranews.com/berita/5923505/pramono-lepas-armada-gerakan-pangan-murah-siap-jangkau-675-titik",
       "title": "Pramono lepas armada Gerakan Pangan Murah, siap jangkau 675 titik",
       "summary": "24 menit lalu",
       "content_text": "24 menit lalu",
-      "date_published": "2026-12-16T06:08:31Z",
-      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/16/IMG_4300.jpeg"
+      "date_published": "2026-12-16T06:08:00Z"
     },
     {
       "id": "https://www.antaranews.com/berita/5923415/wadirut-bulog-cek-pasar-di-kendari-pastikan-stok-beras-jelang-nataru",
@@ -21,8 +200,7 @@
       "title": "Wadirut Bulog cek pasar di Kendari pastikan stok beras jelang Nataru",
       "summary": "1 jam lalu",
       "content_text": "1 jam lalu",
-      "date_published": "2026-12-16T05:32:31Z",
-      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/16/IMG_2697.jpeg"
+      "date_published": "2026-12-16T05:32:00Z"
     },
     {
       "id": "https://www.antaranews.com/berita/5923367/bantuan-pemprov-gorontalo-perkuat-usaha-produktif-masyarakat-pohuwato",
@@ -30,8 +208,7 @@
       "title": "Bantuan Pemprov Gorontalo perkuat usaha produktif masyarakat Pohuwato",
       "summary": "2 jam lalu",
       "content_text": "2 jam lalu",
-      "date_published": "2026-12-16T04:32:31Z",
-      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/16/IMG_9689.jpeg"
+      "date_published": "2026-12-16T04:32:00Z"
     },
     {
       "id": "https://www.antaranews.com/berita/5923334/pemkot-mataram-pemanfaatan-kampung-nelayan-tunggu-penyerahan-dari-kkp",
@@ -39,8 +216,7 @@
       "title": "Pemkot Mataram: Pemanfaatan Kampung Nelayan tunggu penyerahan dari KKP",
       "summary": "2 jam lalu",
       "content_text": "2 jam lalu",
-      "date_published": "2026-12-16T04:32:31Z",
-      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/16/WhatsApp-Image-2026-07-17-at-15.04.07.jpeg"
+      "date_published": "2026-12-16T04:32:00Z"
     },
     {
       "id": "https://www.antaranews.com/berita/5923301/ikhtiar-perluas-akses-kualitas-infrastruktur-pendidikan",
@@ -48,8 +224,7 @@
       "title": "Ikhtiar perluas akses & kualitas infrastruktur pendidikan",
       "summary": "2 jam lalu",
       "content_text": "2 jam lalu",
-      "date_published": "2026-12-16T04:32:31Z",
-      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/12/111167.jpg"
+      "date_published": "2026-12-16T04:32:00Z"
     },
     {
       "id": "https://www.antaranews.com/berita/5923295/pelaku-industri-sawit-perkuat-komitmen-hilirisasi-pangan-dan-energi",
@@ -57,8 +232,7 @@
       "title": "Pelaku industri sawit perkuat komitmen hilirisasi pangan dan energi",
       "summary": "2 jam lalu",
       "content_text": "2 jam lalu",
-      "date_published": "2026-12-16T04:32:31Z",
-      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/16/abdughani.jpeg"
+      "date_published": "2026-12-16T04:32:00Z"
     },
     {
       "id": "https://www.antaranews.com/berita/5923220/pemkot-pontianak-hadirkan-8695-paket-sembako-subsidi",
@@ -66,8 +240,7 @@
       "title": "Pemkot Pontianak hadirkan 8.695 paket sembako subsidi",
       "summary": "3 jam lalu",
       "content_text": "3 jam lalu",
-      "date_published": "2026-12-16T03:32:31Z",
-      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/16/IMG-20261216-WA0004.jpg"
+      "date_published": "2026-12-16T03:32:00Z"
     },
     {
       "id": "https://www.antaranews.com/berita/5923208/ri-diminta-lebih-aktif-berperan-penetapan-standar-global-minyak-nabati",
@@ -75,8 +248,7 @@
       "title": "RI diminta lebih aktif berperan penetapan standar global minyak nabati",
       "summary": "3 jam lalu",
       "content_text": "3 jam lalu",
-      "date_published": "2026-12-16T03:32:31Z",
-      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/16/paganini.jpeg"
+      "date_published": "2026-12-16T03:32:00Z"
     },
     {
       "id": "https://www.antaranews.com/berita/5923202/pertamina-sumbagsel-perkuat-layanan-energi-hadapi-nataru",
@@ -84,8 +256,7 @@
       "title": "Pertamina Sumbagsel perkuat layanan energi hadapi Nataru",
       "summary": "3 jam lalu",
       "content_text": "3 jam lalu",
-      "date_published": "2026-12-16T03:32:31Z",
-      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/16/pertamina.jpg"
+      "date_published": "2026-12-16T03:32:00Z"
     },
     {
       "id": "https://www.antaranews.com/berita/5923157/pkp-catat-capaian-18-juta-unit-rumah-di-2025-hingga-11-desember-2026",
@@ -93,178 +264,7 @@
       "title": "PKP catat capaian 1,8 Juta unit rumah di 2025 hingga 11 Desember 2026",
       "summary": "4 jam lalu",
       "content_text": "4 jam lalu",
-      "date_published": "2026-12-16T02:32:31Z",
-      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/16/rumah-rame-800x445_1.jpg"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5923064/pertamina-pastikan-ketahanan-stok-bbm-lpg-jatimbalinus-hingga-47-hari",
-      "url": "https://www.antaranews.com/berita/5923064/pertamina-pastikan-ketahanan-stok-bbm-lpg-jatimbalinus-hingga-47-hari",
-      "title": "Pertamina pastikan ketahanan stok BBM-LPG Jatimbalinus hingga 47 hari",
-      "summary": "6 jam lalu",
-      "content_text": "6 jam lalu",
-      "date_published": "2026-12-16T00:32:31Z",
-      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/16/IMG-20261216-WA0007.jpg"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5923061/energi-hijau-dan-ketahanan-energi",
-      "url": "https://www.antaranews.com/berita/5923061/energi-hijau-dan-ketahanan-energi",
-      "title": "Energi hijau dan ketahanan energi",
-      "summary": "6 jam lalu",
-      "content_text": "6 jam lalu",
-      "date_published": "2026-12-16T00:32:31Z",
-      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/09/plts-atap-dominasi-kapasitas-terpasang-2925943.jpg"
-    },
-    {
-      "id": "https://www.antaranews.com/video/5922917/pertamina-patra-niaga-tanggapi-isu-kenaikan-harga-bbm-pada-2027",
-      "url": "https://www.antaranews.com/video/5922917/pertamina-patra-niaga-tanggapi-isu-kenaikan-harga-bbm-pada-2027",
-      "title": "Pertamina Patra Niaga tanggapi isu kenaikan harga BBM pada 2027",
-      "summary": "13 jam lalu",
-      "content_text": "13 jam lalu",
-      "date_published": "2026-12-15T17:32:31Z",
-      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/Screenshot-2026-12-15-232409.jpg"
-    },
-    {
-      "id": "https://www.antaranews.com/video/5922872/kodam-bukit-barisan-terima-sarpras-dan-perlengkapan-kdkmp",
-      "url": "https://www.antaranews.com/video/5922872/kodam-bukit-barisan-terima-sarpras-dan-perlengkapan-kdkmp",
-      "title": "Kodam Bukit Barisan terima sarpras dan perlengkapan KDKMP",
-      "summary": "14 jam lalu",
-      "content_text": "14 jam lalu",
-      "date_published": "2026-12-15T16:32:31Z",
-      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/Screenshot-2026-12-15-222714.jpg"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5922881/kemendag-kirim-lima-kontainer-minyakita-ke-indonesia-timur",
-      "url": "https://www.antaranews.com/berita/5922881/kemendag-kirim-lima-kontainer-minyakita-ke-indonesia-timur",
-      "title": "Kemendag kirim lima kontainer Minyakita ke Indonesia timur",
-      "summary": "14 jam lalu",
-      "content_text": "14 jam lalu",
-      "date_published": "2026-12-15T16:32:31Z",
-      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/15/IMG_4794.jpeg"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5922869/pemprov-kalsel-dorong-pemanfaatan-telur-itik-lokal-untuk-program-mbg",
-      "url": "https://www.antaranews.com/berita/5922869/pemprov-kalsel-dorong-pemanfaatan-telur-itik-lokal-untuk-program-mbg",
-      "title": "Pemprov Kalsel dorong pemanfaatan telur itik lokal untuk Program MBG",
-      "summary": "15 jam lalu",
-      "content_text": "15 jam lalu",
-      "date_published": "2026-12-15T15:32:31Z",
-      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/15/IMG_7382.jpeg"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5922800/menko-pm-1001-pasar-rakyat-perluas-akses-pasar-umkm",
-      "url": "https://www.antaranews.com/berita/5922800/menko-pm-1001-pasar-rakyat-perluas-akses-pasar-umkm",
-      "title": "Menko PM: 1001 Pasar Rakyat perluas akses pasar UMKM",
-      "summary": "16 jam lalu",
-      "content_text": "16 jam lalu",
-      "date_published": "2026-12-15T14:32:31Z",
-      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/15/1002139052.jpg"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5922773/komnas-ham-apresiasi-capaian-slhs-mbg-dan-dorong-pengawasan-berlapis",
-      "url": "https://www.antaranews.com/berita/5922773/komnas-ham-apresiasi-capaian-slhs-mbg-dan-dorong-pengawasan-berlapis",
-      "title": "Komnas HAM apresiasi capaian SLHS MBG dan dorong pengawasan berlapis",
-      "summary": "16 jam lalu",
-      "content_text": "16 jam lalu",
-      "date_published": "2026-12-15T14:32:31Z",
-      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/01/bgn-pastikan-semua-dapur-mbg-kantongi-slhs-2918935.jpg"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5922758/tbs-sabet-penghargaan-eeti-2026-atas-transformasi-bisnis-berkelanjutan",
-      "url": "https://www.antaranews.com/berita/5922758/tbs-sabet-penghargaan-eeti-2026-atas-transformasi-bisnis-berkelanjutan",
-      "title": "TBS sabet penghargaan EETI 2026 atas transformasi bisnis berkelanjutan",
-      "summary": "16 jam lalu",
-      "content_text": "16 jam lalu",
-      "date_published": "2026-12-15T14:32:31Z",
-      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/15/WhatsApp-Image-2026-10-30-at-2.24.27-PM.jpeg"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5922677/pertamina-pastikan-layanan-energi-selama-satgas-nataru-idul-fitri",
-      "url": "https://www.antaranews.com/berita/5922677/pertamina-pastikan-layanan-energi-selama-satgas-nataru-idul-fitri",
-      "title": "Pertamina pastikan layanan energi selama Satgas Nataru-Idul Fitri",
-      "summary": "17 jam lalu",
-      "content_text": "17 jam lalu",
-      "date_published": "2026-12-15T13:32:31Z",
-      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/15/946867.jpg"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5922461/wamentan-alim-maksimalkan-kedelai-dan-bawang-putih-agar-swasembada",
-      "url": "https://www.antaranews.com/berita/5922461/wamentan-alim-maksimalkan-kedelai-dan-bawang-putih-agar-swasembada",
-      "title": "Wamentan Alim maksimalkan kedelai dan bawang putih agar swasembada",
-      "summary": "1 jam lalu",
-      "content_text": "1 jam lalu",
-      "date_published": "2026-12-15T12:08:00Z"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5922440/pertamina-catat-produksi-pertalite-naik-92-persen",
-      "url": "https://www.antaranews.com/berita/5922440/pertamina-catat-produksi-pertalite-naik-92-persen",
-      "title": "Pertamina catat produksi pertalite naik 9,2 persen",
-      "summary": "1 jam lalu",
-      "content_text": "1 jam lalu",
-      "date_published": "2026-12-15T12:08:00Z"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5922314/petugas-bandara-pekanbaru-sita-hampir-3-kg-sabu-sabu-dari-penumpang",
-      "url": "https://www.antaranews.com/berita/5922314/petugas-bandara-pekanbaru-sita-hampir-3-kg-sabu-sabu-dari-penumpang",
-      "title": "Petugas Bandara Pekanbaru sita hampir 3 kg sabu-sabu dari penumpang",
-      "summary": "2 jam lalu",
-      "content_text": "2 jam lalu",
-      "date_published": "2026-12-15T11:08:00Z"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5922290/pln-siagakan-2232-personel-antisipasi-bencana-di-sulselrabar",
-      "url": "https://www.antaranews.com/berita/5922290/pln-siagakan-2232-personel-antisipasi-bencana-di-sulselrabar",
-      "title": "PLN siagakan 2.232 personel antisipasi bencana di Sulselrabar",
-      "summary": "2 jam lalu",
-      "content_text": "2 jam lalu",
-      "date_published": "2026-12-15T11:08:00Z"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5922236/kemenkop-siapkan-sistem-informasi-manajemen-koperasi-nasional-di-2027",
-      "url": "https://www.antaranews.com/berita/5922236/kemenkop-siapkan-sistem-informasi-manajemen-koperasi-nasional-di-2027",
-      "title": "Kemenkop siapkan sistem informasi manajemen koperasi nasional di 2027",
-      "summary": "2 jam lalu",
-      "content_text": "2 jam lalu",
-      "date_published": "2026-12-15T11:08:00Z"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5922203/pertamina-antisipasi-konser-bts-picu-puncak-arus-transportasi-nataru",
-      "url": "https://www.antaranews.com/berita/5922203/pertamina-antisipasi-konser-bts-picu-puncak-arus-transportasi-nataru",
-      "title": "Pertamina antisipasi konser BTS picu puncak arus transportasi Nataru",
-      "summary": "2 jam lalu",
-      "content_text": "2 jam lalu",
-      "date_published": "2026-12-15T11:08:00Z"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5922197/nikel-untuk-masa-depan-kemaritiman-indonesia",
-      "url": "https://www.antaranews.com/berita/5922197/nikel-untuk-masa-depan-kemaritiman-indonesia",
-      "title": "Nikel untuk masa depan kemaritiman Indonesia",
-      "summary": "2 jam lalu",
-      "content_text": "2 jam lalu",
-      "date_published": "2026-12-15T11:08:00Z"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5922143/kemenkop-catat-13-ribu-dari-32-ribu-kdkmp-sudah-beroperasi",
-      "url": "https://www.antaranews.com/berita/5922143/kemenkop-catat-13-ribu-dari-32-ribu-kdkmp-sudah-beroperasi",
-      "title": "Kemenkop catat 13 ribu dari 32 ribu KDKMP sudah beroperasi",
-      "summary": "3 jam lalu",
-      "content_text": "3 jam lalu",
-      "date_published": "2026-12-15T10:08:00Z"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5922116/jabar-gelar-opadi-15-18-desember-2026-dengan-harga-tebusan-rp50000",
-      "url": "https://www.antaranews.com/berita/5922116/jabar-gelar-opadi-15-18-desember-2026-dengan-harga-tebusan-rp50000",
-      "title": "Jabar gelar Opadi 15-18 Desember 2026 dengan harga tebusan Rp50.000",
-      "summary": "3 jam lalu",
-      "content_text": "3 jam lalu",
-      "date_published": "2026-12-15T10:08:00Z"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5922095/pln-tambah-kapasitas-pembangkit-10-mw-untuk-keandalan-listrik-sultra",
-      "url": "https://www.antaranews.com/berita/5922095/pln-tambah-kapasitas-pembangkit-10-mw-untuk-keandalan-listrik-sultra",
-      "title": "PLN tambah kapasitas pembangkit 10 MW untuk keandalan listrik Sultra",
-      "summary": "3 jam lalu",
-      "content_text": "3 jam lalu",
-      "date_published": "2026-12-15T10:08:00Z"
+      "date_published": "2026-12-16T02:32:00Z"
     }
   ]
 }
