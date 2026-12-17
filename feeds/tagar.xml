@@ -5,11 +5,21 @@
     <link>https://www.tagar.id</link>
     <description>Situs berita online Indonesia Tagar News, sajikan kabar terkini dari Jakarta dan daerah, beragam rubrik dan cerita menarik.</description>
     <language>id</language>
-    <lastBuildDate>Thu, 17 Dec 2026 10:34:04 GMT</lastBuildDate>
-    <pubDate>Thu, 17 Dec 2026 07:25:00 GMT</pubDate>
+    <lastBuildDate>Thu, 17 Dec 2026 16:56:29 GMT</lastBuildDate>
+    <pubDate>Thu, 17 Dec 2026 13:47:00 GMT</pubDate>
     <ttl>30</ttl>
     <generator>SietekMalut RSS Feed Generator</generator>
     <atom:link href="https://sietekmalut.github.io/feeds/tagar.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Artotel Cabin Bromo Hadirkan Perayaan Natal Dan Tahun Baru di Gunung Bromo</title>
+      <link>https://www.tagar.id/artotel-cabin-bromo-hadirkan-perayaan-natal-dan-tahun-baru-di-gunung-bromo</link>
+      <guid isPermaLink="false">https://www.tagar.id/artotel-cabin-bromo-hadirkan-perayaan-natal-dan-tahun-baru-di-gunung-bromo</guid>
+      <pubDate>Thu, 17 Dec 2026 13:47:00 GMT</pubDate>
+      <description>Menyambut momen liburan akhir tahun, ARTOTEL Cabin Bromo menghadirkan rangkaian perayaan Festive Season yang menggabungkan pengalaman menginap di tengah keindahan alam pegunungan</description>
+      <dc:creator>Mila Yefriza</dc:creator>
+      <category>Travel</category>
+      <enclosure url="https://www.tagar.id/uploads/2026/12/17/1797515241295-fix2-edited.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>DPD RI Perkuat Diplomasi Daerah, Perluas Peluang Kerja Sama Indonesia-Tiongkok</title>
       <link>https://www.tagar.id/dpd-ri-perkuat-diplomasi-daerah-perluas-peluang-kerja-sama-indonesia-tiongkok</link>
@@ -299,16 +309,6 @@
       <dc:creator>Mila Yefriza</dc:creator>
       <category>Nasional</category>
       <enclosure url="https://www.tagar.id/uploads/2026/12/10/1796913015244-1559378733-edited.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Liverpool Kandas di Kandang Ditekuk Porto Matchday 6 Liga Champions UEFA 2026/2027</title>
-      <link>https://www.tagar.id/liverpool-kandas-di-kandang-ditekuk-porto-matchday-6-liga-champions-uefa-2026-2027</link>
-      <guid isPermaLink="false">https://www.tagar.id/liverpool-kandas-di-kandang-ditekuk-porto-matchday-6-liga-champions-uefa-2026-2027</guid>
-      <pubDate>Wed, 09 Dec 2026 22:29:00 GMT</pubDate>
-      <description>Liverpool unggul terlebih dahulu tapi dibalas Porto untuk raih kemenangan</description>
-      <dc:creator>Syaiful W Harahap</dc:creator>
-      <category>Bola</category>
-      <enclosure url="https://www.tagar.id/uploads/2026/12/10/1796855361364-porto-edited.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

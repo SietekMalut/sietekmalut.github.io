@@ -7,12 +7,264 @@
   "language": "id",
   "items": [
     {
+      "id": "https://www.viva.co.id/bisnis/1951302-bank-bjb-gandeng-primajasa-dan-dubbs-bangun-ekosistem-logistik-berbasis-kendaraan-listrik",
+      "url": "https://www.viva.co.id/bisnis/1951302-bank-bjb-gandeng-primajasa-dan-dubbs-bangun-ekosistem-logistik-berbasis-kendaraan-listrik",
+      "title": "bank bjb Gandeng Primajasa dan Dubbs, Bangun Ekosistem Logistik Berbasis Kendaraan Listrik",
+      "summary": "bank bjb menggandeng Primajasa dan Dubbs membangun ekosistem logistik terintegrasi melalui kendaraan listrik, digitalisasi pembayaran, dan pembiayaan usaha.",
+      "content_text": "bank bjb menggandeng Primajasa dan Dubbs membangun ekosistem logistik terintegrasi melalui kendaraan listrik, digitalisasi pembayaran, dan pembiayaan usaha.",
+      "date_published": "2026-12-17T23:34:00Z",
+      "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/17/6b240e12de2c7-bank-bjb-gandeng-primajasa-dan-dubbs-kembangkan-ekosistem-logistik_gemini_665_374.jpg",
+      "tags": [
+        "bisnis"
+      ]
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1951301-daftar-lengkap-pemenang-anugerah-vivacoid-2026-ada-kapolri-suyudi-hingga-kang-dedi-mulyadi",
+      "url": "https://www.viva.co.id/berita/nasional/1951301-daftar-lengkap-pemenang-anugerah-vivacoid-2026-ada-kapolri-suyudi-hingga-kang-dedi-mulyadi",
+      "title": "Daftar Lengkap Pemenang Anugerah VIVA.co.id 2026, Ada Kapolri Suyudi hingga Kang Dedi Mulyadi",
+      "summary": "Sejumlah tokoh nasional, perusahaan, hingga lembaga dari berbagai sektor menerima penghargaan dalam Anugerah VIVA.co.id 2026. Nama-nama yang masuk dalam daftar penerima...",
+      "content_text": "Sejumlah tokoh nasional, perusahaan, hingga lembaga dari berbagai sektor menerima penghargaan dalam Anugerah VIVA.co.id 2026. Nama-nama yang masuk dalam daftar penerima...",
+      "date_published": "2026-12-17T23:25:00Z",
+      "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/17/6b240a5c4384a-trofi-anugerah-viva-2026_gemini_665_374.jpg",
+      "tags": [
+        "berita"
+      ]
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1951299-rupiah-tertekan-hingga-rp18400-per-dolar-as-pemerintah-andalkan-hilirisasi-dan-investasi",
+      "url": "https://www.viva.co.id/berita/nasional/1951299-rupiah-tertekan-hingga-rp18400-per-dolar-as-pemerintah-andalkan-hilirisasi-dan-investasi",
+      "title": "Rupiah Tertekan hingga Rp18.400 per Dolar AS, Pemerintah Andalkan Hilirisasi dan Investasi",
+      "summary": "Pemerintah semakin mempercepat hilirisasi dan industrialisasi untuk memperkuat fundamental rupiah di tengah tekanan nilai tukar dan dinamika ekonomi global.",
+      "content_text": "Pemerintah semakin mempercepat hilirisasi dan industrialisasi untuk memperkuat fundamental rupiah di tengah tekanan nilai tukar dan dinamika ekonomi global.",
+      "date_published": "2026-12-17T23:17:00Z",
+      "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/17/6b240aebc2247-pemerintah-kantongi-tujuh-kesepakatan-investasi-senilai-rp6256-triliun_gemini_665_374.jpg",
+      "tags": [
+        "berita"
+      ]
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1951298-el-nino-bikin-air-bersih-sulit-didapat-pemerintah-siapkan-solusi-untuk-ribuan-warga-tidore",
+      "url": "https://www.viva.co.id/berita/nasional/1951298-el-nino-bikin-air-bersih-sulit-didapat-pemerintah-siapkan-solusi-untuk-ribuan-warga-tidore",
+      "title": "El Nino Bikin Air Bersih Sulit Didapat, Pemerintah Siapkan Solusi untuk Ribuan Warga Tidore",
+      "summary": "Ribuan warga di Pulau Tidore, masih hadapi persoalan akses air bersih. Sebanyak 1.537 jiwa di Kelurahan Gurabunga dan Folarora masih mengandalkan penampungan air hujan.",
+      "content_text": "Ribuan warga di Pulau Tidore, masih hadapi persoalan akses air bersih. Sebanyak 1.537 jiwa di Kelurahan Gurabunga dan Folarora masih mengandalkan penampungan air hujan.",
+      "date_published": "2026-12-17T23:14:00Z",
+      "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2025/10/08/68e6109c5d1eb-ilustrasi-air-bersih_665_374.jpeg",
+      "tags": [
+        "berita"
+      ]
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1951297-bima-arya-ungkap-5-tingkatan-kepemimpinan-kepala-daerah-bupati-diminta-tak-berhenti-cari-pengakuan",
+      "url": "https://www.viva.co.id/berita/nasional/1951297-bima-arya-ungkap-5-tingkatan-kepemimpinan-kepala-daerah-bupati-diminta-tak-berhenti-cari-pengakuan",
+      "title": "Bima Arya Ungkap 5 Tingkatan Kepemimpinan Kepala Daerah, Bupati Diminta Tak Berhenti Cari Pengakuan",
+      "summary": "Wamendagri Bima Arya memaparkan ada lima tingkatan kepemimpinan kepala daerah dan serta mengajak para bupati memperkuat kolaborasi demi kemajuan daerah.",
+      "content_text": "Wamendagri Bima Arya memaparkan ada lima tingkatan kepemimpinan kepala daerah dan serta mengajak para bupati memperkuat kolaborasi demi kemajuan daerah.",
+      "date_published": "2026-12-17T23:08:00Z",
+      "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/17/6b24069b1a0b3-bima-arya-ajak-bupati-perkuat-kolaborasi-untuk-kemajuan-daerah_gemini_665_374.jpg",
+      "tags": [
+        "berita"
+      ]
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1951296-kemendagri-kerahkan-warga-hingga-tni-polri-bersihkan-8-kabupaten-di-aceh-pascabencana",
+      "url": "https://www.viva.co.id/berita/nasional/1951296-kemendagri-kerahkan-warga-hingga-tni-polri-bersihkan-8-kabupaten-di-aceh-pascabencana",
+      "title": "Kemendagri Kerahkan Warga hingga TNI-Polri Bersihkan 8 Kabupaten di Aceh Pascabencana",
+      "summary": "Kemendagri menggelar Gerakan Indonesia ASRI di delapan kabupaten Aceh dengan melibatkan warga, ASN, TNI, dan Polri untuk mempercepat pemulihan pascabencana.",
+      "content_text": "Kemendagri menggelar Gerakan Indonesia ASRI di delapan kabupaten Aceh dengan melibatkan warga, ASN, TNI, dan Polri untuk mempercepat pemulihan pascabencana.",
+      "date_published": "2026-12-17T22:56:00Z",
+      "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/17/6b2405e5776d1-kemendagri-gelar-gerakan-indonesia-asri-di-delapan-kabupaten-aceh_gemini_665_374.jpg",
+      "tags": [
+        "berita"
+      ]
+    },
+    {
+      "id": "https://www.viva.co.id/gaya-hidup/digilife/1951295-aset-digital-punya-banyak-fungsi-selain-untuk-jual-beli",
+      "url": "https://www.viva.co.id/gaya-hidup/digilife/1951295-aset-digital-punya-banyak-fungsi-selain-untuk-jual-beli",
+      "title": "Aset Digital Punya Banyak Fungsi Selain untuk Jual Beli",
+      "summary": "Aset digital bukan sekadar alat trading. Kenali lima fungsi lainnya, mulai dari pembayaran, bukti kepemilikan, perlindungan karya, identitas digital, hingga pelacakan.",
+      "content_text": "Aset digital bukan sekadar alat trading. Kenali lima fungsi lainnya, mulai dari pembayaran, bukti kepemilikan, perlindungan karya, identitas digital, hingga pelacakan.",
+      "date_published": "2026-12-17T22:24:00Z",
+      "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/03/02/69a58ae6a840e-ilustrasi-digitalisasi_gemini_665_374.jpg",
+      "tags": [
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "https://www.viva.co.id/gaya-hidup/digilife/1951294-jangan-buru-buru-beli-kamera-mahal-hp-zaman-sekarang-punya-7-fitur-ai-yang-bikin-melongo",
+      "url": "https://www.viva.co.id/gaya-hidup/digilife/1951294-jangan-buru-buru-beli-kamera-mahal-hp-zaman-sekarang-punya-7-fitur-ai-yang-bikin-melongo",
+      "title": "Jangan Buru-buru Beli Kamera Mahal! HP Zaman Sekarang Punya 7 Fitur AI yang Bikin Melongo",
+      "summary": "Kenali 7 fitur AI kamera HP, mulai dari pengenalan objek, mode malam, penghapus objek, hingga perbaikan foto buram. Simak manfaat dan batasannya sebelum membeli kamera.",
+      "content_text": "Kenali 7 fitur AI kamera HP, mulai dari pengenalan objek, mode malam, penghapus objek, hingga perbaikan foto buram. Simak manfaat dan batasannya sebelum membeli kamera.",
+      "date_published": "2026-12-17T21:30:00Z",
+      "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/07/15/6a577117c9a6f-ilustrasi-kamera-hp_gemini_665_374.jpg",
+      "tags": [
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1951292-rp8292-miliar-digelontorkan-untuk-industri-kecil-aceh-2221-usaha-terdampak-bencana-dibantu",
+      "url": "https://www.viva.co.id/berita/nasional/1951292-rp8292-miliar-digelontorkan-untuk-industri-kecil-aceh-2221-usaha-terdampak-bencana-dibantu",
+      "title": "Rp82,92 Miliar Digelontorkan untuk Industri Kecil Aceh, 2.221 Usaha Terdampak Bencana Dibantu",
+      "summary": "Pemerintah langsung menyalurkan bantuan Rp82,92 miliar untuk 2.221 industri kecil terdampak bencana di Aceh melalui pengadaan mesin dan bimbingan teknis.",
+      "content_text": "Pemerintah langsung menyalurkan bantuan Rp82,92 miliar untuk 2.221 industri kecil terdampak bencana di Aceh melalui pengadaan mesin dan bimbingan teknis.",
+      "date_published": "2026-12-17T21:17:00Z",
+      "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/17/6b23ee2e63ff8-satgas-prr-kawal-bantuan-rp8292-miliar-untuk-industri-kecil-aceh_gemini_665_374.jpg",
+      "tags": [
+        "berita"
+      ]
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1951290-dpr-sahkan-revisi-uu-pemerintahan-aceh-dana-otsus-dijamin-berlanjut-hingga-20-tahun",
+      "url": "https://www.viva.co.id/berita/nasional/1951290-dpr-sahkan-revisi-uu-pemerintahan-aceh-dana-otsus-dijamin-berlanjut-hingga-20-tahun",
+      "title": "DPR Sahkan Revisi UU Pemerintahan Aceh, Dana Otsus Dijamin Berlanjut hingga 20 Tahun",
+      "summary": "DPR secara resmi mengesahkan revisi UU Pemerintahan Aceh. Dana Otsus dipastikan berlanjut 20 tahun, mulai 2 persen pada 2027 dan naik menjadi 2,25 persen.",
+      "content_text": "DPR secara resmi mengesahkan revisi UU Pemerintahan Aceh. Dana Otsus dipastikan berlanjut 20 tahun, mulai 2 persen pada 2027 dan naik menjadi 2,25 persen.",
+      "date_published": "2026-12-17T21:05:00Z",
+      "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/17/6b23ebf09f5ed-dpr-setujui-perubahan-uu-pemerintahan-aceh_gemini_665_374.jpg",
+      "tags": [
+        "berita"
+      ]
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1951289-tito-larang-kepala-daerah-ke-luar-negeri-saat-nataru-ini-tanggal-dan-alasannya",
+      "url": "https://www.viva.co.id/berita/nasional/1951289-tito-larang-kepala-daerah-ke-luar-negeri-saat-nataru-ini-tanggal-dan-alasannya",
+      "title": "Tito Larang Kepala Daerah ke Luar Negeri saat Nataru, Ini Tanggal dan Alasannya",
+      "summary": "Mendagri Tito Karnavian dengan tegas melarang kepala daerah ke luar negeri pada 20 Desember 2026 hingga 6 Januari 2027 demi kesiapsiagaan menghadapi Nataru.",
+      "content_text": "Mendagri Tito Karnavian dengan tegas melarang kepala daerah ke luar negeri pada 20 Desember 2026 hingga 6 Januari 2027 demi kesiapsiagaan menghadapi Nataru.",
+      "date_published": "2026-12-17T21:00:00Z",
+      "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/17/6b23eab90f530-tito-karnavian-minta-kepala-daerah-siaga-selama-libur-nataru_gemini_665_374.jpg",
+      "tags": [
+        "berita"
+      ]
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1951287-wakapolda-babel-brigjen-murry-mirranda-jalani-patsus-di-mako-brimob-ada-apa",
+      "url": "https://www.viva.co.id/berita/nasional/1951287-wakapolda-babel-brigjen-murry-mirranda-jalani-patsus-di-mako-brimob-ada-apa",
+      "title": "Wakapolda Babel Brigjen Murry Mirranda Jalani Patsus di Mako Brimob, Ada Apa?",
+      "summary": "Wakapolda Bangka Belitung (Babel), Brigadir Jenderal (Brigjen) Polisi Murry Mirranda, tengah menjalani pemeriksaan etik oleh Divisi Profesi dan Pengamanan (Propam) Polri.",
+      "content_text": "Wakapolda Bangka Belitung (Babel), Brigadir Jenderal (Brigjen) Polisi Murry Mirranda, tengah menjalani pemeriksaan etik oleh Divisi Profesi dan Pengamanan (Propam) Polri.",
+      "date_published": "2026-12-17T21:00:00Z",
+      "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/11/17/6afc7917d31b6-karopenmas-divisi-humas-polri-brigjen-pol-trunoyudo-wisnu-andiko-kedua-dari-kiri_gemini_665_374.jpg",
+      "tags": [
+        "berita"
+      ]
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1951288-tito-luruskan-dana-rp5-miliar-per-desa-ternyata-bukan-uang-tunai-masuk-rekening-desa",
+      "url": "https://www.viva.co.id/berita/nasional/1951288-tito-luruskan-dana-rp5-miliar-per-desa-ternyata-bukan-uang-tunai-masuk-rekening-desa",
+      "title": "Tito Luruskan Dana Rp5 Miliar per Desa, Ternyata Bukan Uang Tunai Masuk Rekening Desa",
+      "summary": "Mendagri Tito Karnavian menjelaskan anggaran Rp5 miliar per desa bukan transfer tunai, melainkan akumulasi program pemerintah pusat senilai Rp472 triliun.",
+      "content_text": "Mendagri Tito Karnavian menjelaskan anggaran Rp5 miliar per desa bukan transfer tunai, melainkan akumulasi program pemerintah pusat senilai Rp472 triliun.",
+      "date_published": "2026-12-17T20:49:00Z",
+      "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/17/6b23e7e9b249b-tito-karnavian-luruskan-anggaran-rp5-miliar-per-desa_gemini_665_374.jpg",
+      "tags": [
+        "berita"
+      ]
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1951286-intervensi-mutasi-kapolresta-bengkulu-nasib-karier-irjen-abdul-karim-berakhir-di-ptdh",
+      "url": "https://www.viva.co.id/berita/nasional/1951286-intervensi-mutasi-kapolresta-bengkulu-nasib-karier-irjen-abdul-karim-berakhir-di-ptdh",
+      "title": "Intervensi Mutasi Kapolresta Bengkulu, Nasib Karier Irjen Abdul Karim Berakhir di PTDH",
+      "summary": "Mantan Kepala Divisi Profesi dan Pengamanan (Kadiv Propam) Polri, Irjen Abdul Karim, dijatuhi sanksi pemberhentian tidak dengan hormat (PTDH) atau dipecat dari Polri.",
+      "content_text": "Mantan Kepala Divisi Profesi dan Pengamanan (Kadiv Propam) Polri, Irjen Abdul Karim, dijatuhi sanksi pemberhentian tidak dengan hormat (PTDH) atau dipecat dari Polri.",
+      "date_published": "2026-12-17T20:25:00Z",
+      "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/17/6b23e17128cac-karopenmas-divisi-humas-polri-brigjen-pol-trunoyudo-wisnu-andiko-tengah_gemini_665_374.jpg",
+      "tags": [
+        "berita"
+      ]
+    },
+    {
+      "id": "https://www.viva.co.id/gaya-hidup/showbiz/1951270-inara-rusli-umbar-surat-penghentian-penyidikan-kasus-perzinaan-tegas-sudah-damai-dengan-wardatina-mawa",
+      "url": "https://www.viva.co.id/gaya-hidup/showbiz/1951270-inara-rusli-umbar-surat-penghentian-penyidikan-kasus-perzinaan-tegas-sudah-damai-dengan-wardatina-mawa",
+      "title": "Inara Rusli Umbar Surat Penghentian Penyidikan Kasus Perzinaan, Tegas Sudah Damai dengan Wardatina Mawa",
+      "summary": "Selebgram Inara Rusli sesumbar memamerkan surat penghentukan penyidikan kasus dugaan perzinaan yang dilaporkan oleh Wardatina Mawa untuknya dan Insanul Fahmi.",
+      "content_text": "Selebgram Inara Rusli sesumbar memamerkan surat penghentukan penyidikan kasus dugaan perzinaan yang dilaporkan oleh Wardatina Mawa untuknya dan Insanul Fahmi.",
+      "date_published": "2026-12-17T19:02:00Z",
+      "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/10/29/6ae2d90beb6ce-wardatina-mawa-dan-inara-rusli_gemini_665_374.jpg",
+      "tags": [
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "https://www.viva.co.id/berita/metro/1951285-bnpb-ingatkan-warga-jakarta-banjir-susulan-berpotensi-terjadi",
+      "url": "https://www.viva.co.id/berita/metro/1951285-bnpb-ingatkan-warga-jakarta-banjir-susulan-berpotensi-terjadi",
+      "title": "BNPB Ingatkan Warga Jakarta, Banjir Susulan Berpotensi Terjadi",
+      "summary": "Badan Nasional Penanggulangan Bencana (BNPB) mengingatkan masyarakat di wilayah DKI Jakarta untuk mewaspadai potensi banjir susulan. Baca artikel selengkapnya.",
+      "content_text": "Badan Nasional Penanggulangan Bencana (BNPB) mengingatkan masyarakat di wilayah DKI Jakarta untuk mewaspadai potensi banjir susulan. Baca artikel selengkapnya.",
+      "date_published": "2026-12-17T18:34:00Z",
+      "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2024/02/01/65bb2c035fd3e-bpbd-dki-mencapat-15-rt-masih-terendam-banjir-di-awal-februari-2024_665_374.jpeg",
+      "tags": [
+        "berita"
+      ]
+    },
+    {
+      "id": "https://www.viva.co.id/berita/nasional/1951284-mahendra-jaya-bongkar-titik-rawan-korupsi-daerah-pengawasan-anggaran-diminta-dimulai-dari-awal",
+      "url": "https://www.viva.co.id/berita/nasional/1951284-mahendra-jaya-bongkar-titik-rawan-korupsi-daerah-pengawasan-anggaran-diminta-dimulai-dari-awal",
+      "title": "Mahendra Jaya Bongkar Titik Rawan Korupsi Daerah, Pengawasan Anggaran Diminta Dimulai dari Awal",
+      "summary": "Mahendra Jaya kini mendorong pemda untuk mencegah korupsi sejak perencanaan program serta anggaran melalui penguatan APIP, SPIP, serta integrasi MCSP.",
+      "content_text": "Mahendra Jaya kini mendorong pemda untuk mencegah korupsi sejak perencanaan program serta anggaran melalui penguatan APIP, SPIP, serta integrasi MCSP.",
+      "date_published": "2026-12-17T18:29:00Z",
+      "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/17/6b23c75022710-sang-made-mahendra-jaya-dorong-pencegahan-korupsi-sejak-perencanaan-anggaran_gemini_665_374.jpg",
+      "tags": [
+        "berita"
+      ]
+    },
+    {
+      "id": "https://www.viva.co.id/otomotif/1951283-mobil-bekas-kilometer-rendah-belum-tentu-lebih-bagus-ini-alasannya",
+      "url": "https://www.viva.co.id/otomotif/1951283-mobil-bekas-kilometer-rendah-belum-tentu-lebih-bagus-ini-alasannya",
+      "title": "Mobil Bekas Kilometer Rendah Belum Tentu Lebih Bagus, Ini Alasannya",
+      "summary": "Mobil bekas dengan kilometer rendah belum tentu lebih bagus. Kenali faktor yang menentukan kondisi mobil sebelum membeli kendaraan bekas agar tidak rugi.",
+      "content_text": "Mobil bekas dengan kilometer rendah belum tentu lebih bagus. Kenali faktor yang menentukan kondisi mobil sebelum membeli kendaraan bekas agar tidak rugi.",
+      "date_published": "2026-12-17T18:04:00Z",
+      "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2020/03/13/5e6b85587696d-ilustrasi-mobil-bekas-untuk-pehobi_665_374.jpg",
+      "tags": [
+        "otomotif"
+      ]
+    },
+    {
+      "id": "https://www.viva.co.id/gaya-hidup/showbiz/1951267-park-min-young-dapat-masakan-spesial-dari-go-soo-ada-apa",
+      "url": "https://www.viva.co.id/gaya-hidup/showbiz/1951267-park-min-young-dapat-masakan-spesial-dari-go-soo-ada-apa",
+      "title": "Park Min Young Dapat Masakan Spesial dari Go Soo, Ada Apa?",
+      "summary": "\"Nine to Six\" telah merilis potongan gambar baru menjelang penayangan episode terbarunya. Terlihat potongan gambar Go Soo sedang memasak untuk Park Min Young.",
+      "content_text": "\"Nine to Six\" telah merilis potongan gambar baru menjelang penayangan episode terbarunya. Terlihat potongan gambar Go Soo sedang memasak untuk Park Min Young.",
+      "date_published": "2026-12-17T18:04:00Z",
+      "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2023/12/19/65816a7855212-park-min-young_665_374.jpg",
+      "tags": [
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "https://www.viva.co.id/otomotif/1951282-balap-mobil-drift-enggak-sekadar-mengandalkan-skill",
+      "url": "https://www.viva.co.id/otomotif/1951282-balap-mobil-drift-enggak-sekadar-mengandalkan-skill",
+      "title": "Balap Mobil Drift Enggak Sekadar Mengandalkan Skill",
+      "summary": "Balap mobil drift bukan sekadar mengandalkan skill pengemudi. Ban, setting kendaraan, dan konsistensi juga berperan penting di lintasan untuk bisa juara.",
+      "content_text": "Balap mobil drift bukan sekadar mengandalkan skill pengemudi. Ban, setting kendaraan, dan konsistensi juga berperan penting di lintasan untuk bisa juara.",
+      "date_published": "2026-12-17T17:35:00Z",
+      "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/17/6b23baaaaa78b-balap-mobil-drift_gemini_665_374.jpg",
+      "tags": [
+        "otomotif"
+      ]
+    },
+    {
+      "id": "https://www.viva.co.id/bisnis/1951281-ini-cara-dapat-promo-buy-2-get-1-tiket-cinema-xxi-pakai-bri-untuk-nonton-avengers",
+      "url": "https://www.viva.co.id/bisnis/1951281-ini-cara-dapat-promo-buy-2-get-1-tiket-cinema-xxi-pakai-bri-untuk-nonton-avengers",
+      "title": "Ini Cara Dapat Promo Buy 2 Get 1 Tiket Cinema XXI Pakai BRI untuk Nonton Avengers",
+      "summary": "Antusiasme terhadap film superhero kembali terasa di media sosial. Salah satu yang paling dinantikan adalah Avengers: Doomsday, yang membuat penggemar mulai",
+      "content_text": "Antusiasme terhadap film superhero kembali terasa di media sosial. Salah satu yang paling dinantikan adalah Avengers: Doomsday, yang membuat penggemar mulai",
+      "date_published": "2026-12-17T17:31:00Z",
+      "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2024/04/30/66308b7a468e5-cinema-xxi_665_374.jpg",
+      "tags": [
+        "bisnis"
+      ]
+    },
+    {
       "id": "https://www.viva.co.id/berita/nasional/1951280-sakit-hati-jadi-motif-pembunuhan-ibu-dan-anak-di-madiun-polisi-ungkap-aksi-ternyata-direncanakan",
       "url": "https://www.viva.co.id/berita/nasional/1951280-sakit-hati-jadi-motif-pembunuhan-ibu-dan-anak-di-madiun-polisi-ungkap-aksi-ternyata-direncanakan",
       "title": "Sakit Hati Jadi Motif Pembunuhan Ibu dan Anak di Madiun, Polisi Ungkap Aksi Ternyata Direncanakan",
       "summary": "Kasus pembunuhan sadis terhadap seorang perempuan bernama Dini Hardiyanti (30) dan anaknya, AGF (4), di Kota Madiun, Jawa Timur, mulai terungkap lebih jauh.",
       "content_text": "Kasus pembunuhan sadis terhadap seorang perempuan bernama Dini Hardiyanti (30) dan anaknya, AGF (4), di Kota Madiun, Jawa Timur, mulai terungkap lebih jauh.",
-      "date_published": "2026-12-17T14:30:00Z",
+      "date_published": "2026-12-17T17:30:00Z",
       "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2025/04/11/67f89cc9337ab-sadis-sopir-taksi-online-di-medan-dirampok-dan-dibunuh-mayatnya-dibuang-ke-langkat_665_374.jpg",
       "tags": [
         "berita"
@@ -24,7 +276,7 @@
       "title": "Di Tengah Kesibukan Merawat Anak, MBG Menjadi Dukungan bagi Firda",
       "summary": "Hari-hari Firda banyak dihabiskan di rumah. Sebagian besar waktunya tercurah untuk merawat Adnan, putranya yang berusia empat tahun dan membutuhkan pendampingan",
       "content_text": "Hari-hari Firda banyak dihabiskan di rumah. Sebagian besar waktunya tercurah untuk merawat Adnan, putranya yang berusia empat tahun dan membutuhkan pendampingan",
-      "date_published": "2026-12-17T14:18:00Z",
+      "date_published": "2026-12-17T17:18:00Z",
       "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/17/6b23b65c53a10-di-tengah-kesibukan-merawat-anak-mbg-menjadi-dukungan-bagi-firda_gemini_665_374.jpg",
       "tags": [
         "berita"
@@ -36,7 +288,7 @@
       "title": "Park Bo Gum Bakal Reuni dengan Suzy dalam Drama Baru",
       "summary": "Park Bo Gum dikabarkan akan kembali beradu akting dengan Suzy dalam sebuah drama baru bertajuk Nana and I. Keduanya pernah beradu akting dalam film Wonderland.",
       "content_text": "Park Bo Gum dikabarkan akan kembali beradu akting dengan Suzy dalam sebuah drama baru bertajuk Nana and I. Keduanya pernah beradu akting dalam film Wonderland.",
-      "date_published": "2026-12-17T14:00:00Z",
+      "date_published": "2026-12-17T17:00:00Z",
       "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/17/6b238c0a4a818-park-bo-gum-dan-suzy_gemini_665_374.jpg",
       "tags": [
         "lifestyle"
@@ -48,7 +300,7 @@
       "title": "Gratis Tanpa VPN! Link Live Streaming Persib Vs Johor Darul Ta'zim di ASEAN Club Championship",
       "summary": "Link live streaming gratis Persib vs JDT malam ini di ASEAN Club Championship 2026/2027 tanpa VPN. Cek jadwal kick-off, siaran TV, dan cara menonton laga.",
       "content_text": "Link live streaming gratis Persib vs JDT malam ini di ASEAN Club Championship 2026/2027 tanpa VPN. Cek jadwal kick-off, siaran TV, dan cara menonton laga.",
-      "date_published": "2026-12-17T13:02:00Z",
+      "date_published": "2026-12-17T16:02:00Z",
       "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/09/6b18edf928de8-persib-bandung_gemini_665_374.jpg",
       "tags": [
         "bola"
@@ -60,7 +312,7 @@
       "title": "Kaki dan Tangan Adly Fairuz Diborgol, Praktisi Hukum: Dia Penjahat Besar",
       "summary": "Praktisi hukum, Agustinus Nahak menanggapi soal alasan kaki dan tangan Adly Fairuz diborgol. Menurutnya hal tersebut sudah sangat tepat untuk dilakukan.",
       "content_text": "Praktisi hukum, Agustinus Nahak menanggapi soal alasan kaki dan tangan Adly Fairuz diborgol. Menurutnya hal tersebut sudah sangat tepat untuk dilakukan.",
-      "date_published": "2026-12-17T13:02:00Z",
+      "date_published": "2026-12-17T16:02:00Z",
       "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/16/6b21e1297f985-adly-fairuz-dan-dugaan-keterlibatannya-dengan-bandar-narkoba-mf_gemini_665_374.jpg",
       "tags": [
         "lifestyle"
@@ -72,7 +324,7 @@
       "title": "Dirjen Pajak Bantah Omongan Mahfud MD soal Menagih Pajak: Itu Bukan Resmi dari Kami",
       "summary": "Direktorat Jenderal Pajak (DJP) Kementerian Keuangan (Kemenkeu) membantah omongan eks Menkopolhukam) Mahfud MD terkait menagih pajak penghasilan yang diterima",
       "content_text": "Direktorat Jenderal Pajak (DJP) Kementerian Keuangan (Kemenkeu) membantah omongan eks Menkopolhukam) Mahfud MD terkait menagih pajak penghasilan yang diterima",
-      "date_published": "2026-12-17T12:50:00Z",
+      "date_published": "2026-12-17T15:50:00Z",
       "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/05/07/69fbe8fa3b249-anggota-komisi-percepatan-reformasi-polri-kprp-mahfud-md_gemini_665_374.jpg",
       "tags": [
         "berita"
@@ -84,7 +336,7 @@
       "title": "41 PNS Polda Aceh Naik Pangkat, Kapolda Tekankan Peningkatan Kinerja dan Pengabdian kepada Masyarakat",
       "summary": "Kapolda Aceh Irjen Pol. Ruddi Setiawan meminta seluruh PNS Polri terus meningkatkan kinerja dan kualitas pengabdian kepada masyarakat secara disiplin dan penuh dedikasi.",
       "content_text": "Kapolda Aceh Irjen Pol. Ruddi Setiawan meminta seluruh PNS Polri terus meningkatkan kinerja dan kualitas pengabdian kepada masyarakat secara disiplin dan penuh dedikasi.",
-      "date_published": "2026-12-17T12:23:00Z",
+      "date_published": "2026-12-17T15:23:00Z",
       "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/17/6b239a10e24e4-41-pns-polda-aceh-naik-pangkat_gemini_665_374.jpg",
       "tags": [
         "berita"
@@ -96,7 +348,7 @@
       "title": "Kuasa Hukum Sony Sonjaya Pertanyakan Kronologi Penyidikan di Kasus Dugaan Korupsi BGN",
       "summary": "Tim Advokat Sony Sonjaya yang terdiri dari Wa Ode Nur Zainab, Hamid Sjarief, dan Suco Abdi Nogoro mempertanyakan tuduhan tersebut setelah nama kliennya disebut.",
       "content_text": "Tim Advokat Sony Sonjaya yang terdiri dari Wa Ode Nur Zainab, Hamid Sjarief, dan Suco Abdi Nogoro mempertanyakan tuduhan tersebut setelah nama kliennya disebut.",
-      "date_published": "2026-12-17T12:01:00Z",
+      "date_published": "2026-12-17T15:01:00Z",
       "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/06/03/6a2028439eedd-eks-wakil-kepala-bgn-sony-sonjaya_gemini_665_374.jpg",
       "tags": [
         "berita"
@@ -108,260 +360,8 @@
       "title": "Dana Desa Rp5 Miliar Bukan Uang Tunai! Tito Karnavian Luruskan Pernyataan Prabowo",
       "summary": "Mendagri Tito Karnavian menjelaskan terkait anggaran Rp 5 miliar untuk setiap desa yang dimaksud Presiden Prabowo Subianto. Tito mengatakan anggaran itu bukan",
       "content_text": "Mendagri Tito Karnavian menjelaskan terkait anggaran Rp 5 miliar untuk setiap desa yang dimaksud Presiden Prabowo Subianto. Tito mengatakan anggaran itu bukan",
-      "date_published": "2026-12-17T12:00:00Z",
+      "date_published": "2026-12-17T15:00:00Z",
       "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/11/6b1b6473a77cc-menteri-dalam-negeri-tito-karnavian_gemini_665_374.jpg",
-      "tags": [
-        "berita"
-      ]
-    },
-    {
-      "id": "https://www.viva.co.id/berita/dunia/1951271-trump-veto-ruu-dokumen-epstein-publik-terancam-gagal-tahu-isinya",
-      "url": "https://www.viva.co.id/berita/dunia/1951271-trump-veto-ruu-dokumen-epstein-publik-terancam-gagal-tahu-isinya",
-      "title": "Trump Veto RUU Dokumen Epstein, Publik Terancam Gagal Tahu Isinya",
-      "summary": "Presiden AS Donald Trump memveto rancangan undang-undang (RUU) pada Rabu (17/12) yang bertujuan memaksa pemerintah membuka lebih banyak dokumen terkait Jeffrey Epstein,",
-      "content_text": "Presiden AS Donald Trump memveto rancangan undang-undang (RUU) pada Rabu (17/12) yang bertujuan memaksa pemerintah membuka lebih banyak dokumen terkait Jeffrey Epstein,",
-      "date_published": "2026-12-17T12:00:00Z",
-      "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/08/31/6a94fa5dafafa-presiden-as-donald-trump_gemini_665_374.jpg",
-      "tags": [
-        "berita"
-      ]
-    },
-    {
-      "id": "https://www.viva.co.id/berita/metro/1951273-transjakarta-buka-lagi-rute-khusus-ke-pelabuhan-tanjung-priok-saat-nataru",
-      "url": "https://www.viva.co.id/berita/metro/1951273-transjakarta-buka-lagi-rute-khusus-ke-pelabuhan-tanjung-priok-saat-nataru",
-      "title": "Transjakarta Buka Lagi Rute Khusus ke Pelabuhan Tanjung Priok Saat Nataru",
-      "summary": "Masyarakat yang berencana bepergian menggunakan kapal laut dari Pelabuhan Tanjung Priok, Jakarta Utara, mendapat tambahan pilihan transportasi umum selama libur Nataru.",
-      "content_text": "Masyarakat yang berencana bepergian menggunakan kapal laut dari Pelabuhan Tanjung Priok, Jakarta Utara, mendapat tambahan pilihan transportasi umum selama libur Nataru.",
-      "date_published": "2026-12-17T11:54:00Z",
-      "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/01/15/6968f4ea644af-ilustrasi-bus-transjakarta_665_374.jpg",
-      "tags": [
-        "berita"
-      ]
-    },
-    {
-      "id": "https://www.viva.co.id/berita/nasional/1951272-ribka-haluk-minta-pemda-garap-ekonomi-kreatif-target-pertumbuhan-8-persen-jadi-sorotan",
-      "url": "https://www.viva.co.id/berita/nasional/1951272-ribka-haluk-minta-pemda-garap-ekonomi-kreatif-target-pertumbuhan-8-persen-jadi-sorotan",
-      "title": "Ribka Haluk Minta Pemda Garap Ekonomi Kreatif, Target Pertumbuhan 8 Persen Jadi Sorotan",
-      "summary": "Wamendagri Ribka Haluk meminta pemda memperkuat ekosistem ekonomi kreatif untuk membuka lapangan kerja dan mendukung target pertumbuhan ekonomi 8 persen.",
-      "content_text": "Wamendagri Ribka Haluk meminta pemda memperkuat ekosistem ekonomi kreatif untuk membuka lapangan kerja dan mendukung target pertumbuhan ekonomi 8 persen.",
-      "date_published": "2026-12-17T11:48:00Z",
-      "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/17/6b239392edd69-wamendagri-ribka-haluk-dorong-pemda-kembangkan-ekonomi-kreatif-daerah_gemini_665_374.jpg",
-      "tags": [
-        "berita"
-      ]
-    },
-    {
-      "id": "https://www.viva.co.id/berita/nasional/1951269-roy-suryo-sentil-rismon-soal-ijazah-jokowi-tidak-kompeten",
-      "url": "https://www.viva.co.id/berita/nasional/1951269-roy-suryo-sentil-rismon-soal-ijazah-jokowi-tidak-kompeten",
-      "title": "Roy Suryo Sentil Rismon soal Ijazah Jokowi: Tidak Kompeten",
-      "summary": "Roy Suryo sentil ahli digital forensik Rismon Sianipar, karena buntut dari perubahan sikap Rismon soal keaslian ijazah S1 eks Presiden ke-7 Jokowi. Roy juga",
-      "content_text": "Roy Suryo sentil ahli digital forensik Rismon Sianipar, karena buntut dari perubahan sikap Rismon soal keaslian ijazah S1 eks Presiden ke-7 Jokowi. Roy juga",
-      "date_published": "2026-12-17T11:32:00Z",
-      "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/10/18/6ad4ec4035c55-kolase-foto-jokowi-dan-roy-suryo-berlatar-ijazah_gemini_665_374.jpg",
-      "tags": [
-        "berita"
-      ]
-    },
-    {
-      "id": "https://www.viva.co.id/berita/nasional/1951268-pasutri-lansia-ditemukan-tewas-bersimbah-darah-di-toko-semarang-polisi-amankan-pisau-dan-batu-paving",
-      "url": "https://www.viva.co.id/berita/nasional/1951268-pasutri-lansia-ditemukan-tewas-bersimbah-darah-di-toko-semarang-polisi-amankan-pisau-dan-batu-paving",
-      "title": "Pasutri Lansia Ditemukan Tewas Bersimbah Darah di Toko Semarang, Polisi Amankan Pisau dan Batu Paving",
-      "summary": "Warga Jalan Suyudono, Kota Semarang, Jawa Tengah, digegerkan dengan penemuan sepasang suami istri lanjut usia yang meninggal dunia di dalam toko milik mereka, Rabu malam.",
-      "content_text": "Warga Jalan Suyudono, Kota Semarang, Jawa Tengah, digegerkan dengan penemuan sepasang suami istri lanjut usia yang meninggal dunia di dalam toko milik mereka, Rabu malam.",
-      "date_published": "2026-12-17T11:25:00Z",
-      "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2019/02/22/5c6fbdd7c0874-polisi-memasang-garis-polisi-di-lokasi-penyerangan-tiga-remaja-di-bekasi_665_374.jpg",
-      "tags": [
-        "berita"
-      ]
-    },
-    {
-      "id": "https://www.viva.co.id/berita/nasional/1951265-pengakuan-sebenarnya-rismon-soal-ijazah-jokowi-singgung-foto-ayah-gibran",
-      "url": "https://www.viva.co.id/berita/nasional/1951265-pengakuan-sebenarnya-rismon-soal-ijazah-jokowi-singgung-foto-ayah-gibran",
-      "title": "Pengakuan Sebenarnya Rismon soal Ijazah Jokowi, Singgung Foto Ayah Gibran",
-      "summary": "Alumnus Universitas Gajah Mada (UGM) Rismon Hasiholan Sianipar baru-baru ini mengungkapkan pengakuannya terkait ijazah milik ayah eks Wapres Gibran, Jokowi.",
-      "content_text": "Alumnus Universitas Gajah Mada (UGM) Rismon Hasiholan Sianipar baru-baru ini mengungkapkan pengakuannya terkait ijazah milik ayah eks Wapres Gibran, Jokowi.",
-      "date_published": "2026-12-17T11:07:00Z",
-      "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/11/05/6aec036054969-jokowi-tunjukan-ijazah-di-sidang-pn-jaktim_gemini_665_374.jpg",
-      "tags": [
-        "berita"
-      ]
-    },
-    {
-      "id": "https://www.viva.co.id/gaya-hidup/showbiz/1951243-mantan-mertua-sindir-adly-fairuz-yang-terjerat-kasus-narkoba-tuhan-tidak-pernah-tidur",
-      "url": "https://www.viva.co.id/gaya-hidup/showbiz/1951243-mantan-mertua-sindir-adly-fairuz-yang-terjerat-kasus-narkoba-tuhan-tidak-pernah-tidur",
-      "title": "Mantan Mertua Sindir Adly Fairuz yang Terjerat Kasus Narkoba: Tuhan Tidak Pernah Tidur",
-      "summary": "Ibunda Angbeen Rishi, Yulia Irawati tampak ikut angkat bicara soal kasus dugaan perintangan penyidikan bandar narkoba yang menjerat mantan menantunya, Adly Fairuz.",
-      "content_text": "Ibunda Angbeen Rishi, Yulia Irawati tampak ikut angkat bicara soal kasus dugaan perintangan penyidikan bandar narkoba yang menjerat mantan menantunya, Adly Fairuz.",
-      "date_published": "2026-12-17T11:02:00Z",
-      "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/17/6b235fd588068-adly-fairuz_gemini_665_374.jpg",
-      "tags": [
-        "lifestyle"
-      ]
-    },
-    {
-      "id": "https://www.viva.co.id/berita/nasional/1951264-asing-ramai-ramai-jual-saham-bank-emiten-bank-ini-paling-banyak-dilepas-hingga-rp72-miliar",
-      "url": "https://www.viva.co.id/berita/nasional/1951264-asing-ramai-ramai-jual-saham-bank-emiten-bank-ini-paling-banyak-dilepas-hingga-rp72-miliar",
-      "title": "Asing Ramai-Ramai Jual Saham Bank, Emiten Bank Ini Paling Banyak Dilepas hingga Rp72 Miliar",
-      "summary": "Investor asing net sell Rp225,38 miliar saat IHSG melemah 0,18% pada sesi I perdagangan. BBRI menjadi saham paling banyak dilepas dengan nilai Rp72,91 miliar.",
-      "content_text": "Investor asing net sell Rp225,38 miliar saat IHSG melemah 0,18% pada sesi I perdagangan. BBRI menjadi saham paling banyak dilepas dengan nilai Rp72,91 miliar.",
-      "date_published": "2026-12-17T10:47:00Z",
-      "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/01/13/6966175aa311b-ilustrasi-saham_665_374.jpg",
-      "tags": [
-        "berita"
-      ]
-    },
-    {
-      "id": "https://www.viva.co.id/berita/metro/1951262-polrestabes-bandung-kerahkan-2575-personel-untuk-amankan-persib-vs-jdt",
-      "url": "https://www.viva.co.id/berita/metro/1951262-polrestabes-bandung-kerahkan-2575-personel-untuk-amankan-persib-vs-jdt",
-      "title": "Polrestabes Bandung Kerahkan 2.575 Personel untuk Amankan Persib vs JDT",
-      "summary": "Kepolisian Resor Kota Besar (Polrestabes) Bandung menerjunkan 2.575 personel gabungan untuk mengamankan pertandingan Persib Bandung melawan Johor Darul Ta'zim (JDT)",
-      "content_text": "Kepolisian Resor Kota Besar (Polrestabes) Bandung menerjunkan 2.575 personel gabungan untuk mengamankan pertandingan Persib Bandung melawan Johor Darul Ta'zim (JDT)",
-      "date_published": "2026-12-17T10:38:00Z",
-      "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/17/6b2382db1d9d7-jajaran-kepolisian-saat-melakukan-pemeriksaan-kepada-para-penonton-persib-bandung-kamis-1712_gemini_665_374.jpg",
-      "tags": [
-        "berita"
-      ]
-    },
-    {
-      "id": "https://www.viva.co.id/berita/metro/1951261-banjir-jakarta-mulai-surut-bpbd-catat-43-rt-masih-terendam-dan-21-warga-mengungsi",
-      "url": "https://www.viva.co.id/berita/metro/1951261-banjir-jakarta-mulai-surut-bpbd-catat-43-rt-masih-terendam-dan-21-warga-mengungsi",
-      "title": "Banjir Jakarta Mulai Surut, BPBD Catat 43 RT Masih Terendam dan 21 Warga Mengungsi",
-      "summary": "Badan Penanggulangan Bencana Daerah (BPBD) DKI Jakarta mencatat jumlah titik genangan berkurang, dari sebelumnya 79 RT menjadi 43 RT hingga Kamis siang (17/12/26).",
-      "content_text": "Badan Penanggulangan Bencana Daerah (BPBD) DKI Jakarta mencatat jumlah titik genangan berkurang, dari sebelumnya 79 RT menjadi 43 RT hingga Kamis siang (17/12/26).",
-      "date_published": "2026-12-17T10:31:00Z",
-      "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2015/06/01/316690_banjir-jakarta_665_374.jpg",
-      "tags": [
-        "berita"
-      ]
-    },
-    {
-      "id": "https://www.viva.co.id/berita/nasional/1951260-jaksa-bongkar-awal-mula-bos-pt-yat-masuk-proyek-motor-listrik-mbg",
-      "url": "https://www.viva.co.id/berita/nasional/1951260-jaksa-bongkar-awal-mula-bos-pt-yat-masuk-proyek-motor-listrik-mbg",
-      "title": "Jaksa Bongkar Awal Mula Bos PT YAT Masuk Proyek Motor Listrik MBG",
-      "summary": "Fakta baru terungkap dalam persidangan kasus dugaan korupsi pengadaan motor listrik untuk program Makan Bergizi Gratis (MBG) di Badan Gizi Nasional (BGN).",
-      "content_text": "Fakta baru terungkap dalam persidangan kasus dugaan korupsi pengadaan motor listrik untuk program Makan Bergizi Gratis (MBG) di Badan Gizi Nasional (BGN).",
-      "date_published": "2026-12-17T10:15:00Z",
-      "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/10/03/6abfed70a9bcd-pengadaan-motor-listrik-badan-gizi-nasional-bgn-periode-2025-2026-yang-disita-kejagung_gemini_665_374.jpg",
-      "tags": [
-        "berita"
-      ]
-    },
-    {
-      "id": "https://www.viva.co.id/otomotif/1951258-kenapa-motor-2-tak-butuh-oli-samping-khusus-ternyata-ini-alasannya",
-      "url": "https://www.viva.co.id/otomotif/1951258-kenapa-motor-2-tak-butuh-oli-samping-khusus-ternyata-ini-alasannya",
-      "title": "Kenapa Motor 2-Tak Butuh Oli Samping Khusus, Ternyata Ini Alasannya",
-      "summary": "Mesin 2-tak membutuhkan oli samping khusus karena sistem pelumasannya berbeda dari motor 4-tak. Simak fungsi oli dan teknologi tembaga untuk mengurangi gesekan.",
-      "content_text": "Mesin 2-tak membutuhkan oli samping khusus karena sistem pelumasannya berbeda dari motor 4-tak. Simak fungsi oli dan teknologi tembaga untuk mengurangi gesekan.",
-      "date_published": "2026-12-17T10:10:00Z",
-      "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/17/6b23799454ef3-oli-mesin-2-tak_gemini_665_374.jpg",
-      "tags": [
-        "otomotif"
-      ]
-    },
-    {
-      "id": "https://www.viva.co.id/gaya-hidup/showbiz/1951235-inara-rusli-bilang-iba-jadi-alasan-mau-menikah-ini-respons-insanul-fahmi",
-      "url": "https://www.viva.co.id/gaya-hidup/showbiz/1951235-inara-rusli-bilang-iba-jadi-alasan-mau-menikah-ini-respons-insanul-fahmi",
-      "title": "Inara Rusli Bilang Iba Jadi Alasan Mau Menikah, Ini Respons Insanul Fahmi",
-      "summary": "Pengusaha Insanul Fahmi memberikan tanggapan tentang pernyataan Inara Rusli yang menyebutkan alasannya mau dinikahi siri olehnya. Inara menyinggung soal iba.",
-      "content_text": "Pengusaha Insanul Fahmi memberikan tanggapan tentang pernyataan Inara Rusli yang menyebutkan alasannya mau dinikahi siri olehnya. Inara menyinggung soal iba.",
-      "date_published": "2026-12-17T10:04:00Z",
-      "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2025/12/03/69302c8ad60ca-insanul-fahmi-dan-inara-rusli_665_374.jpeg",
-      "tags": [
-        "lifestyle"
-      ]
-    },
-    {
-      "id": "https://www.viva.co.id/bola/1951241-erick-thohir-kembali-maju-kp-pssi-tetapkan-kandidat-ketua-umum-dan-exco-2027-2031",
-      "url": "https://www.viva.co.id/bola/1951241-erick-thohir-kembali-maju-kp-pssi-tetapkan-kandidat-ketua-umum-dan-exco-2027-2031",
-      "title": "Erick Thohir Kembali Maju, KP PSSI Tetapkan Kandidat Ketua Umum dan Exco 2027-2031",
-      "summary": "KP PSSI resmi menetapkan Erick Thohir dan kandidat Exco periode 2027-2031. Simak daftar calon tetap serta mekanisme pemilihan dalam kongres 6 Januari 2027.",
-      "content_text": "KP PSSI resmi menetapkan Erick Thohir dan kandidat Exco periode 2027-2031. Simak daftar calon tetap serta mekanisme pemilihan dalam kongres 6 Januari 2027.",
-      "date_published": "2026-12-17T10:00:00Z",
-      "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/11/28/6b0af09066f3b-ketua-umum-pssi-erick-thohir-dua-dari-kiri-di-kongres-biasa-pssi-2026_gemini_665_374.jpg",
-      "tags": [
-        "bola"
-      ]
-    },
-    {
-      "id": "https://www.viva.co.id/bisnis/1951257-bidik-penguatan-ekonomi-dan-rupiah-pemerintah-genjot-investasi-dan-hilirisasi-untuk-pendongkrak",
-      "url": "https://www.viva.co.id/bisnis/1951257-bidik-penguatan-ekonomi-dan-rupiah-pemerintah-genjot-investasi-dan-hilirisasi-untuk-pendongkrak",
-      "title": "Bidik Penguatan Ekonomi dan Rupiah, Pemerintah Genjot Investasi dan Hilirisasi untuk Pendongkrak",
-      "summary": "Investasi USD3,4 miliar hasil KTT G20 menjadi modal penguatan ekonomi RI. Pemerintah genjot hilirisasi, ekspor, dan substitusi impor untuk memperkuat fundamental rupiah.",
-      "content_text": "Investasi USD3,4 miliar hasil KTT G20 menjadi modal penguatan ekonomi RI. Pemerintah genjot hilirisasi, ekspor, dan substitusi impor untuk memperkuat fundamental rupiah.",
-      "date_published": "2026-12-17T09:40:00Z",
-      "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2022/12/14/63999b73722fb-reorganisasi-antara-mind-id-dan-inalum-akan-mengakselerasi-program-hilirisasi_665_374.jpg",
-      "tags": [
-        "bisnis"
-      ]
-    },
-    {
-      "id": "https://www.viva.co.id/otomotif/1951256-kenaikan-harga-dan-inden-bakal-menghantui-industri-otomotif-di-2027",
-      "url": "https://www.viva.co.id/otomotif/1951256-kenaikan-harga-dan-inden-bakal-menghantui-industri-otomotif-di-2027",
-      "title": "Kenaikan Harga dan Inden Bakal Menghantui Industri Otomotif di 2027",
-      "summary": "Kenaikan harga dan ancaman inden panjang diproyeksikan bakal menjadi tantangan serius bagi industri otomotif global pada 2027 mendatang. Kondisi ini dipicu oleh ketatnya",
-      "content_text": "Kenaikan harga dan ancaman inden panjang diproyeksikan bakal menjadi tantangan serius bagi industri otomotif global pada 2027 mendatang. Kondisi ini dipicu oleh ketatnya",
-      "date_published": "2026-12-17T09:30:00Z",
-      "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2019/07/18/5d306266ef7ca-booth-wuling-di-giias-2019_665_374.jpg",
-      "tags": [
-        "otomotif"
-      ]
-    },
-    {
-      "id": "https://www.viva.co.id/berita/nasional/1951255-ibas-konstitusi-bukan-hanya-dibaca-dan-diperdebatkan-tapi-harus-dihidupkan-dalam-praktik-negara",
-      "url": "https://www.viva.co.id/berita/nasional/1951255-ibas-konstitusi-bukan-hanya-dibaca-dan-diperdebatkan-tapi-harus-dihidupkan-dalam-praktik-negara",
-      "title": "Ibas: Konstitusi Bukan Hanya Dibaca dan Diperdebatkan, Tapi Harus Dihidupkan dalam Praktik Negara",
-      "summary": "Ibas menegaskan pentingnya penguatan konstitusi dan demokrasi saat menutup Konas Konstitusi 2026. Forum MPR ini menerima 1.200 naskah dan menghadirkan 300 lebih peserta.",
-      "content_text": "Ibas menegaskan pentingnya penguatan konstitusi dan demokrasi saat menutup Konas Konstitusi 2026. Forum MPR ini menerima 1.200 naskah dan menghadirkan 300 lebih peserta.",
-      "date_published": "2026-12-17T09:29:00Z",
-      "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/17/6b2369f14d2fe-wakil-ketua-mpr-ri-ri-edhie-baskoro-yudhoyono_gemini_665_374.jpg",
-      "tags": [
-        "berita"
-      ]
-    },
-    {
-      "id": "https://www.viva.co.id/bisnis/1951254-punya-dana-rp1-miliar-gabung-bri-prioritas-bisa-dapat-cashback-hingga-rp15-juta",
-      "url": "https://www.viva.co.id/bisnis/1951254-punya-dana-rp1-miliar-gabung-bri-prioritas-bisa-dapat-cashback-hingga-rp15-juta",
-      "title": "Punya Dana Rp1 Miliar? Gabung BRI Prioritas Bisa Dapat Cashback hingga Rp15 Juta",
-      "summary": "BRI Prioritas tawarkan cashback hingga Rp15 juta bagi nasabah baru dengan kelolaan dama minimal Rp1 miliar. Simak syarat, fasilitas eksklusif, dan reward referral.",
-      "content_text": "BRI Prioritas tawarkan cashback hingga Rp15 juta bagi nasabah baru dengan kelolaan dama minimal Rp1 miliar. Simak syarat, fasilitas eksklusif, dan reward referral.",
-      "date_published": "2026-12-17T09:24:00Z",
-      "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/10/23/6adb4d0d46cd7-ilustrasi-member-bri-prioritas-dan-bri-private_gemini_665_374.jpg",
-      "tags": [
-        "bisnis"
-      ]
-    },
-    {
-      "id": "https://www.viva.co.id/bola/1951239-igor-tolic-punya-kabar-baik-jelang-persib-vs-jdt-di-asean-club-championship",
-      "url": "https://www.viva.co.id/bola/1951239-igor-tolic-punya-kabar-baik-jelang-persib-vs-jdt-di-asean-club-championship",
-      "title": "Igor Tolic Punya Kabar Baik Jelang Persib vs JDT di ASEAN Club Championship",
-      "summary": "Pelatih Persib, Igor Tolic memastikan Teja Paku Alam dan Sandy Walsh tersedia saat Persib Bandung menghadapi JDT di Shopee Cup, tetapi kebugaran jadi pertimbangan utama.",
-      "content_text": "Pelatih Persib, Igor Tolic memastikan Teja Paku Alam dan Sandy Walsh tersedia saat Persib Bandung menghadapi JDT di Shopee Cup, tetapi kebugaran jadi pertimbangan utama.",
-      "date_published": "2026-12-17T09:10:00Z",
-      "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/10/6b19e707a7e67-pelatih-persib-igor-tolic-di-asean-club-championship-20262027_gemini_665_374.jpg",
-      "tags": [
-        "bola"
-      ]
-    },
-    {
-      "id": "https://www.viva.co.id/bola/1951253-scouting-eropa-sebut-negara-yang-cocok-untuk-mitchell-baker-usai-pamit-dari-georgetown-inggris-atau-belanda",
-      "url": "https://www.viva.co.id/bola/1951253-scouting-eropa-sebut-negara-yang-cocok-untuk-mitchell-baker-usai-pamit-dari-georgetown-inggris-atau-belanda",
-      "title": "Scouting Eropa Sebut Negara yang Cocok untuk Mitchell Baker usai Pamit dari Georgetown, Inggris atau Belanda?",
-      "summary": "Mitchell Baker berpeluang ke Eropa setelah scout Slovakia Filip Holec menyebut striker Timnas Indonesia itu bisa direkrut gratis pada bursa musim dingin 2027.",
-      "content_text": "Mitchell Baker berpeluang ke Eropa setelah scout Slovakia Filip Holec menyebut striker Timnas Indonesia itu bisa direkrut gratis pada bursa musim dingin 2027.",
-      "date_published": "2026-12-17T09:06:00Z",
-      "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/17/6b236b0dc08d1-mitchell-baker_gemini_665_374.jpg",
-      "tags": [
-        "bola"
-      ]
-    },
-    {
-      "id": "https://www.viva.co.id/berita/nasional/1951252-adly-fairuz-klaim-punya-koneksi-pejabat-untuk-hapus-dpo-bandar-bad-boy-bnn-justru-ungkap-fakta-ini",
-      "url": "https://www.viva.co.id/berita/nasional/1951252-adly-fairuz-klaim-punya-koneksi-pejabat-untuk-hapus-dpo-bandar-bad-boy-bnn-justru-ungkap-fakta-ini",
-      "title": "Adly Fairuz Klaim Punya Koneksi Pejabat untuk Hapus DPO Bandar Bad Boy, BNN Justru Ungkap Fakta Ini",
-      "summary": "Pengakuan artis Adly Fairuz yang mengklaim memiliki koneksi pejabat untuk membantu menghapus status DPO kartel narkoba Faturrahman alias Bad Boy menyisakan tanda tanya.",
-      "content_text": "Pengakuan artis Adly Fairuz yang mengklaim memiliki koneksi pejabat untuk membantu menghapus status DPO kartel narkoba Faturrahman alias Bad Boy menyisakan tanda tanya.",
-      "date_published": "2026-12-17T09:04:00Z",
-      "image": "https://thumb.viva.co.id/media/frontend/thumbs3/2026/12/14/6b1f9f0f54020-adly-fairuz_gemini_665_374.jpg",
       "tags": [
         "berita"
       ]
