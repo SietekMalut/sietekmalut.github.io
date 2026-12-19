@@ -1,6 +1,6 @@
 {
   "site": "https://sietekmalut.github.io",
-  "generated": "2026-12-19T05:06:01Z",
+  "generated": "2026-12-19T10:44:35Z",
   "count": 40,
   "feeds": [
     {
@@ -15,8 +15,8 @@
       "mode": "native",
       "language": "id",
       "items": 30,
-      "latest": "2026-12-19T11:20:00Z",
-      "updated": "2026-12-19T05:06:02Z",
+      "latest": "2026-12-19T17:32:00Z",
+      "updated": "2026-12-19T10:44:35Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -34,10 +34,10 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-20T00:00:00Z",
-      "updated": "2026-12-19T05:06:02Z",
+      "updated": "2026-12-19T10:44:34Z",
       "status": "ok",
-      "error": "",
-      "stale": false
+      "error": "HTTP 403 dari https://www.kompas.com/ (feed lama dipertahankan)",
+      "stale": true
     },
     {
       "slug": "detik",
@@ -51,11 +51,11 @@
       "mode": "html",
       "language": "id",
       "items": 30,
-      "latest": "2026-12-18T20:50:48Z",
-      "updated": "2026-12-19T05:06:00Z",
+      "latest": "2026-12-19T10:41:35Z",
+      "updated": "2026-12-19T10:44:37Z",
       "status": "ok",
-      "error": "tidak bisa menghubungi https://www.detik.com/: _ssl.c:994: The handshake operation timed out (feed lama dipertahankan)",
-      "stale": true
+      "error": "",
+      "stale": false
     },
     {
       "slug": "antaranews",
@@ -69,8 +69,8 @@
       "mode": "html",
       "language": "id",
       "items": 30,
-      "latest": "2026-12-19T03:06:01Z",
-      "updated": "2026-12-19T05:06:03Z",
+      "latest": "2026-12-19T10:00:35Z",
+      "updated": "2026-12-19T10:44:37Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -88,7 +88,7 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-18T23:42:00Z",
-      "updated": "2026-12-19T05:06:00Z",
+      "updated": "2026-12-19T10:44:34Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -96,20 +96,20 @@
     {
       "slug": "malutpost",
       "name": "Malut Post",
-      "title": "Berita Indonesia Terkini Hari Ini - Malut Post",
-      "description": "Dapatkan berita terbaru Indonesia hari ini hanya di Malut Post. Update terpercaya seputar politik, ekonomi, hukum, budaya, hingga peristiwa nasional – cepat, akurat, dan terpercaya.",
+      "title": "Malutpost",
+      "description": "Berita Terbaru",
       "source_url": "https://malutpost.id/",
       "site_url": "https://malutpost.id",
       "xml_url": "https://sietekmalut.github.io/feeds/malutpost.xml",
       "json_url": "https://sietekmalut.github.io/feeds/malutpost.json",
-      "mode": "html",
+      "mode": "native",
       "language": "id",
       "items": 30,
-      "latest": "2026-12-18T20:56:00Z",
-      "updated": "2026-12-19T05:06:00Z",
+      "latest": "2026-12-19T10:25:00Z",
+      "updated": "2026-12-19T10:44:43Z",
       "status": "ok",
-      "error": "timeout saat mengambil https://malutpost.id/ (feed lama dipertahankan)",
-      "stale": true
+      "error": "",
+      "stale": false
     },
     {
       "slug": "malut-today",
@@ -124,7 +124,7 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-18T14:22:00Z",
-      "updated": "2026-12-19T05:06:00Z",
+      "updated": "2026-12-19T10:44:34Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -142,7 +142,7 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-18T10:22:00Z",
-      "updated": "2026-12-19T05:06:00Z",
+      "updated": "2026-12-19T10:44:34Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -160,7 +160,7 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-18T10:29:00Z",
-      "updated": "2026-12-19T05:06:00Z",
+      "updated": "2026-12-19T10:44:34Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -178,7 +178,7 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-16T00:00:00Z",
-      "updated": "2026-12-19T05:06:00Z",
+      "updated": "2026-12-19T10:44:34Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -196,7 +196,7 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-19T00:00:00Z",
-      "updated": "2026-12-19T05:06:03Z",
+      "updated": "2026-12-19T10:44:36Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -214,7 +214,7 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-10T06:50:23Z",
-      "updated": "2026-12-19T05:06:00Z",
+      "updated": "2026-12-19T10:44:34Z",
       "status": "ok",
       "error": "HTTP 403 dari https://rri.co.id/ternate (feed lama dipertahankan)",
       "stale": true
@@ -232,10 +232,10 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-19T04:36:00Z",
-      "updated": "2026-12-19T05:06:09Z",
+      "updated": "2026-12-19T10:44:34Z",
       "status": "ok",
-      "error": "",
-      "stale": false
+      "error": "tidak bisa menghubungi https://terbitmalut.com/: timed out (feed lama dipertahankan)",
+      "stale": true
     },
     {
       "slug": "lidikpost-id",
@@ -250,7 +250,7 @@
       "language": "id",
       "items": 15,
       "latest": "2026-11-19T12:57:22Z",
-      "updated": "2026-12-19T05:06:00Z",
+      "updated": "2026-12-19T10:44:34Z",
       "status": "ok",
       "error": "HTTP 403 dari https://LidikPost.id (feed lama dipertahankan)",
       "stale": true
@@ -268,7 +268,7 @@
       "language": "id",
       "items": 10,
       "latest": "2026-11-20T10:53:38Z",
-      "updated": "2026-12-19T05:06:00Z",
+      "updated": "2026-12-19T10:44:34Z",
       "status": "ok",
       "error": "HTTP 403 dari https://salawaku.id (feed lama dipertahankan)",
       "stale": true
@@ -286,10 +286,10 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-19T04:54:00Z",
-      "updated": "2026-12-19T05:06:09Z",
+      "updated": "2026-12-19T10:44:34Z",
       "status": "ok",
-      "error": "",
-      "stale": false
+      "error": "tidak bisa menghubungi https://nuansamalut.com: [Errno 101] Network is unreachable (feed lama dipertahankan)",
+      "stale": true
     },
     {
       "slug": "corong-publik",
@@ -304,7 +304,7 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-18T00:00:00Z",
-      "updated": "2026-12-19T05:06:00Z",
+      "updated": "2026-12-19T10:44:34Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -322,10 +322,10 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-19T03:47:00Z",
-      "updated": "2026-12-19T05:06:11Z",
+      "updated": "2026-12-19T10:44:34Z",
       "status": "ok",
-      "error": "",
-      "stale": false
+      "error": "tidak bisa menghubungi https://www.tandaseru.com/: [Errno 101] Network is unreachable (feed lama dipertahankan)",
+      "stale": true
     },
     {
       "slug": "marahainews-id",
@@ -340,7 +340,7 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-18T10:17:00Z",
-      "updated": "2026-12-19T05:06:00Z",
+      "updated": "2026-12-19T10:44:34Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -358,7 +358,7 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-19T03:35:00Z",
-      "updated": "2026-12-19T05:06:16Z",
+      "updated": "2026-12-19T10:44:34Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -376,10 +376,10 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-18T00:00:00Z",
-      "updated": "2026-12-19T05:06:00Z",
+      "updated": "2026-12-19T10:44:34Z",
       "status": "ok",
-      "error": "",
-      "stale": false
+      "error": "tidak bisa menghubungi https://ternatehariini.com: timed out (feed lama dipertahankan)",
+      "stale": true
     },
     {
       "slug": "faktahalmahera-com",
@@ -394,7 +394,7 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-19T04:03:00Z",
-      "updated": "2026-12-19T05:06:12Z",
+      "updated": "2026-12-19T10:44:34Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -411,8 +411,8 @@
       "mode": "native",
       "language": "id",
       "items": 30,
-      "latest": "2026-12-19T03:37:00Z",
-      "updated": "2026-12-19T05:06:13Z",
+      "latest": "2026-12-19T09:54:00Z",
+      "updated": "2026-12-19T10:44:46Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -430,10 +430,10 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-16T02:52:00Z",
-      "updated": "2026-12-19T05:06:00Z",
+      "updated": "2026-12-19T10:44:34Z",
       "status": "ok",
-      "error": "",
-      "stale": false
+      "error": "HTTP 429 dari https://wartarepublik.com (feed lama dipertahankan)",
+      "stale": true
     },
     {
       "slug": "bacarita-malut",
@@ -448,7 +448,7 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-18T14:55:00Z",
-      "updated": "2026-12-19T05:06:00Z",
+      "updated": "2026-12-19T10:44:34Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -466,10 +466,10 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-16T00:00:00Z",
-      "updated": "2026-12-19T05:06:00Z",
+      "updated": "2026-12-19T10:44:34Z",
       "status": "ok",
-      "error": "",
-      "stale": false
+      "error": "tidak bisa menghubungi https://www.voicemu.com/: [Errno 101] Network is unreachable (feed lama dipertahankan)",
+      "stale": true
     },
     {
       "slug": "halmahera-raya",
@@ -483,8 +483,8 @@
       "mode": "html",
       "language": "id",
       "items": 30,
-      "latest": "2026-12-19T03:02:31Z",
-      "updated": "2026-12-19T05:06:17Z",
+      "latest": "2026-12-19T03:02:00Z",
+      "updated": "2026-12-19T10:44:34Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -502,10 +502,10 @@
       "language": "id",
       "items": 10,
       "latest": "2026-10-01T12:28:00Z",
-      "updated": "2026-12-19T05:06:00Z",
+      "updated": "2026-12-19T10:44:34Z",
       "status": "ok",
-      "error": "",
-      "stale": false
+      "error": "tidak bisa menghubungi https://satukliik.com: [Errno 101] Network is unreachable (feed lama dipertahankan)",
+      "stale": true
     },
     {
       "slug": "kierahapost-com",
@@ -520,10 +520,10 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-19T05:01:00Z",
-      "updated": "2026-12-19T05:06:24Z",
+      "updated": "2026-12-19T10:44:34Z",
       "status": "ok",
-      "error": "",
-      "stale": false
+      "error": "tidak bisa menghubungi https://kierahapost.com: timed out (feed lama dipertahankan)",
+      "stale": true
     },
     {
       "slug": "tivanusantara-com",
@@ -538,10 +538,10 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-18T08:15:00Z",
-      "updated": "2026-12-19T05:06:00Z",
+      "updated": "2026-12-19T10:44:34Z",
       "status": "ok",
-      "error": "",
-      "stale": false
+      "error": "tidak bisa menghubungi https://tivanusantara.com: [Errno 101] Network is unreachable (feed lama dipertahankan)",
+      "stale": true
     },
     {
       "slug": "radar-malut",
@@ -556,10 +556,10 @@
       "language": "id",
       "items": 13,
       "latest": "2026-12-11T09:23:00Z",
-      "updated": "2026-12-19T05:06:00Z",
+      "updated": "2026-12-19T10:44:34Z",
       "status": "ok",
-      "error": "",
-      "stale": false
+      "error": "tidak bisa menghubungi https://radarmalut.com: timed out (feed lama dipertahankan)",
+      "stale": true
     },
     {
       "slug": "fajarmalut-com",
@@ -573,8 +573,8 @@
       "mode": "html",
       "language": "id",
       "items": 30,
-      "latest": "2026-12-18T00:00:00Z",
-      "updated": "2026-12-19T05:06:00Z",
+      "latest": "2026-12-19T00:00:00Z",
+      "updated": "2026-12-19T10:45:10Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -592,7 +592,7 @@
       "language": "id",
       "items": 28,
       "latest": "2026-12-11T04:28:00Z",
-      "updated": "2026-12-19T05:06:00Z",
+      "updated": "2026-12-19T10:44:34Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -610,7 +610,7 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-18T08:39:11Z",
-      "updated": "2026-12-19T05:06:00Z",
+      "updated": "2026-12-19T10:44:34Z",
       "status": "ok",
       "error": "tidak ada artikel yang bisa diekstrak (halaman mungkin butuh JavaScript) (feed lama dipertahankan)",
       "stale": true
@@ -628,7 +628,7 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-18T09:09:00Z",
-      "updated": "2026-12-19T05:06:00Z",
+      "updated": "2026-12-19T10:44:34Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -646,7 +646,7 @@
       "language": "id",
       "items": 1,
       "latest": "2026-12-05T05:59:50Z",
-      "updated": "2026-12-19T05:06:00Z",
+      "updated": "2026-12-19T10:44:34Z",
       "status": "ok",
       "error": "HTTP 400 dari https://www.facebook.com/groups/539331537140165 (feed lama dipertahankan)",
       "stale": true
@@ -663,8 +663,8 @@
       "mode": "native",
       "language": "id",
       "items": 30,
-      "latest": "2026-12-19T07:02:00Z",
-      "updated": "2026-12-19T05:06:22Z",
+      "latest": "2026-12-19T13:34:00Z",
+      "updated": "2026-12-19T10:45:08Z",
       "status": "ok",
       "error": "",
       "stale": false
@@ -682,7 +682,7 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-18T05:40:34Z",
-      "updated": "2026-12-19T05:06:00Z",
+      "updated": "2026-12-19T10:44:34Z",
       "status": "ok",
       "error": "tidak bisa menghubungi https://detik.com: _ssl.c:994: The handshake operation timed out (feed lama dipertahankan)",
       "stale": true
@@ -700,7 +700,7 @@
       "language": "id",
       "items": 1,
       "latest": "2026-12-05T06:07:42Z",
-      "updated": "2026-12-19T05:06:00Z",
+      "updated": "2026-12-19T10:44:34Z",
       "status": "ok",
       "error": "HTTP 400 dari https://www.facebook.com/usman.sergi.2025/ (feed lama dipertahankan)",
       "stale": true
@@ -718,10 +718,10 @@
       "language": "id",
       "items": 30,
       "latest": "2026-12-19T04:55:00Z",
-      "updated": "2026-12-19T05:06:32Z",
+      "updated": "2026-12-19T10:44:34Z",
       "status": "ok",
-      "error": "",
-      "stale": false
+      "error": "tidak bisa menghubungi https://ternatestreet.com: timed out (feed lama dipertahankan)",
+      "stale": true
     }
   ]
 }
