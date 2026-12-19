@@ -7,6 +7,51 @@
   "language": "id",
   "items": [
     {
+      "id": "https://www.cnnindonesia.com/nasional/20261219064955-20-1440725/banjir-15-meter-rendam-kampung-lengkak-bekasi-warga-dievakuasi",
+      "url": "https://www.cnnindonesia.com/nasional/20261219064955-20-1440725/banjir-15-meter-rendam-kampung-lengkak-bekasi-warga-dievakuasi",
+      "title": "Banjir 1,5 Meter Rendam Kampung Lengkak Bekasi, Warga Dievakuasi",
+      "summary": "Banjir setinggi 1-1,5 meter merendam Kampung Lengkak, Kelurahan Bekasi Jaya, Kecamatan Bekasi Timur, Bekasi.",
+      "content_html": "Banjir setinggi 1-1,5 meter merendam Kampung Lengkak, Kelurahan Bekasi Jaya, Kecamatan Bekasi Timur, Bekasi.",
+      "date_published": "2026-12-19T06:55:00Z",
+      "image": "https://akcdn.detik.net.id/visual/2026/11/27/banjir-luapan-sungai-citarum-1795754726273_169.jpeg?w=360&q=90"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261218175020-12-1440616/rangkaian-info-kematian-bos-showroom-di-rumah-enji-anak-eks-kapolri",
+      "url": "https://www.cnnindonesia.com/nasional/20261218175020-12-1440616/rangkaian-info-kematian-bos-showroom-di-rumah-enji-anak-eks-kapolri",
+      "title": "Rangkaian Info Kematian Bos Showroom di Rumah Enji Anak Eks Kapolri",
+      "summary": "Seorang pengusaha showroom mobil ditemukan tewas di rumah orang lain di Depok. Kasus kini ditangani Polda Metro Jaya.",
+      "content_html": "Seorang pengusaha showroom mobil ditemukan tewas di rumah orang lain di Depok. Kasus kini ditangani Polda Metro Jaya.",
+      "date_published": "2026-12-19T06:46:00Z",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/18/puslabfor-olah-tkp-penembakan-di-depok-1797583993277_169.jpeg?w=360&q=90"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261218220443-12-1440711/bareskrim-grup-wa-garda-melati-di-kasus-makar-berisi-6-anggota-polisi",
+      "url": "https://www.cnnindonesia.com/nasional/20261218220443-12-1440711/bareskrim-grup-wa-garda-melati-di-kasus-makar-berisi-6-anggota-polisi",
+      "title": "Bareskrim: Grup WA Garda Melati di Kasus Makar Berisi 6 Anggota Polisi",
+      "summary": "Bareskrim Polri mengungkap grup WhatsApp 'Garda Melati' yang terlibat makar terhadap Presiden Prabowo berisi enam anggota polisi.",
+      "content_html": "Bareskrim Polri mengungkap grup WhatsApp 'Garda Melati' yang terlibat makar terhadap Presiden Prabowo berisi enam anggota polisi.",
+      "date_published": "2026-12-19T06:30:00Z",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/15/direktur-tindak-pidana-umum-bareskrim-polri-brigjen-susatyo-purnomo-condro-1797320405835_169.jpeg?w=360&q=90"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261218213105-12-1440705/rekam-jejak-3-majelis-hakim-sidang-pembunuhan-silva-pn-surabaya",
+      "url": "https://www.cnnindonesia.com/nasional/20261218213105-12-1440705/rekam-jejak-3-majelis-hakim-sidang-pembunuhan-silva-pn-surabaya",
+      "title": "Rekam Jejak 3 Majelis Hakim Sidang Pembunuhan Silva PN Surabaya",
+      "summary": "Pengadilan Negeri Surabaya menetapkan majelis hakim untuk mengadili kasus pembunuhan siswi SMAN 7 Malang, Silva Nur Intania Putri. Berikut rekam jejak hakim.",
+      "content_html": "Pengadilan Negeri Surabaya menetapkan majelis hakim untuk mengadili kasus pembunuhan siswi SMAN 7 Malang, Silva Nur Intania Putri. Berikut rekam jejak hakim.",
+      "date_published": "2026-12-19T06:10:00Z",
+      "image": "https://akcdn.detik.net.id/visual/2026/12/18/sidang-perdana-4-terdakwa-pembunuh-silva-digelar-22-desember-2026-di-surabaya-1797582453235_169.jpeg?w=360&q=90"
+    },
+    {
+      "id": "https://www.cnnindonesia.com/nasional/20261218211451-12-1440702/peran-kombes-ferli-di-kasus-makar-bawa-pesan-hingga-pelapor-ke-listyo",
+      "url": "https://www.cnnindonesia.com/nasional/20261218211451-12-1440702/peran-kombes-ferli-di-kasus-makar-bawa-pesan-hingga-pelapor-ke-listyo",
+      "title": "Peran Kombes Ferli di Kasus Makar: Bawa Pesan hingga Pelapor ke Listyo",
+      "summary": "Bareskrim Polri ungkap peran Kombes Ferli Hidayat dalam kasus makar terhadap Presiden Prabowo. Sepuluh anggota polisi ditetapkan sebagai tersangka.",
+      "content_html": "Bareskrim Polri ungkap peran Kombes Ferli Hidayat dalam kasus makar terhadap Presiden Prabowo. Sepuluh anggota polisi ditetapkan sebagai tersangka.",
+      "date_published": "2026-12-19T05:30:00Z",
+      "image": "https://akcdn.detik.net.id/visual/2023/01/20/eks-kapolres-malang-akbp-ferli-hidayat-saat-memberikan-kesaksian-di-persidangan-dua-terdakwa-tragedi-kanjuruhan-1_169.jpeg?w=360&q=90"
+    },
+    {
       "id": "https://www.cnnindonesia.com/nasional/20261218164153-32-1440582/komisi-i-soroti-sistem-penempatan-tni-usai-prajurit-tolak-ke-papua",
       "url": "https://www.cnnindonesia.com/nasional/20261218164153-32-1440582/komisi-i-soroti-sistem-penempatan-tni-usai-prajurit-tolak-ke-papua",
       "title": "Komisi I Soroti Sistem Penempatan TNI Usai Prajurit Tolak ke Papua",
@@ -230,51 +275,6 @@
       "content_html": "Presiden RI Prabowo Subianto tiba kembali di Indonesia pada Jumat (18/12) usai menghadiri rangkaian Konferensi Tingkat Tinggi (KTT) G20 di Miami.",
       "date_published": "2026-12-18T18:21:00Z",
       "image": "https://akcdn.detik.net.id/visual/2026/12/15/momen-prabowo-pidato-di-ktt-g20-miami-as-1797316191442_169.jpeg?w=360&q=90"
-    },
-    {
-      "id": "https://www.cnnindonesia.com/nasional/20261218174017-25-1440612/menteri-pu-libatkan-warga-lokal-dalam-pemulihan-infrastruktur-wamena",
-      "url": "https://www.cnnindonesia.com/nasional/20261218174017-25-1440612/menteri-pu-libatkan-warga-lokal-dalam-pemulihan-infrastruktur-wamena",
-      "title": "Menteri PU Libatkan Warga Lokal dalam Pemulihan Infrastruktur Wamena",
-      "summary": "Menteri PU Dody Hanggodo meninjau pemulihan infrastruktur di Wamena pasca-kerusuhan, libatkan masyarakat lokal untuk percepat proses pemulihan.",
-      "content_html": "Menteri PU Dody Hanggodo meninjau pemulihan infrastruktur di Wamena pasca-kerusuhan, libatkan masyarakat lokal untuk percepat proses pemulihan.",
-      "date_published": "2026-12-18T18:17:00Z",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/18/kementerian-pu-1797590317675_169.jpeg?w=360&q=90"
-    },
-    {
-      "id": "https://www.cnnindonesia.com/nasional/20261218173133-12-1440618/polisi-ungkap-chat-wa-bos-showroom-dan-enji-soal-tawar-menawar-senpi",
-      "url": "https://www.cnnindonesia.com/nasional/20261218173133-12-1440618/polisi-ungkap-chat-wa-bos-showroom-dan-enji-soal-tawar-menawar-senpi",
-      "title": "Polisi Ungkap Chat WA Bos Showroom dan Enji soal Tawar Menawar Senpi",
-      "summary": "Polisi mengungkap komunikasi antara Enji dan pengusaha SS terkait tawar-menawar senjata sebelum SS ditemukan tewas.",
-      "content_html": "Polisi mengungkap komunikasi antara Enji dan pengusaha SS terkait tawar-menawar senjata sebelum SS ditemukan tewas.",
-      "date_published": "2026-12-18T18:08:00Z",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/18/puslabfor-olah-tkp-penembakan-di-depok-1797583993190_169.jpeg?w=360&q=90"
-    },
-    {
-      "id": "https://www.cnnindonesia.com/nasional/20261218180055-12-1440630/arif-kurniawan-ditetapkan-jadi-tersangka-kasus-korupsi-nikel",
-      "url": "https://www.cnnindonesia.com/nasional/20261218180055-12-1440630/arif-kurniawan-ditetapkan-jadi-tersangka-kasus-korupsi-nikel",
-      "title": "Arif Kurniawan Ditetapkan Jadi Tersangka Kasus Korupsi Nikel",
-      "summary": "Kejaksaan Agung (Kejagung) menetapkan tiga tersangka baru kasus dugaan korupsi dan TPPU tata kelola nikel di Sulawesi Tenggara (Sultra) periode 2013-2025.",
-      "content_html": "Kejaksaan Agung (Kejagung) menetapkan tiga tersangka baru kasus dugaan korupsi dan TPPU tata kelola nikel di Sulawesi Tenggara (Sultra) periode 2013-2025.",
-      "date_published": "2026-12-18T18:07:00Z",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/18/arif-kurniawan-hingga-korporasi-jadi-tersangka-baru-kasus-korupsi-dan-tppu-nikel-1797591909000_169.jpeg?w=360&q=90"
-    },
-    {
-      "id": "https://www.cnnindonesia.com/nasional/20261218172156-25-1440606/kementerian-pu-tangani-longsor-jalan-dan-lereng-rel-di-sukabumi",
-      "url": "https://www.cnnindonesia.com/nasional/20261218172156-25-1440606/kementerian-pu-tangani-longsor-jalan-dan-lereng-rel-di-sukabumi",
-      "title": "Kementerian PU Tangani Longsor Jalan dan Lereng Rel di Sukabumi",
-      "summary": "Menteri Dody menyatakan Kementerian PU bersiap siaga menangani banjir dan longsor pada musim hujan akhir tahun ini.",
-      "content_html": "Menteri Dody menyatakan Kementerian PU bersiap siaga menangani banjir dan longsor pada musim hujan akhir tahun ini.",
-      "date_published": "2026-12-18T17:52:00Z",
-      "image": "https://akcdn.detik.net.id/visual/2026/12/18/kementerian-pu-1797589691344_169.jpeg?w=360&q=90"
-    },
-    {
-      "id": "https://www.cnnindonesia.com/nasional/20261218171838-12-1440604/kapolri-bakal-gandeng-komdigi-ojk-atasi-pinjol-menyengsarakan-rakyat",
-      "url": "https://www.cnnindonesia.com/nasional/20261218171838-12-1440604/kapolri-bakal-gandeng-komdigi-ojk-atasi-pinjol-menyengsarakan-rakyat",
-      "title": "Kapolri Bakal Gandeng Komdigi-OJK Atasi Pinjol Menyengsarakan Rakyat",
-      "summary": "Kapolri Jenderal Suyudi Ario Seto berkoordinasi dengan OJK dan Komdigi untuk menangani masalah pinjaman online yang menyengsarakan masyarakat.",
-      "content_html": "Kapolri Jenderal Suyudi Ario Seto berkoordinasi dengan OJK dan Komdigi untuk menangani masalah pinjaman online yang menyengsarakan masyarakat.",
-      "date_published": "2026-12-18T17:48:00Z",
-      "image": "https://akcdn.detik.net.id/visual/2026/11/12/rapat-kerja-polri-dengan-komisi-iii-dpr-1794452360708_169.jpeg?w=360&q=90"
     }
   ]
 }

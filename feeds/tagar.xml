@@ -5,11 +5,21 @@
     <link>https://www.tagar.id</link>
     <description>Situs berita online Indonesia Tagar News, sajikan kabar terkini dari Jakarta dan daerah, beragam rubrik dan cerita menarik.</description>
     <language>id</language>
-    <lastBuildDate>Fri, 18 Dec 2026 05:43:34 GMT</lastBuildDate>
-    <pubDate>Fri, 18 Dec 2026 02:59:00 GMT</pubDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:04:57 GMT</lastBuildDate>
+    <pubDate>Fri, 18 Dec 2026 23:42:00 GMT</pubDate>
     <ttl>30</ttl>
     <generator>SietekMalut RSS Feed Generator</generator>
     <atom:link href="https://sietekmalut.github.io/feeds/tagar.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Bayern Munich Menang Atas Werder Bremen di Bundesliga Jerman 2026/2027</title>
+      <link>https://www.tagar.id/bayern-munich-menang-atas-werder-bremen-di-bundesliga-jerman-2026-2027</link>
+      <guid isPermaLink="false">https://www.tagar.id/bayern-munich-menang-atas-werder-bremen-di-bundesliga-jerman-2026-2027</guid>
+      <pubDate>Fri, 18 Dec 2026 23:42:00 GMT</pubDate>
+      <description>Luis Diaz tampil gemilang dengan melewati dua pemain lawan</description>
+      <dc:creator>Syaiful W Harahap</dc:creator>
+      <category>Bola</category>
+      <enclosure url="https://www.tagar.id/uploads/2026/12/19/1797637348105-l-diaz-edited.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>TransNusa Perluas Jaringan ke Sulawesi Tenggara Lewat Rute Bali–Wakatobi–Kendari Perkuat Konektivitas ke Indonesia Timur</title>
       <link>https://www.tagar.id/transnusa-perluas-jaringan-ke-sulawesi-tenggara-lewat-rute-bali-wakatobi-kendari-perkuat-konektivitas-ke-indonesia-timur</link>
@@ -299,16 +309,6 @@
       <dc:creator>Mila Yefriza</dc:creator>
       <category>Nasional</category>
       <enclosure url="https://www.tagar.id/uploads/2026/12/10/1796913781463-images-2-edited.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Presiden Prabowo Duduk Bersebelahan dengan Sugiono di Peluncuran Perlinsos Digital</title>
-      <link>https://www.tagar.id/presiden-prabowo-duduk-bersebelahan-dengan-sugiono-di-peluncuran-perlinsos-digital</link>
-      <guid isPermaLink="false">https://www.tagar.id/presiden-prabowo-duduk-bersebelahan-dengan-sugiono-di-peluncuran-perlinsos-digital</guid>
-      <pubDate>Thu, 10 Dec 2026 14:39:00 GMT</pubDate>
-      <description>Presiden Prabowo Subianto duduk bersebelahan dengan Menteri Koordinator Bidang Pembangunan Manusia dan Kebudayaan Sugiono dalam acara peluncuran Perlindungan Sosial (Perlinsos) Digital di Kementerian Sosial RI</description>
-      <dc:creator>Mila Yefriza</dc:creator>
-      <category>Nasional</category>
-      <enclosure url="https://www.tagar.id/uploads/2026/12/10/1796913561778-6b1a93c810364-sugiono-dampingi-prabowo-saat-peluncuran-perlinsos-digital-gemini-.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
