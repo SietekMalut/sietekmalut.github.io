@@ -7,40 +7,184 @@
   "language": "id",
   "items": [
     {
+      "id": "https://www.antaranews.com/berita/5929235/bulog-maluku-siap-serap-jagung-pipil-dengan-harga-rp6400-per-kilogram",
+      "url": "https://www.antaranews.com/berita/5929235/bulog-maluku-siap-serap-jagung-pipil-dengan-harga-rp6400-per-kilogram",
+      "title": "Bulog Maluku siap serap jagung pipil dengan harga Rp6.400 per kilogram",
+      "summary": "44 menit lalu",
+      "content_text": "44 menit lalu",
+      "date_published": "2026-12-19T14:53:06Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/19/IMG_8482.jpeg"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5929223/pemkot-semarang-siapkan-operasi-pasar-tiga-hari-berturut-turut",
+      "url": "https://www.antaranews.com/berita/5929223/pemkot-semarang-siapkan-operasi-pasar-tiga-hari-berturut-turut",
+      "title": "Pemkot Semarang siapkan operasi pasar tiga hari berturut-turut",
+      "summary": "49 menit lalu",
+      "content_text": "49 menit lalu",
+      "date_published": "2026-12-19T14:48:06Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/19/IMG_20261219_212521.jpg"
+    },
+    {
+      "id": "https://www.antaranews.com/video/5929205/wamendag-pantau-harga-pangan-jelang-nataru-di-pasar-sukaramai-medan",
+      "url": "https://www.antaranews.com/video/5929205/wamendag-pantau-harga-pangan-jelang-nataru-di-pasar-sukaramai-medan",
+      "title": "Wamendag pantau harga pangan jelang Nataru di Pasar Sukaramai Medan",
+      "summary": "1 jam lalu",
+      "content_text": "1 jam lalu",
+      "date_published": "2026-12-19T14:37:06Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/WAMENDAG-PANTAU-HARGA-PANGAN-JELANG-NATARU-DI-PASAR-SUKARAMAI-MEDAN.jpg"
+    },
+    {
+      "id": "https://www.antaranews.com/video/5929148/pertamina-jawa-bagian-tengah-hadirkan-layanan-tambahan-saat-nataru",
+      "url": "https://www.antaranews.com/video/5929148/pertamina-jawa-bagian-tengah-hadirkan-layanan-tambahan-saat-nataru",
+      "title": "Pertamina Jawa Bagian Tengah hadirkan layanan tambahan saat Nataru",
+      "summary": "1 jam lalu",
+      "content_text": "1 jam lalu",
+      "date_published": "2026-12-19T14:37:06Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/PERTAMINA-JAWA-BAGIAN-TENGAH-HADIRKAN-LAYANAN-TAMBAHAN-SAAT-NATARU.jpg"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5929112/bulog-pasok-kebutuhan-ke-42-kdmp-di-aceh-perkuat-akses-pangan-warga",
+      "url": "https://www.antaranews.com/berita/5929112/bulog-pasok-kebutuhan-ke-42-kdmp-di-aceh-perkuat-akses-pangan-warga",
+      "title": "Bulog pasok kebutuhan ke 42 KDMP di Aceh perkuat akses pangan warga",
+      "summary": "2 jam lalu",
+      "content_text": "2 jam lalu",
+      "date_published": "2026-12-19T13:37:06Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/19/1002562517.jpg"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5929100/bulog-jambi-cek-kualitas-beras-di-kdkmp-upaya-perkuat-kemitraan",
+      "url": "https://www.antaranews.com/berita/5929100/bulog-jambi-cek-kualitas-beras-di-kdkmp-upaya-perkuat-kemitraan",
+      "title": "Bulog Jambi cek kualitas beras di KDKMP upaya perkuat kemitraan",
+      "summary": "3 jam lalu",
+      "content_text": "3 jam lalu",
+      "date_published": "2026-12-19T12:37:06Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/19/876463.jpg"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5929097/pemprov-malut-siapkan-800-paket-sembako-murah-untuk-warga-ternate",
+      "url": "https://www.antaranews.com/berita/5929097/pemprov-malut-siapkan-800-paket-sembako-murah-untuk-warga-ternate",
+      "title": "Pemprov Malut siapkan 800 paket sembako murah untuk warga Ternate",
+      "summary": "3 jam lalu",
+      "content_text": "3 jam lalu",
+      "date_published": "2026-12-19T12:37:06Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/19/IMG_6761.jpeg"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5929079/wamendag-sebut-kebutuhan-pokok-di-medan-relatif-stabil-jelang-natal",
+      "url": "https://www.antaranews.com/berita/5929079/wamendag-sebut-kebutuhan-pokok-di-medan-relatif-stabil-jelang-natal",
+      "title": "Wamendag sebut kebutuhan pokok di Medan relatif stabil jelang Natal",
+      "summary": "3 jam lalu",
+      "content_text": "3 jam lalu",
+      "date_published": "2026-12-19T12:37:06Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/19/1000162836.jpg"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5929058/wapres-ingatkan-harga-harga-dijaga-jelang-libur-natal-dan-tahun-baru",
+      "url": "https://www.antaranews.com/berita/5929058/wapres-ingatkan-harga-harga-dijaga-jelang-libur-natal-dan-tahun-baru",
+      "title": "Wapres ingatkan harga-harga dijaga jelang libur Natal dan Tahun Baru",
+      "summary": "3 jam lalu",
+      "content_text": "3 jam lalu",
+      "date_published": "2026-12-19T12:37:06Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/19/WhatsApp-Image-2026-12-19-at-17.07.51.jpeg"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5929019/dirut-bulog-wali-kota-bogor-tinjau-kdkmp-pastikan-mutu-beras-sphp",
+      "url": "https://www.antaranews.com/berita/5929019/dirut-bulog-wali-kota-bogor-tinjau-kdkmp-pastikan-mutu-beras-sphp",
+      "title": "Dirut Bulog-Wali Kota Bogor tinjau KDKMP pastikan mutu beras SPHP",
+      "summary": "3 jam lalu",
+      "content_text": "3 jam lalu",
+      "date_published": "2026-12-19T12:37:06Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/19/IMG_5084.jpeg"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5929010/pertamina-pastikan-stok-bbm-malang-raya-aman-saat-nataru",
+      "url": "https://www.antaranews.com/berita/5929010/pertamina-pastikan-stok-bbm-malang-raya-aman-saat-nataru",
+      "title": "Pertamina pastikan stok BBM Malang Raya aman saat Nataru",
+      "summary": "3 jam lalu",
+      "content_text": "3 jam lalu",
+      "date_published": "2026-12-19T12:37:06Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/19/1001687916.jpg"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5928998/bulog-banyumas-awasi-kualitas-beras-sphp-di-gerai-kdmp",
+      "url": "https://www.antaranews.com/berita/5928998/bulog-banyumas-awasi-kualitas-beras-sphp-di-gerai-kdmp",
+      "title": "Bulog Banyumas awasi kualitas beras SPHP di gerai KDMP",
+      "summary": "4 jam lalu",
+      "content_text": "4 jam lalu",
+      "date_published": "2026-12-19T11:37:06Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/19/1001391830.jpg"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5928974/bapanas-pastikanproyeksi-neraca-pangan-aman-hingga-akhir-tahun",
+      "url": "https://www.antaranews.com/berita/5928974/bapanas-pastikanproyeksi-neraca-pangan-aman-hingga-akhir-tahun",
+      "title": "Bapanas pastikan proyeksi neraca pangan aman hingga akhir tahun",
+      "summary": "4 jam lalu",
+      "content_text": "4 jam lalu",
+      "date_published": "2026-12-19T11:37:06Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/19/1001230282.jpg"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5928965/kementrans-rampungkan-1395-km-drainase-di-enam-kawasan-transmigrasi",
+      "url": "https://www.antaranews.com/berita/5928965/kementrans-rampungkan-1395-km-drainase-di-enam-kawasan-transmigrasi",
+      "title": "Kementrans rampungkan 13,95 km drainase di enam kawasan transmigrasi",
+      "summary": "4 jam lalu",
+      "content_text": "4 jam lalu",
+      "date_published": "2026-12-19T11:37:06Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/19/1000249401.jpg"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5928944/wamentan-pimpin-rakor-kejar-target-luas-tambah-tanam-di-karawang",
+      "url": "https://www.antaranews.com/berita/5928944/wamentan-pimpin-rakor-kejar-target-luas-tambah-tanam-di-karawang",
+      "title": "Wamentan pimpin rakor kejar target luas tambah tanam di Karawang",
+      "summary": "4 jam lalu",
+      "content_text": "4 jam lalu",
+      "date_published": "2026-12-19T11:37:06Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/19/IMG-20261219-WA0021.jpg"
+    },
+    {
       "id": "https://www.antaranews.com/berita/5928893/pertamina-operasikan-terminal-balongan-24-jam-pada-libur-akhir-tahun",
       "url": "https://www.antaranews.com/berita/5928893/pertamina-operasikan-terminal-balongan-24-jam-pada-libur-akhir-tahun",
       "title": "Pertamina operasikan Terminal Balongan 24 jam pada libur akhir tahun",
-      "summary": "44 menit lalu",
-      "content_text": "44 menit lalu",
-      "date_published": "2026-12-19T10:00:35Z",
-      "image": "https://img.antaranews.com/cache/180x120/2026/12/19/1001721008.jpg"
+      "summary": "5 jam lalu",
+      "content_text": "5 jam lalu",
+      "date_published": "2026-12-19T10:00:00Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/19/1001721008.jpg"
     },
     {
       "id": "https://www.antaranews.com/berita/5928890/bulog-sumut-pastikan-stok-beras-libur-tahun-baru-2027-kondisi-aman",
       "url": "https://www.antaranews.com/berita/5928890/bulog-sumut-pastikan-stok-beras-libur-tahun-baru-2027-kondisi-aman",
       "title": "Bulog Sumut pastikan stok beras libur Tahun Baru 2027 kondisi aman",
-      "summary": "48 menit lalu",
-      "content_text": "48 menit lalu",
-      "date_published": "2026-12-19T09:56:35Z",
-      "image": "https://img.antaranews.com/cache/180x120/2026/12/19/1001485160.jpg"
+      "summary": "5 jam lalu",
+      "content_text": "5 jam lalu",
+      "date_published": "2026-12-19T09:56:00Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/19/1001485160.jpg"
     },
     {
       "id": "https://www.antaranews.com/berita/5928875/wamentan-dorong-peningkatan-produk-padi-di-karawang",
       "url": "https://www.antaranews.com/berita/5928875/wamentan-dorong-peningkatan-produk-padi-di-karawang",
       "title": "Wamentan dorong peningkatan produk padi di Karawang",
-      "summary": "1 jam lalu",
-      "content_text": "1 jam lalu",
-      "date_published": "2026-12-19T09:44:35Z",
-      "image": "https://img.antaranews.com/cache/180x120/2026/12/19/IMG-20261219-WA0016.jpg"
+      "summary": "5 jam lalu",
+      "content_text": "5 jam lalu",
+      "date_published": "2026-12-19T09:44:00Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/19/IMG-20261219-WA0016.jpg"
     },
     {
       "id": "https://www.antaranews.com/berita/5928824/wamendag-pastikan-pasokan-pokok-relatif-stabil-jelang-natal-2026",
       "url": "https://www.antaranews.com/berita/5928824/wamendag-pastikan-pasokan-pokok-relatif-stabil-jelang-natal-2026",
       "title": "Wamendag pastikan pasokan pokok relatif stabil jelang Natal 2026",
-      "summary": "1 jam lalu",
-      "content_text": "1 jam lalu",
-      "date_published": "2026-12-19T09:44:35Z",
-      "image": "https://img.antaranews.com/cache/180x120/2026/12/19/1001230163.jpg"
+      "summary": "6 jam lalu",
+      "content_text": "6 jam lalu",
+      "date_published": "2026-12-19T09:44:00Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/19/1001230163.jpg"
+    },
+    {
+      "id": "https://www.antaranews.com/video/5928830/bulog-perluas-akses-beras-sphp-melalui-kopdes-merah-putih",
+      "url": "https://www.antaranews.com/video/5928830/bulog-perluas-akses-beras-sphp-melalui-kopdes-merah-putih",
+      "title": "Bulog perluas akses beras SPHP melalui Kopdes Merah Putih",
+      "summary": "6 jam lalu",
+      "content_text": "6 jam lalu",
+      "date_published": "2026-12-19T09:37:06Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/BULOG-PERLUAS-AKSES-BERAS-SPHP-MELALUI-KOPDES-MERAH-PUTIH.jpg"
     },
     {
       "id": "https://www.antaranews.com/berita/5928782/dirut-bulog-naik-krl-sidak-harga-pangan-menjelang-nataru-di-bogor",
@@ -48,8 +192,7 @@
       "title": "Dirut Bulog naik KRL sidak harga pangan menjelang Nataru di Bogor",
       "summary": "2 jam lalu",
       "content_text": "2 jam lalu",
-      "date_published": "2026-12-19T08:44:35Z",
-      "image": "https://img.antaranews.com/cache/180x120/2026/12/19/IMG_5057.jpeg"
+      "date_published": "2026-12-19T08:44:00Z"
     },
     {
       "id": "https://www.antaranews.com/berita/5928764/dkp-batang-progres-kampung-nelayan-merah-putih-bervariasi",
@@ -57,8 +200,7 @@
       "title": "DKP Batang: Progres Kampung Nelayan Merah Putih bervariasi",
       "summary": "2 jam lalu",
       "content_text": "2 jam lalu",
-      "date_published": "2026-12-19T08:44:35Z",
-      "image": "https://img.antaranews.com/cache/180x120/2026/12/11/WhatsApp-Image-2026-12-11-at-21.58.42-3.jpeg"
+      "date_published": "2026-12-19T08:44:00Z"
     },
     {
       "id": "https://www.antaranews.com/video/5928743/bulog-sediakan-41-juta-ton-stok-beras-nasional-hadapi-nataru",
@@ -66,8 +208,7 @@
       "title": "Bulog sediakan 4,1 juta ton stok beras nasional hadapi Nataru",
       "summary": "2 jam lalu",
       "content_text": "2 jam lalu",
-      "date_published": "2026-12-19T08:44:35Z",
-      "image": "https://img.antaranews.com/cache/180x120/2026/12/BULOG-SEDIAKAN-4-1-JUTA-TON-STOK-BERAS-NASIONAL-HADAPI-NATARU_1.jpg"
+      "date_published": "2026-12-19T08:44:00Z"
     },
     {
       "id": "https://www.antaranews.com/berita/5928728/polres-kepulauan-seribu-lanjutkan-bedah-rumah-kedua-di-pulah-panggang",
@@ -75,8 +216,7 @@
       "title": "Polres Kepulauan Seribu lanjutkan bedah rumah kedua di Pulah Panggang",
       "summary": "2 jam lalu",
       "content_text": "2 jam lalu",
-      "date_published": "2026-12-19T08:44:35Z",
-      "image": "https://img.antaranews.com/cache/180x120/2026/12/19/a0eaa993-ff68-47d1-8d4d-ef5e4a1ceecd.jpeg"
+      "date_published": "2026-12-19T08:44:00Z"
     },
     {
       "id": "https://www.antaranews.com/berita/5928722/ibc-permintaan-baterai-ditopang-kendaraan-listrik-hingga-data-center",
@@ -84,8 +224,7 @@
       "title": "IBC: Permintaan baterai ditopang kendaraan listrik hingga data center",
       "summary": "3 jam lalu",
       "content_text": "3 jam lalu",
-      "date_published": "2026-12-19T07:44:35Z",
-      "image": "https://img.antaranews.com/cache/180x120/2026/12/19/WhatsApp-Image-2026-12-19-at-13.59.09_edit_417751112223752.jpg"
+      "date_published": "2026-12-19T07:44:00Z"
     },
     {
       "id": "https://www.antaranews.com/berita/5928674/pln-plts-100-gwp-kurangi-penggunaan-bbm-di-kelistrikan-nasional",
@@ -93,8 +232,7 @@
       "title": "PLN: PLTS 100 GWp kurangi penggunaan BBM di kelistrikan nasional",
       "summary": "4 jam lalu",
       "content_text": "4 jam lalu",
-      "date_published": "2026-12-19T06:44:35Z",
-      "image": "https://img.antaranews.com/cache/180x120/2026/12/19/14438.jpg"
+      "date_published": "2026-12-19T06:44:00Z"
     },
     {
       "id": "https://www.antaranews.com/berita/5928665/pemprov-lampung-targetkan-satu-juta-cabai-ditanam-pada-2027",
@@ -102,8 +240,7 @@
       "title": "Pemprov Lampung targetkan satu juta cabai ditanam pada 2027",
       "summary": "4 jam lalu",
       "content_text": "4 jam lalu",
-      "date_published": "2026-12-19T06:44:35Z",
-      "image": "https://img.antaranews.com/cache/180x120/2026/07/17/1000606828.jpg"
+      "date_published": "2026-12-19T06:44:00Z"
     },
     {
       "id": "https://www.antaranews.com/berita/5928650/bulog-wamena-sediakan-beras-komersial-bagi-masyarakat-jelang-nataru",
@@ -111,8 +248,7 @@
       "title": "Bulog Wamena sediakan beras komersial bagi masyarakat jelang Nataru",
       "summary": "4 jam lalu",
       "content_text": "4 jam lalu",
-      "date_published": "2026-12-19T06:44:35Z",
-      "image": "https://img.antaranews.com/cache/180x120/2026/12/19/WhatsApp-Image-2026-12-19-at-14.55.34.jpeg"
+      "date_published": "2026-12-19T06:44:00Z"
     },
     {
       "id": "https://www.antaranews.com/berita/5928590/pln-membidik-investasi-188-miliar-dolar-as-kembangkan-ebt-transmisi",
@@ -120,8 +256,7 @@
       "title": "PLN membidik investasi 188 miliar dolar AS kembangkan EBT-transmisi",
       "summary": "5 jam lalu",
       "content_text": "5 jam lalu",
-      "date_published": "2026-12-19T05:44:35Z",
-      "image": "https://img.antaranews.com/cache/180x120/2026/12/19/WhatsApp-Image-2026-12-19-at-11.43.59_edit_413779477851441.jpg"
+      "date_published": "2026-12-19T05:44:00Z"
     },
     {
       "id": "https://www.antaranews.com/berita/5928506/pln-batam-teken-perjanjian-pembangunan-pltgu-berkapasitas-150-mw",
@@ -129,142 +264,7 @@
       "title": "PLN Batam teken perjanjian pembangunan PLTGU berkapasitas 150 MW",
       "summary": "7 jam lalu",
       "content_text": "7 jam lalu",
-      "date_published": "2026-12-19T03:06:00Z",
-      "image": "https://img.antaranews.com/cache/180x120/2026/12/19/d8abc8f2-61fc-44c1-bd6a-041aa331f90c.jpeg"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5928497/dirut-bulog-fokus-jaga-ketahanan-pangan-di-tengah-isu-calon-mentan",
-      "url": "https://www.antaranews.com/berita/5928497/dirut-bulog-fokus-jaga-ketahanan-pangan-di-tengah-isu-calon-mentan",
-      "title": "Dirut Bulog fokus jaga ketahanan pangan di tengah isu calon Mentan",
-      "summary": "8 jam lalu",
-      "content_text": "8 jam lalu",
-      "date_published": "2026-12-19T03:06:00Z",
-      "image": "https://img.antaranews.com/cache/180x120/2026/12/19/1000249321.jpg"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5928440/pihps-catat-harga-cabai-rawit-rp107600-kg-telur-ayam-rp30550-kg",
-      "url": "https://www.antaranews.com/berita/5928440/pihps-catat-harga-cabai-rawit-rp107600-kg-telur-ayam-rp30550-kg",
-      "title": "PIHPS catat harga cabai rawit Rp107.600/kg, telur ayam Rp30.550/kg",
-      "summary": "9 jam lalu",
-      "content_text": "9 jam lalu",
-      "date_published": "2026-12-19T01:06:00Z",
-      "image": "https://img.antaranews.com/cache/180x120/2026/09/05/75390BF0-CD96-4654-8237-0A6F37111351.jpeg"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5928428/mensos-pastikan-keamanan-siswa-sr-dari-kekerasan-hingga-intoleransi",
-      "url": "https://www.antaranews.com/berita/5928428/mensos-pastikan-keamanan-siswa-sr-dari-kekerasan-hingga-intoleransi",
-      "title": "Mensos pastikan keamanan siswa SR dari kekerasan hingga intoleransi",
-      "summary": "10 jam lalu",
-      "content_text": "10 jam lalu",
-      "date_published": "2026-12-19T01:06:00Z",
-      "image": "https://img.antaranews.com/cache/180x120/2026/12/19/14399.jpg"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5928242/esdm-nilai-lng-berpotensi-perluas-akses-gas-di-luar-jaringan-transmisi",
-      "url": "https://www.antaranews.com/berita/5928242/esdm-nilai-lng-berpotensi-perluas-akses-gas-di-luar-jaringan-transmisi",
-      "title": "ESDM nilai LNG berpotensi perluas akses gas di luar jaringan transmisi",
-      "summary": "19 jam lalu",
-      "content_text": "19 jam lalu",
-      "date_published": "2026-12-18T15:55:00Z",
-      "image": "https://img.antaranews.com/cache/180x120/2026/12/18/PHOTO-2026-12-18-17-58-18.jpg"
-    },
-    {
-      "id": "https://www.antaranews.com/video/5928176/bgn-catat-indeks-insiden-mbg-turun-ke-05-per-sejuta-porsi",
-      "url": "https://www.antaranews.com/video/5928176/bgn-catat-indeks-insiden-mbg-turun-ke-05-per-sejuta-porsi",
-      "title": "BGN catat indeks insiden MBG turun ke 0,5 per sejuta porsi",
-      "summary": "19 jam lalu",
-      "content_text": "19 jam lalu",
-      "date_published": "2026-12-18T15:55:00Z",
-      "image": "https://img.antaranews.com/cache/180x120/2026/12/AB_BGN-CATAT-INDEKS-INSIDEN-MBG-TURUN-KE-0-5-PER-SEJUTA-PORSI.jpg"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5928188/id-food-sgn-memperkuat-pasokan-gula-hadapi-nataru-dan-idul-fitri",
-      "url": "https://www.antaranews.com/berita/5928188/id-food-sgn-memperkuat-pasokan-gula-hadapi-nataru-dan-idul-fitri",
-      "title": "ID FOOD-SGN memperkuat pasokan gula hadapi Nataru dan Idul Fitri",
-      "summary": "19 jam lalu",
-      "content_text": "19 jam lalu",
-      "date_published": "2026-12-18T15:55:00Z",
-      "image": "https://img.antaranews.com/cache/180x120/2026/12/18/IMG_4979.jpeg"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5928155/bgn-luncurkan-si-mitra-bgn-perseorangan-bisa-menjadi-mitra-sppg",
-      "url": "https://www.antaranews.com/berita/5928155/bgn-luncurkan-si-mitra-bgn-perseorangan-bisa-menjadi-mitra-sppg",
-      "title": "BGN luncurkan Si Mitra BGN, perseorangan bisa menjadi mitra SPPG",
-      "summary": "14 jam lalu",
-      "content_text": "14 jam lalu",
-      "date_published": "2026-12-18T14:55:00Z"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5928122/wamentan-saleh-dorong-dokter-hewan-perkuat-peternakan-nasional",
-      "url": "https://www.antaranews.com/berita/5928122/wamentan-saleh-dorong-dokter-hewan-perkuat-peternakan-nasional",
-      "title": "Wamentan Saleh dorong dokter hewan perkuat peternakan nasional",
-      "summary": "14 jam lalu",
-      "content_text": "14 jam lalu",
-      "date_published": "2026-12-18T14:55:00Z"
-    },
-    {
-      "id": "https://www.antaranews.com/video/5928062/menko-bahlil-dorong-percepatan-investasi-dan-konstruksi-blok-masela",
-      "url": "https://www.antaranews.com/video/5928062/menko-bahlil-dorong-percepatan-investasi-dan-konstruksi-blok-masela",
-      "title": "Menko Bahlil dorong percepatan investasi dan konstruksi Blok Masela",
-      "summary": "14 jam lalu",
-      "content_text": "14 jam lalu",
-      "date_published": "2026-12-18T14:55:00Z"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5928065/bgn-pangkas-rantai-perantara-pola-kemitraan-sppg",
-      "url": "https://www.antaranews.com/berita/5928065/bgn-pangkas-rantai-perantara-pola-kemitraan-sppg",
-      "title": "BGN pangkas rantai perantara pola kemitraan SPPG",
-      "summary": "14 jam lalu",
-      "content_text": "14 jam lalu",
-      "date_published": "2026-12-18T14:55:00Z"
-    },
-    {
-      "id": "https://www.antaranews.com/video/5927876/kementan-siapkan-107-ribu-ton-benih-padi-untuk-pertanian-modern-2027",
-      "url": "https://www.antaranews.com/video/5927876/kementan-siapkan-107-ribu-ton-benih-padi-untuk-pertanian-modern-2027",
-      "title": "Kementan siapkan 107 ribu ton benih padi untuk Pertanian Modern 2027",
-      "summary": "14 jam lalu",
-      "content_text": "14 jam lalu",
-      "date_published": "2026-12-18T14:55:00Z"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5928038/turki-membantu-peternak-bogor-tingkatkan-nilai-tambah-produksi-susu",
-      "url": "https://www.antaranews.com/berita/5928038/turki-membantu-peternak-bogor-tingkatkan-nilai-tambah-produksi-susu",
-      "title": "Turki membantu peternak Bogor tingkatkan nilai tambah produksi susu",
-      "summary": "15 jam lalu",
-      "content_text": "15 jam lalu",
-      "date_published": "2026-12-18T14:55:00Z"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5928020/pemkab-magetan-dorong-percepatan-tanam-antisipasi-musim-hujan-singkat",
-      "url": "https://www.antaranews.com/berita/5928020/pemkab-magetan-dorong-percepatan-tanam-antisipasi-musim-hujan-singkat",
-      "title": "Pemkab Magetan dorong percepatan tanam antisipasi musim hujan singkat",
-      "summary": "15 jam lalu",
-      "content_text": "15 jam lalu",
-      "date_published": "2026-12-18T13:55:00Z"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5927954/pemkab-banjar-perkuat-produksi-pangan-melalui-modernisasi-pertanian",
-      "url": "https://www.antaranews.com/berita/5927954/pemkab-banjar-perkuat-produksi-pangan-melalui-modernisasi-pertanian",
-      "title": "Pemkab Banjar perkuat produksi pangan melalui modernisasi pertanian",
-      "summary": "15 jam lalu",
-      "content_text": "15 jam lalu",
-      "date_published": "2026-12-18T13:55:00Z"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5927867/pertamina-optimalkan-171-spbu-layani-wisatawan-di-ciayumajakuning",
-      "url": "https://www.antaranews.com/berita/5927867/pertamina-optimalkan-171-spbu-layani-wisatawan-di-ciayumajakuning",
-      "title": "Pertamina optimalkan 171 SPBU layani wisatawan di Ciayumajakuning",
-      "summary": "16 jam lalu",
-      "content_text": "16 jam lalu",
-      "date_published": "2026-12-18T12:55:00Z"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5927780/pertamina-tambah-pasokan-pertalite-dan-biosolar-di-ponorogo",
-      "url": "https://www.antaranews.com/berita/5927780/pertamina-tambah-pasokan-pertalite-dan-biosolar-di-ponorogo",
-      "title": "Pertamina tambah pasokan pertalite dan biosolar di Ponorogo",
-      "summary": "16 jam lalu",
-      "content_text": "16 jam lalu",
-      "date_published": "2026-12-18T12:55:00Z"
+      "date_published": "2026-12-19T03:06:00Z"
     }
   ]
 }
