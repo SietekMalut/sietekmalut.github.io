@@ -5,11 +5,21 @@
     <link>https://www.tagar.id</link>
     <description>Situs berita online Indonesia Tagar News, sajikan kabar terkini dari Jakarta dan daerah, beragam rubrik dan cerita menarik.</description>
     <language>id</language>
-    <lastBuildDate>Sun, 20 Dec 2026 01:16:04 GMT</lastBuildDate>
-    <pubDate>Sun, 20 Dec 2026 01:10:00 GMT</pubDate>
+    <lastBuildDate>Sun, 20 Dec 2026 06:49:30 GMT</lastBuildDate>
+    <pubDate>Sun, 20 Dec 2026 01:19:00 GMT</pubDate>
     <ttl>30</ttl>
     <generator>SietekMalut RSS Feed Generator</generator>
     <atom:link href="https://sietekmalut.github.io/feeds/tagar.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Barcelona Bungkam Real Sociedad di La Liga Spanyol 2026/2027</title>
+      <link>https://www.tagar.id/barcelona-bungkam-real-sociedad-di-la-liga-spanyol-2026-2027</link>
+      <guid isPermaLink="false">https://www.tagar.id/barcelona-bungkam-real-sociedad-di-la-liga-spanyol-2026-2027</guid>
+      <pubDate>Sun, 20 Dec 2026 01:19:00 GMT</pubDate>
+      <description>Sebagai juara bertahan, Barcelona kini unggul 11 poin atas Real Madrid</description>
+      <dc:creator>Syaiful W Harahap</dc:creator>
+      <category>Bola</category>
+      <enclosure url="https://www.tagar.id/uploads/2026/12/20/1797729521522-raphinha-lawan-sociedad-edited.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>Liverpool Catat Kemenangan Atas Tottenham Hotspur di Liga Premier Inggris 2026/2027</title>
       <link>https://www.tagar.id/liverpool-catat-kemenangan-atas-tottenham-hotspur-di-liga-premier-inggris-2026-2027</link>
@@ -299,16 +309,6 @@
       <dc:creator>Mila Yefriza</dc:creator>
       <category>Travel</category>
       <enclosure url="https://www.tagar.id/uploads/2026/12/11/1796969927242-inikah-edited.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Liburan Keluarga Tanpa Drama</title>
-      <link>https://www.tagar.id/liburan-keluarga-tanpa-drama</link>
-      <guid isPermaLink="false">https://www.tagar.id/liburan-keluarga-tanpa-drama</guid>
-      <pubDate>Fri, 11 Dec 2026 06:12:00 GMT</pubDate>
-      <description>Liburan akhir tahun menjadi momen tepat untuk menciptakan kenangan bersama keluarga. Namun, bepergian dengan si kecil punya tantangan tersendiri</description>
-      <dc:creator>Mila Yefriza</dc:creator>
-      <category>Travel</category>
-      <enclosure url="https://www.tagar.id/uploads/2026/12/11/1796969487211-1213141-edited.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>

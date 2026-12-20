@@ -5,11 +5,19 @@
     <link>https://indotimur.com</link>
     <description>Indotimur - Inspirasi Baru Untuk Indonesia</description>
     <language>id</language>
-    <lastBuildDate>Wed, 16 Dec 2026 17:36:36 GMT</lastBuildDate>
-    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    <lastBuildDate>Sun, 20 Dec 2026 06:49:30 GMT</lastBuildDate>
+    <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
     <ttl>30</ttl>
     <generator>SietekMalut RSS Feed Generator</generator>
     <atom:link href="https://sietekmalut.github.io/feeds/indotimur.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Wabup Helmi Lepas Fun Run Makayoa</title>
+      <link>https://indotimur.com/halsel/wabup-helmi-lepas-fun-run-makayoa</link>
+      <guid isPermaLink="false">https://indotimur.com/halsel/wabup-helmi-lepas-fun-run-makayoa</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Halsel Wabup Helmi Lepas Fun Run Makayoa 20 Desember 2026</description>
+      <enclosure url="https://indotimur.com/images/2026/12/preview_qd7q0gxy_onhih4qw.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>Semarak HAJAT ke-776, BP2RD Ternate Gelar Turnamen Domino Lintas OPD</title>
       <link>https://indotimur.com/ternate/semarak-hajat-ke-776-bp2rd-ternate-gelar-turnamen-domino-lintas-opd</link>
@@ -48,7 +56,6 @@
       <guid isPermaLink="false">https://indotimur.com/ternate/gerbong-mutasi-pemkot-ternate-bergerak-puluhan-pejabat-administrasi-dilantik-rabu-ini</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
       <description>Ternate Gerbong Mutasi Pemkot Ternate Bergerak, Puluhan Pejabat Administrasi Dilantik Rabu Ini 14 Desember 2026</description>
-      <enclosure url="https://indotimur.com/images/2026/12/preview_cmgw6ph6_hokvl4bf.jpeg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Breaking News!! KM. Ekspress Cantika 08 Khusus Layani Pemprov dan Muspida Hadiri Natalan di Jailolo</title>
@@ -217,13 +224,6 @@
       <guid isPermaLink="false">https://indotimur.com/nasional/iwip-memasuki-babak-baru-hilirisasi-nikel-presiden-ri-luncurkan-11-proyek-dan-lepas-ekspor-perdana-baterai-ev</guid>
       <pubDate>Sat, 05 Dec 2026 05:44:00 GMT</pubDate>
       <description>IWIP Memasuki Babak Baru Hilirisasi Nikel, Presiden RI Luncurkan 11 Proyek dan Lepas Ekspor Perdana Baterai EV</description>
-    </item>
-    <item>
-      <title>Ternate Tetapkan Tanggap Darurat Karhutla Selama 14 Hari</title>
-      <link>https://indotimur.com/nasional/ternate-tetapkan-tanggap-darurat-karhutla-selama-14-hari</link>
-      <guid isPermaLink="false">https://indotimur.com/nasional/ternate-tetapkan-tanggap-darurat-karhutla-selama-14-hari</guid>
-      <pubDate>Sat, 05 Dec 2026 05:44:00 GMT</pubDate>
-      <description>Ternate Tetapkan Tanggap Darurat Karhutla Selama 14 Hari</description>
     </item>
   </channel>
 </rss>
