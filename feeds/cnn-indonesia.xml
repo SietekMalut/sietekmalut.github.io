@@ -5,11 +5,27 @@
     <link>https://www.cnnindonesia.com</link>
     <description>CNNIndonesia.com menyajikan berita terbaru, terkini Indonesia, dunia, seputar politik, hukum kriminal, peristiwa</description>
     <language>id</language>
-    <lastBuildDate>Sun, 20 Dec 2026 20:44:53 GMT</lastBuildDate>
-    <pubDate>Mon, 21 Dec 2026 01:45:00 GMT</pubDate>
+    <lastBuildDate>Sun, 20 Dec 2026 23:56:15 GMT</lastBuildDate>
+    <pubDate>Mon, 21 Dec 2026 06:48:00 GMT</pubDate>
     <ttl>30</ttl>
     <generator>SietekMalut RSS Feed Generator</generator>
     <atom:link href="https://sietekmalut.github.io/feeds/cnn-indonesia.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Sopir Truk Blokade Pelabuhan Gilimanuk</title>
+      <link>https://www.cnnindonesia.com/nasional/20261221064234-20-1441206/sopir-truk-blokade-pelabuhan-gilimanuk</link>
+      <guid isPermaLink="false">https://www.cnnindonesia.com/nasional/20261221064234-20-1441206/sopir-truk-blokade-pelabuhan-gilimanuk</guid>
+      <pubDate>Mon, 21 Dec 2026 06:48:00 GMT</pubDate>
+      <description>Sopir truk memblokade Pelabuhan Gilimanuk, Jembrana, Bali, Minggu (20/12).</description>
+      <enclosure url="https://akcdn.detik.net.id/visual/2026/03/18/kemacetan-menuju-pelabuhan-gilimanuk-1773803672929_169.jpeg?w=360&amp;q=90" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Rangkuman Bencana 19-20 Desember: Banjir di Mana-mana</title>
+      <link>https://www.cnnindonesia.com/nasional/20261220183649-20-1441155/rangkuman-bencana-19-20-desember-banjir-di-mana-mana</link>
+      <guid isPermaLink="false">https://www.cnnindonesia.com/nasional/20261220183649-20-1441155/rangkuman-bencana-19-20-desember-banjir-di-mana-mana</guid>
+      <pubDate>Mon, 21 Dec 2026 06:25:00 GMT</pubDate>
+      <description>BNPB mencatat bencana banjir terjadi di banyak daerah di Indonesia akibat hujan deras pada Sabtu, 19 Desember 2026. Banjir di NTB menewaskan satu balita.</description>
+      <enclosure url="https://akcdn.detik.net.id/visual/2026/12/20/banjir-di-kawasan-wijaya-timur-jaksel-1797734964407_169.jpeg?w=360&amp;q=90" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>Jelang Vonis Kuota Haji, KPK Yakin Hakim Objektif Cermati Fakta Hukum</title>
       <link>https://www.cnnindonesia.com/nasional/20261220160702-12-1441127/jelang-vonis-kuota-haji-kpk-yakin-hakim-objektif-cermati-fakta-hukum</link>
@@ -234,22 +250,6 @@
       <pubDate>Sun, 20 Dec 2026 13:43:00 GMT</pubDate>
       <description>Satresnarkoba Polres Metro Jakarta Barat memeriksa influencer Aa Juju terkait dugaan penyalahgunaan narkotika jenis sabu. Keluarga mengajukan rehabilitasi.</description>
       <enclosure url="https://akcdn.detik.net.id/visual/2015/07/24/0676200f-0af8-4c87-a754-bff6467e55d7_169.jpg?w=360&amp;q=90" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Jelang Nataru, Lonjakan Motor Mulai Meningkat di Ciwandan</title>
-      <link>https://www.cnnindonesia.com/nasional/20261220124843-20-1441074/jelang-nataru-lonjakan-motor-mulai-meningkat-di-ciwandan</link>
-      <guid isPermaLink="false">https://www.cnnindonesia.com/nasional/20261220124843-20-1441074/jelang-nataru-lonjakan-motor-mulai-meningkat-di-ciwandan</guid>
-      <pubDate>Sun, 20 Dec 2026 13:37:00 GMT</pubDate>
-      <description>Arus kendaraan di Pelabuhan Ciwandan atau Pelindo II meningkat menjelang libur Nataru. Dua hari terakhir, total penumpang mencapai 82.909 orang.</description>
-      <enclosure url="https://akcdn.detik.net.id/visual/2026/03/18/pemudik-pelabuhan-ciwandan-1773782253549_169.jpeg?w=360&amp;q=90" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Adik Gubernur Kaltim Rudy Mas'ud Tersangka Korupsi Alkes, Ini Perannya</title>
-      <link>https://www.cnnindonesia.com/nasional/20261220132008-12-1441076/adik-gubernur-kaltim-rudy-masud-tersangka-korupsi-alkes-ini-perannya</link>
-      <guid isPermaLink="false">https://www.cnnindonesia.com/nasional/20261220132008-12-1441076/adik-gubernur-kaltim-rudy-masud-tersangka-korupsi-alkes-ini-perannya</guid>
-      <pubDate>Sun, 20 Dec 2026 13:28:00 GMT</pubDate>
-      <description>Kejaksaan Agung menetapkan tiga orang sebagai tersangka dalam kasus dugaan korupsi pengadaan alat kesehatan di Provinsi Kalimantan Timur.</description>
-      <enclosure url="https://akcdn.detik.net.id/visual/2020/11/23/ilustrasi-wanita-di-borgol-dan-penjara-3_169.jpeg?w=360&amp;q=90" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
