@@ -5,11 +5,19 @@
     <link>https://www.ternatehariini.com</link>
     <description>Feed RSS otomatis untuk Ternate Hari ini.</description>
     <language>id</language>
-    <lastBuildDate>Tue, 22 Dec 2026 02:19:18 GMT</lastBuildDate>
-    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <lastBuildDate>Tue, 22 Dec 2026 09:20:12 GMT</lastBuildDate>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
     <ttl>30</ttl>
     <generator>SietekMalut RSS Feed Generator</generator>
     <atom:link href="https://sietekmalut.github.io/feeds/ternate-hari-ini.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Kekerasan Seksual terhadap Anak di Haltim Jadi Alarm pada Momentum Hari Ibu ke-98</title>
+      <link>https://www.ternatehariini.com/2026/12/22/kekerasan-seksual-terhadap-anak-di-haltim-jadi-alarm-pada-momentum-hari-ibu-ke-98/</link>
+      <guid isPermaLink="false">https://www.ternatehariini.com/2026/12/22/kekerasan-seksual-terhadap-anak-di-haltim-jadi-alarm-pada-momentum-hari-ibu-ke-98/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Parlementaria Kekerasan Seksual terhadap Anak di Haltim Jadi Alarm pada Momentum Hari Ibu ke-98</description>
+      <enclosure url="https://www.ternatehariini.com/wp-content/uploads/2026/12/IMG-20261222-WA0024.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>Pemprov Malut Konsolidasikan Belanja ATK, Mamin dan EO untuk 2027</title>
       <link>https://www.ternatehariini.com/2026/12/21/pemprov-malut-konsolidasikan-belanja-atk-mamin-dan-eo-untuk-2027/</link>
@@ -39,7 +47,7 @@
       <link>https://www.ternatehariini.com/2026/12/20/kadisdik-haltim-awasi-kualitas-revitalisasi-12-sekolah/</link>
       <guid isPermaLink="false">https://www.ternatehariini.com/2026/12/20/kadisdik-haltim-awasi-kualitas-revitalisasi-12-sekolah/</guid>
       <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Uncategorized Kadisdik Haltim Awasi Kualitas Revitalisasi 12 Sekolah Desember 20, 2026</description>
+      <description>Uncategorized Kadisdik Haltim Awasi Kualitas Revitalisasi 12 Sekolah redaksi|Desember 20, 2026</description>
       <enclosure url="https://www.ternatehariini.com/wp-content/uploads/2026/12/IMG-20261220-WA0007.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
@@ -80,7 +88,6 @@
       <guid isPermaLink="false">https://www.ternatehariini.com/2026/12/18/sherly-dorong-apbd-malut-prioritaskan-infrastruktur/</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
       <description>Maluku Utara Sherly Dorong APBD Malut Prioritaskan Infrastruktur redaksi|Desember 18, 2026</description>
-      <enclosure url="https://www.ternatehariini.com/wp-content/uploads/2026/12/IMG-20261218-WA0021.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Wagub Malut Buka Media Summit 2026, Soroti Tantangan AI bagi Pers</title>
@@ -221,13 +228,6 @@
       <guid isPermaLink="false">https://www.ternatehariini.com/2026/12/12/pemkab-haltim-raih-be-awards-2026-dari-bssn/</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
       <description>Parlementaria Pemkab Haltim Raih Be Awards 2026 dari BSSN redaksi|Desember 12, 2026</description>
-    </item>
-    <item>
-      <title>Tumpukan Sampah Liar Kotori Bahu Jalan Buli–Subaim di Halmahera Timur</title>
-      <link>https://www.ternatehariini.com/2026/12/11/tumpukan-sampah-liar-kotori-bahu-jalan-buli-subaim-di-halmahera-timur/</link>
-      <guid isPermaLink="false">https://www.ternatehariini.com/2026/12/11/tumpukan-sampah-liar-kotori-bahu-jalan-buli-subaim-di-halmahera-timur/</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Desember 11, 2026</description>
     </item>
   </channel>
 </rss>
