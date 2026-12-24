@@ -5,11 +5,19 @@
     <link>https://www.ternatehariini.com</link>
     <description>Feed RSS otomatis untuk Ternate Hari ini.</description>
     <language>id</language>
-    <lastBuildDate>Wed, 23 Dec 2026 15:55:02 GMT</lastBuildDate>
-    <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:42:50 GMT</lastBuildDate>
+    <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
     <ttl>30</ttl>
     <generator>SietekMalut RSS Feed Generator</generator>
     <atom:link href="https://sietekmalut.github.io/feeds/ternate-hari-ini.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Lepas Mudik Nataru, Gubernur Malut Pastikan KM Labobar Aman dan Tak Overkapasitas</title>
+      <link>https://www.ternatehariini.com/2026/12/24/lepas-mudik-nataru-gubernur-malut-pastikan-km-labobar-aman-dan-tak-overkapasitas/</link>
+      <guid isPermaLink="false">https://www.ternatehariini.com/2026/12/24/lepas-mudik-nataru-gubernur-malut-pastikan-km-labobar-aman-dan-tak-overkapasitas/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Maluku Utara Lepas Mudik Nataru, Gubernur Malut Pastikan KM Labobar Aman dan Tak Overkapasitas</description>
+      <enclosure url="https://www.ternatehariini.com/wp-content/uploads/2026/12/IMG-20261224-WA0008.jpg" type="image/jpeg" length="0"/>
+    </item>
     <item>
       <title>Resmikan Polsek Kota Maba, Bupati Ubaid Dorong Penambahan Polsek di Haltim</title>
       <link>https://www.ternatehariini.com/2026/12/23/resmikan-polsek-kota-maba-bupati-ubaid-dorong-penambahan-polsek-di-haltim/</link>
@@ -39,15 +47,15 @@
       <link>https://www.ternatehariini.com/2026/12/23/utusan-menkes-cek-kesiapan-operasional-rsud-maba/</link>
       <guid isPermaLink="false">https://www.ternatehariini.com/2026/12/23/utusan-menkes-cek-kesiapan-operasional-rsud-maba/</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Parlementaria Utusan Menkes Cek Kesiapan Operasional RSUD Maba</description>
-      <enclosure url="https://www.ternatehariini.com/wp-content/uploads/2026/12/IMG-20261223-WA0053.jpg" type="image/jpeg" length="0"/>
+      <description>Parlementaria Utusan Menkes Cek Kesiapan Operasional RSUD Maba Desember 23, 2026</description>
+      <enclosure url="https://www.ternatehariini.com/wp-content/uploads/2026/12/IMG-20261223-WA0053-1.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Pemkab Haltim Salurkan Bantuan Natal di Wasile Utara</title>
       <link>https://www.ternatehariini.com/2026/12/23/pemkab-haltim-salurkan-bantuan-natal-di-wasile-utara/</link>
       <guid isPermaLink="false">https://www.ternatehariini.com/2026/12/23/pemkab-haltim-salurkan-bantuan-natal-di-wasile-utara/</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Parlementaria Pemkab Haltim Salurkan Bantuan Natal di Wasile Utara Desember 23, 2026</description>
+      <description>Parlementaria Pemkab Haltim Salurkan Bantuan Natal di Wasile Utara redaksi|Desember 23, 2026</description>
       <enclosure url="https://www.ternatehariini.com/wp-content/uploads/2026/12/IMG-20261223-WA0052.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
@@ -88,7 +96,6 @@
       <guid isPermaLink="false">https://www.ternatehariini.com/2026/12/23/beasiswa-harita-gemilang-perkuat-dukungan-pendidikan-bagi-mahasiswa-obi/</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
       <description>Publik Beasiswa Harita Gemilang Perkuat Dukungan Pendidikan bagi Mahasiswa Obi redaksi|Desember 23, 2026</description>
-      <enclosure url="https://www.ternatehariini.com/wp-content/uploads/2026/12/7bee0451-9fe5-45ef-b096-58732aaf3dc7.jpeg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Bidik Pemilih Muda, Hamid Siapkan Langkah Baru untuk Golkar Ternate Selatan</title>
@@ -222,13 +229,6 @@
       <guid isPermaLink="false">https://www.ternatehariini.com/2026/12/16/pemkot-ternate-lantik-51-pejabat-eselon-iii-dan-iv/</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>Desember 16, 2026</description>
-    </item>
-    <item>
-      <title>Wagub Malut Dorong Peningkatan Kompetensi SDM Pengadaan</title>
-      <link>https://www.ternatehariini.com/2026/12/16/wagub-malut-dorong-peningkatan-kompetensi-sdm-pengadaan/</link>
-      <guid isPermaLink="false">https://www.ternatehariini.com/2026/12/16/wagub-malut-dorong-peningkatan-kompetensi-sdm-pengadaan/</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <description>Maluku Utara Wagub Malut Dorong Peningkatan Kompetensi SDM Pengadaan redaksi|Desember 16, 2026</description>
     </item>
   </channel>
 </rss>
