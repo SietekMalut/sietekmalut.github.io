@@ -7,110 +7,182 @@
   "language": "id",
   "items": [
     {
+      "id": "https://www.antaranews.com/berita/5940407/wamendes-pendamping-desa-berperan-penting-sukseskan-program-prioritas",
+      "url": "https://www.antaranews.com/berita/5940407/wamendes-pendamping-desa-berperan-penting-sukseskan-program-prioritas",
+      "title": "Wamendes: Pendamping desa berperan penting sukseskan program prioritas",
+      "summary": "6 jam lalu",
+      "content_text": "6 jam lalu",
+      "date_published": "2026-12-28T15:38:13Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/28/FotoGrid_20261228_213954115.jpg"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5940392/knti-sebut-pembangunan-knmp-harus-diikuti-dengan-transformasi-sosial",
+      "url": "https://www.antaranews.com/berita/5940392/knti-sebut-pembangunan-knmp-harus-diikuti-dengan-transformasi-sosial",
+      "title": "KNTI sebut pembangunan KNMP harus diikuti dengan transformasi sosial",
+      "summary": "7 jam lalu",
+      "content_text": "7 jam lalu",
+      "date_published": "2026-12-28T14:38:13Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/23/1001237531.jpg"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5940278/menkeu-masih-hitung-subsidi-dan-kompensasi-energi-2027-sesuai-icp",
+      "url": "https://www.antaranews.com/berita/5940278/menkeu-masih-hitung-subsidi-dan-kompensasi-energi-2027-sesuai-icp",
+      "title": "Menkeu masih hitung subsidi dan kompensasi energi 2027 sesuai ICP",
+      "summary": "8 jam lalu",
+      "content_text": "8 jam lalu",
+      "date_published": "2026-12-28T13:38:13Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/28/WhatsApp-Image-2026-12-28-at-19.53.45.jpeg"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5940266/gubernur-gerakan-pangan-murah-jateng-catat-transaksi-rp4823-miliar",
+      "url": "https://www.antaranews.com/berita/5940266/gubernur-gerakan-pangan-murah-jateng-catat-transaksi-rp4823-miliar",
+      "title": "Gubernur: Gerakan pangan murah Jateng catat transaksi Rp48,23 miliar",
+      "summary": "8 jam lalu",
+      "content_text": "8 jam lalu",
+      "date_published": "2026-12-28T13:38:13Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/28/GPM.jpg.jpeg"
+    },
+    {
+      "id": "https://www.antaranews.com/video/5940224/bedah-rumah-di-kab-bogor-sasar-10-ribu-unit-kur-capai-rp1-triliun",
+      "url": "https://www.antaranews.com/video/5940224/bedah-rumah-di-kab-bogor-sasar-10-ribu-unit-kur-capai-rp1-triliun",
+      "title": "Bedah rumah di Kab. Bogor sasar 10 ribu unit, KUR capai Rp1 triliun",
+      "summary": "8 jam lalu",
+      "content_text": "8 jam lalu",
+      "date_published": "2026-12-28T13:38:13Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/BEDAH-RUMAH-DI-KAB.BOGOR-SASAR-10-RIBU-UNIT-KUR-CAPAI-RP1-TRILIUN.jpg"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5940227/mbg-layani-60-juta-porsi-per-hari-bgn-ajak-warga-awasi-lewat-medsos",
+      "url": "https://www.antaranews.com/berita/5940227/mbg-layani-60-juta-porsi-per-hari-bgn-ajak-warga-awasi-lewat-medsos",
+      "title": "MBG layani 60 juta porsi per hari, BGN ajak warga awasi lewat medsos",
+      "summary": "8 jam lalu",
+      "content_text": "8 jam lalu",
+      "date_published": "2026-12-28T13:38:13Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/22/MBG.jpg"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5940182/bgn-pesantren-kolaborasi-bangun-sdm-unggul-melalui-program-mbg",
+      "url": "https://www.antaranews.com/berita/5940182/bgn-pesantren-kolaborasi-bangun-sdm-unggul-melalui-program-mbg",
+      "title": "BGN-pesantren kolaborasi bangun SDM unggul melalui Program MBG",
+      "summary": "9 jam lalu",
+      "content_text": "9 jam lalu",
+      "date_published": "2026-12-28T12:38:13Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/28/IMG-20261228-WA0005_edit_2480032679603864.jpg"
+    },
+    {
+      "id": "https://www.antaranews.com/berita/5940122/kepala-bgn-pendaftaran-mitra-sppg-tak-bisa-gunakan-nama-institusi",
+      "url": "https://www.antaranews.com/berita/5940122/kepala-bgn-pendaftaran-mitra-sppg-tak-bisa-gunakan-nama-institusi",
+      "title": "Kepala BGN: Pendaftaran mitra SPPG tak bisa gunakan nama institusi",
+      "summary": "10 jam lalu",
+      "content_text": "10 jam lalu",
+      "date_published": "2026-12-28T11:38:13Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/18/165611.jpg"
+    },
+    {
       "id": "https://www.antaranews.com/berita/5940110/brin-pengolahan-sampah-jadi-bbm-alternatif-ada-di-90-lokasi",
       "url": "https://www.antaranews.com/berita/5940110/brin-pengolahan-sampah-jadi-bbm-alternatif-ada-di-90-lokasi",
       "title": "BRIN: Pengolahan sampah jadi BBM alternatif ada di 90 lokasi",
-      "summary": "1 menit lalu",
-      "content_text": "1 menit lalu",
-      "date_published": "2026-12-28T11:22:16Z",
+      "summary": "10 jam lalu",
+      "content_text": "10 jam lalu",
+      "date_published": "2026-12-28T11:22:00Z",
       "image": "https://cdn.antaranews.com/cache/180x120/2026/12/28/1002494239.jpg"
     },
     {
       "id": "https://www.antaranews.com/berita/5939993/kkp-integrasikan-layanan-izin-kapal-perikanan-untuk-permudah-usaha",
       "url": "https://www.antaranews.com/berita/5939993/kkp-integrasikan-layanan-izin-kapal-perikanan-untuk-permudah-usaha",
       "title": "KKP integrasikan layanan izin kapal perikanan untuk permudah usaha",
-      "summary": "1 jam lalu",
-      "content_text": "1 jam lalu",
-      "date_published": "2026-12-28T10:23:16Z",
+      "summary": "11 jam lalu",
+      "content_text": "11 jam lalu",
+      "date_published": "2026-12-28T10:23:00Z",
       "image": "https://cdn.antaranews.com/cache/180x120/2026/11/27/IMG_20261127_221432.jpg"
     },
     {
       "id": "https://www.antaranews.com/berita/5939981/prabowo-bertekad-bangun-besar-besaran-di-papua-dalam-2-hingga-3-tahun",
       "url": "https://www.antaranews.com/berita/5939981/prabowo-bertekad-bangun-besar-besaran-di-papua-dalam-2-hingga-3-tahun",
       "title": "Prabowo bertekad bangun besar-besaran di Papua dalam 2 hingga 3 tahun",
-      "summary": "1 jam lalu",
-      "content_text": "1 jam lalu",
-      "date_published": "2026-12-28T10:23:16Z",
-      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/28/1000048724.jpg"
+      "summary": "11 jam lalu",
+      "content_text": "11 jam lalu",
+      "date_published": "2026-12-28T10:23:00Z",
+      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/28/14513.jpg"
     },
     {
       "id": "https://www.antaranews.com/berita/5939951/prabowo-sagu-papua-bisa-jadikan-ri-lumbung-pangan-dunia",
       "url": "https://www.antaranews.com/berita/5939951/prabowo-sagu-papua-bisa-jadikan-ri-lumbung-pangan-dunia",
       "title": "Prabowo: Sagu Papua bisa jadikan RI lumbung pangan dunia",
-      "summary": "1 jam lalu",
-      "content_text": "1 jam lalu",
-      "date_published": "2026-12-28T10:23:16Z",
+      "summary": "11 jam lalu",
+      "content_text": "11 jam lalu",
+      "date_published": "2026-12-28T10:23:00Z",
       "image": "https://cdn.antaranews.com/cache/180x120/2026/12/28/presiden-jayapura1.jpg"
     },
     {
       "id": "https://www.antaranews.com/berita/5939942/knti-knmp-perlu-dukungan-kebijakan-untuk-dongkrak-nilai-tukar-nelayan",
       "url": "https://www.antaranews.com/berita/5939942/knti-knmp-perlu-dukungan-kebijakan-untuk-dongkrak-nilai-tukar-nelayan",
       "title": "KNTI: KNMP perlu dukungan kebijakan untuk dongkrak Nilai Tukar Nelayan",
-      "summary": "1 jam lalu",
-      "content_text": "1 jam lalu",
-      "date_published": "2026-12-28T10:23:16Z",
+      "summary": "11 jam lalu",
+      "content_text": "11 jam lalu",
+      "date_published": "2026-12-28T10:23:00Z",
       "image": "https://cdn.antaranews.com/cache/180x120/2025/10/14/usulan-instrumen-stabilisasi-harga-ikan-2645557.jpg"
     },
     {
       "id": "https://www.antaranews.com/berita/5939846/pakar-jendela-operasional-truk-pangan-pupuk-saat-nataru-langkah-tepat",
       "url": "https://www.antaranews.com/berita/5939846/pakar-jendela-operasional-truk-pangan-pupuk-saat-nataru-langkah-tepat",
       "title": "Pakar: Jendela operasional truk pangan-pupuk saat Nataru langkah tepat",
-      "summary": "2 jam lalu",
-      "content_text": "2 jam lalu",
-      "date_published": "2026-12-28T09:23:16Z",
+      "summary": "12 jam lalu",
+      "content_text": "12 jam lalu",
+      "date_published": "2026-12-28T09:23:00Z",
       "image": "https://cdn.antaranews.com/cache/180x120/2026/12/24/pengalihan-jalur-truk-di-atas-sumbu-tiga-di-jalan-tol-2936354.jpg"
     },
     {
       "id": "https://www.antaranews.com/berita/5939717/menko-airlangga-penyesuaian-harga-bbm-subsidi-2027-belum-diputuskan",
       "url": "https://www.antaranews.com/berita/5939717/menko-airlangga-penyesuaian-harga-bbm-subsidi-2027-belum-diputuskan",
       "title": "Menko Airlangga: Penyesuaian harga BBM subsidi 2027 belum diputuskan",
-      "summary": "3 jam lalu",
-      "content_text": "3 jam lalu",
-      "date_published": "2026-12-28T08:23:16Z",
+      "summary": "13 jam lalu",
+      "content_text": "13 jam lalu",
+      "date_published": "2026-12-28T08:23:00Z",
       "image": "https://cdn.antaranews.com/cache/180x120/2026/12/28/1000251685.jpg"
     },
     {
       "id": "https://www.antaranews.com/berita/5939615/pertamina-pastikan-ketersediaan-lpg-3-kg-di-kdkmp-jelang-tahun-baru",
       "url": "https://www.antaranews.com/berita/5939615/pertamina-pastikan-ketersediaan-lpg-3-kg-di-kdkmp-jelang-tahun-baru",
       "title": "Pertamina pastikan ketersediaan LPG 3 kg di KDKMP jelang Tahun Baru",
-      "summary": "4 jam lalu",
-      "content_text": "4 jam lalu",
-      "date_published": "2026-12-28T07:23:16Z",
+      "summary": "14 jam lalu",
+      "content_text": "14 jam lalu",
+      "date_published": "2026-12-28T07:23:00Z",
       "image": "https://cdn.antaranews.com/cache/180x120/2026/12/28/1000509466.jpg"
     },
     {
       "id": "https://www.antaranews.com/berita/5939549/amran-akan-kunjungi-lagi-papua-tinjau-produksi-sagu-dan-pembangunan",
       "url": "https://www.antaranews.com/berita/5939549/amran-akan-kunjungi-lagi-papua-tinjau-produksi-sagu-dan-pembangunan",
       "title": "Amran akan kunjungi lagi Papua tinjau produksi sagu dan pembangunan",
-      "summary": "5 jam lalu",
-      "content_text": "5 jam lalu",
-      "date_published": "2026-12-28T06:23:16Z",
+      "summary": "15 jam lalu",
+      "content_text": "15 jam lalu",
+      "date_published": "2026-12-28T06:23:00Z",
       "image": "https://cdn.antaranews.com/cache/180x120/2026/12/28/e94b72f3-2280-4f4b-b55a-3f2123ff538b.jpeg"
     },
     {
       "id": "https://www.antaranews.com/berita/5939447/pln-epi-berkomitmen-perkuat-kemitraan-dengan-200-pemasok-biomassa",
       "url": "https://www.antaranews.com/berita/5939447/pln-epi-berkomitmen-perkuat-kemitraan-dengan-200-pemasok-biomassa",
       "title": "PLN EPI berkomitmen perkuat kemitraan dengan 200 pemasok biomassa",
-      "summary": "6 jam lalu",
-      "content_text": "6 jam lalu",
-      "date_published": "2026-12-28T05:23:16Z",
+      "summary": "16 jam lalu",
+      "content_text": "16 jam lalu",
+      "date_published": "2026-12-28T05:23:00Z",
       "image": "https://cdn.antaranews.com/cache/180x120/2026/12/28/1000509369.jpg"
     },
     {
       "id": "https://www.antaranews.com/berita/5939390/harga-bbm-terpantau-stabil-menjelang-perayaan-tahun-baru-2027",
       "url": "https://www.antaranews.com/berita/5939390/harga-bbm-terpantau-stabil-menjelang-perayaan-tahun-baru-2027",
       "title": "Harga BBM terpantau stabil menjelang perayaan Tahun Baru 2027",
-      "summary": "7 jam lalu",
-      "content_text": "7 jam lalu",
-      "date_published": "2026-12-28T04:23:16Z",
+      "summary": "17 jam lalu",
+      "content_text": "17 jam lalu",
+      "date_published": "2026-12-28T04:23:00Z",
       "image": "https://cdn.antaranews.com/cache/180x120/2026/12/24/pasokan-bbm-nasional-selama-libur-nataru-2936708.jpg"
     },
     {
       "id": "https://www.antaranews.com/berita/5939234/babak-baru-industri-pupuk-yang-kian-kokoh",
       "url": "https://www.antaranews.com/berita/5939234/babak-baru-industri-pupuk-yang-kian-kokoh",
       "title": "Babak baru industri pupuk yang kian kokoh",
-      "summary": "11 jam lalu",
-      "content_text": "11 jam lalu",
+      "summary": "21 jam lalu",
+      "content_text": "21 jam lalu",
       "date_published": "2026-12-28T01:03:00Z",
       "image": "https://cdn.antaranews.com/cache/180x120/2026/06/29/produksi-alat-mesin-pertanian-2813519.jpg"
     },
@@ -120,8 +192,7 @@
       "title": "BGN: Kepala sekolah bisa beri rating SPPG per Januari 2027",
       "summary": "Kemarin 18:17",
       "content_text": "Kemarin 18:17",
-      "date_published": "2026-12-27T12:00:00Z",
-      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/27/445656.jpg"
+      "date_published": "2026-12-27T12:00:00Z"
     },
     {
       "id": "https://www.antaranews.com/berita/5938724/legislator-sekolah-rakyat-buka-akses-ke-masa-depan-lebih-baik",
@@ -129,8 +200,7 @@
       "title": "Legislator: Sekolah Rakyat buka akses ke masa depan lebih baik",
       "summary": "Kemarin 14:36",
       "content_text": "Kemarin 14:36",
-      "date_published": "2026-12-27T11:23:16Z",
-      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/27/1000213778.jpg"
+      "date_published": "2026-12-27T11:23:00Z"
     },
     {
       "id": "https://www.antaranews.com/berita/5938664/sedikitnya-20-orang-tewas-dalam-insiden-perayaan-natal-di-nigeria",
@@ -138,8 +208,7 @@
       "title": "Sedikitnya 20 orang tewas dalam insiden perayaan Natal di Nigeria",
       "summary": "Kemarin 12:35",
       "content_text": "Kemarin 12:35",
-      "date_published": "2026-12-27T11:23:16Z",
-      "image": "https://cdn.antaranews.com/cache/180x120/2018/03/Nigeria_1.jpg"
+      "date_published": "2026-12-27T11:23:00Z"
     },
     {
       "id": "https://www.antaranews.com/berita/5938493/pihps-harga-telur-ayam-rp29500-kg-bawang-merah-rp41200-kg",
@@ -147,8 +216,7 @@
       "title": "PIHPS: Harga telur ayam Rp29.500/kg, bawang merah Rp41.200/kg",
       "summary": "Kemarin 08:19",
       "content_text": "Kemarin 08:19",
-      "date_published": "2026-12-27T11:23:16Z",
-      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/02/gerakan-pangan-murah-jelang-di-palangka-raya-2919639.jpg"
+      "date_published": "2026-12-27T11:23:00Z"
     },
     {
       "id": "https://www.antaranews.com/berita/5938487/agar-nikel-indonesia-diserap-pasar-kendaraan-listrik",
@@ -156,8 +224,7 @@
       "title": "Agar nikel Indonesia diserap pasar kendaraan listrik",
       "summary": "Kemarin 08:10",
       "content_text": "Kemarin 08:10",
-      "date_published": "2026-12-27T11:23:16Z",
-      "image": "https://cdn.antaranews.com/cache/180x120/2025/06/29/Presiden-Prabowo-Resmikan-Site-ESDM-Karawang-290625-Adm-8.jpg"
+      "date_published": "2026-12-27T11:23:00Z"
     },
     {
       "id": "https://www.antaranews.com/berita/5938304/pertamina-pastikan-layanan-energi-optimal-24-jam-selama-libur-nataru",
@@ -165,8 +232,7 @@
       "title": "Pertamina pastikan layanan energi optimal 24 jam selama libur Nataru",
       "summary": "Kemarin 21:21",
       "content_text": "Kemarin 21:21",
-      "date_published": "2026-12-27T11:23:16Z",
-      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/26/b3864f11-36b3-464b-beb5-37a8f064de97.jpeg"
+      "date_published": "2026-12-27T11:23:00Z"
     },
     {
       "id": "https://www.antaranews.com/berita/5938268/1500-sppg-baru-beroperasi-pada-awal-tahun-2027",
@@ -174,8 +240,7 @@
       "title": "1.500 SPPG baru beroperasi pada awal tahun 2027",
       "summary": "Kemarin 20:18",
       "content_text": "Kemarin 20:18",
-      "date_published": "2026-12-27T11:23:16Z",
-      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/26/IMG-20261226-WA0259.jpg"
+      "date_published": "2026-12-27T11:23:00Z"
     },
     {
       "id": "https://www.antaranews.com/berita/5938847/pln-dorong-kemandirian-energi-lewat-pengembanganbiogas-di-lombok",
@@ -183,8 +248,7 @@
       "title": "PLN dorong kemandirian energi lewat pengembangan biogas di Lombok",
       "summary": "Kemarin 17:25",
       "content_text": "Kemarin 17:25",
-      "date_published": "2026-12-27T11:00:00Z",
-      "image": "https://cdn.antaranews.com/cache/180x120/2026/12/27/1000508849.jpg"
+      "date_published": "2026-12-27T11:00:00Z"
     },
     {
       "id": "https://www.antaranews.com/berita/5938184/pln-hemat-rp83-miliar-per-tahun-usai-operasikan-sutt-dan-gi-tambu",
@@ -201,70 +265,6 @@
       "summary": "Kemarin 16:34",
       "content_text": "Kemarin 16:34",
       "date_published": "2026-12-27T03:03:00Z"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5938022/pertamina-patra-niaga-dukung-kebutuhan-energi-untuk-mobilitas-army-bts",
-      "url": "https://www.antaranews.com/berita/5938022/pertamina-patra-niaga-dukung-kebutuhan-energi-untuk-mobilitas-army-bts",
-      "title": "Pertamina Patra Niaga dukung kebutuhan energi untuk mobilitas ARMY BTS",
-      "summary": "Kemarin 15:15",
-      "content_text": "Kemarin 15:15",
-      "date_published": "2026-12-27T03:03:00Z"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5938007/ptk-hadirkan-transkoport-untuk-transparansi-operasional-pelabuhan",
-      "url": "https://www.antaranews.com/berita/5938007/ptk-hadirkan-transkoport-untuk-transparansi-operasional-pelabuhan",
-      "title": "PTK hadirkan Transkoport untuk transparansi operasional pelabuhan",
-      "summary": "Kemarin 15:03",
-      "content_text": "Kemarin 15:03",
-      "date_published": "2026-12-27T03:03:00Z"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5937965/umkm-kuliner-sidoarjo-pekerjakan-7214-orang-mayoritas-lulusan-sma",
-      "url": "https://www.antaranews.com/berita/5937965/umkm-kuliner-sidoarjo-pekerjakan-7214-orang-mayoritas-lulusan-sma",
-      "title": "UMKM kuliner Sidoarjo pekerjakan 7.214 orang, mayoritas lulusan SMA",
-      "summary": "Kemarin 14:15",
-      "content_text": "Kemarin 14:15",
-      "date_published": "2026-12-27T03:03:00Z"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5937899/kepala-bgn-pastikan-akan-tutup-sppg-permanen-jika-tak-memiliki-slhs",
-      "url": "https://www.antaranews.com/berita/5937899/kepala-bgn-pastikan-akan-tutup-sppg-permanen-jika-tak-memiliki-slhs",
-      "title": "Kepala BGN pastikan akan tutup SPPG permanen jika tak memiliki SLHS",
-      "summary": "Kemarin 13:10",
-      "content_text": "Kemarin 13:10",
-      "date_published": "2026-12-27T03:03:00Z"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5935958/produksi-minyak-sumur-rakyat-sarolangun-dikirim-perdana-ke-mgs-tempino",
-      "url": "https://www.antaranews.com/berita/5935958/produksi-minyak-sumur-rakyat-sarolangun-dikirim-perdana-ke-mgs-tempino",
-      "title": "Produksi minyak sumur rakyat Sarolangun dikirim perdana ke MGS Tempino",
-      "summary": "Kemarin 15:04",
-      "content_text": "Kemarin 15:04",
-      "date_published": "2026-12-25T06:25:00Z"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5935868/gubernur-kalteng-soroti-kenaikan-harga-komoditas-pangan-di-sampit",
-      "url": "https://www.antaranews.com/berita/5935868/gubernur-kalteng-soroti-kenaikan-harga-komoditas-pangan-di-sampit",
-      "title": "Gubernur Kalteng soroti kenaikan harga komoditas pangan di Sampit",
-      "summary": "Kemarin 14:12",
-      "content_text": "Kemarin 14:12",
-      "date_published": "2026-12-25T06:25:00Z"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5936795/pertamina-gandeng-ugm-tanam-sorgum-tiga-ha-untuk-bioenergidi-blora",
-      "url": "https://www.antaranews.com/berita/5936795/pertamina-gandeng-ugm-tanam-sorgum-tiga-ha-untuk-bioenergidi-blora",
-      "title": "Pertamina gandeng UGM tanam sorgum tiga ha untuk bioenergidi Blora",
-      "summary": "18 jam lalu",
-      "content_text": "18 jam lalu",
-      "date_published": "2026-12-25T02:19:00Z"
-    },
-    {
-      "id": "https://www.antaranews.com/berita/5935520/anggota-dpr-merger-pgn-pertagas-harus-beri-manfaat-untuk-rakyat",
-      "url": "https://www.antaranews.com/berita/5935520/anggota-dpr-merger-pgn-pertagas-harus-beri-manfaat-untuk-rakyat",
-      "title": "Anggota DPR: Merger PGN-Pertagas harus beri manfaat untuk rakyat",
-      "summary": "Kemarin 08:14",
-      "content_text": "Kemarin 08:14",
-      "date_published": "2026-12-25T00:25:00Z"
     }
   ]
 }
