@@ -7,13 +7,138 @@
   "language": "id",
   "items": [
     {
+      "id": "https://www.suara.com/lifestyle/2026/12/30/151241/3-mal-di-jakarta-gelar-acara-tahun-baru-2027-ada-konser-the-changcuters-hingga-diskon-80-persen",
+      "url": "https://www.suara.com/lifestyle/2026/12/30/151241/3-mal-di-jakarta-gelar-acara-tahun-baru-2027-ada-konser-the-changcuters-hingga-diskon-80-persen",
+      "title": "3 Mal di Jakarta Gelar Acara Tahun Baru 2027, Ada Konser The Changcuters hingga Diskon 80 Persen",
+      "summary": "Lifestyle| 15:12 WIB",
+      "content_text": "Lifestyle| 15:12 WIB",
+      "date_published": "2026-12-30T00:00:00Z",
+      "image": "https://media.suara.com/pictures/336x188/2026/12/30/98215-tahun-baru-di-mall.jpg"
+    },
+    {
+      "id": "https://www.suara.com/bisnis/2026/12/30/150927/bca-syariah-resmi-buka-kcp-bogor-dengan-konsep-sahabat-berkahmu",
+      "url": "https://www.suara.com/bisnis/2026/12/30/150927/bca-syariah-resmi-buka-kcp-bogor-dengan-konsep-sahabat-berkahmu",
+      "title": "BCA Syariah Resmi Buka KCP Bogor dengan Konsep Sahabat Berkahmu",
+      "summary": "Bisnis| 15:09 WIB",
+      "content_text": "Bisnis| 15:09 WIB",
+      "date_published": "2026-12-30T00:00:00Z",
+      "image": "https://media.suara.com/pictures/336x188/2026/12/30/41839-bca-syariah.jpg"
+    },
+    {
+      "id": "https://www.suara.com/news/2026/12/30/150748/praperadilan-ditolak-status-tersangka-fahd-a-rafiq-dalam-kasus-hgb-summarecon-tetap-sah",
+      "url": "https://www.suara.com/news/2026/12/30/150748/praperadilan-ditolak-status-tersangka-fahd-a-rafiq-dalam-kasus-hgb-summarecon-tetap-sah",
+      "title": "Praperadilan Ditolak, Status Tersangka Fahd A Rafiq dalam Kasus HGB Summarecon Tetap Sah",
+      "summary": "News| 15:07 WIB",
+      "content_text": "News| 15:07 WIB",
+      "date_published": "2026-12-30T00:00:00Z",
+      "image": "https://media.suara.com/pictures/336x188/2026/09/16/32652-ketua-dpp-partai-golkar-fahd-el-fouz-alias-fahd-arafiq.jpg"
+    },
+    {
+      "id": "https://www.suara.com/news/2026/12/30/150402/pramono-rano-rela-dicap-pawang-demi-tahun-baru-jakarta-tanpa-hujan",
+      "url": "https://www.suara.com/news/2026/12/30/150402/pramono-rano-rela-dicap-pawang-demi-tahun-baru-jakarta-tanpa-hujan",
+      "title": "Pramono-Rano Rela Dicap Pawang Demi Tahun Baru Jakarta Tanpa Hujan",
+      "summary": "News| 15:04 WIB",
+      "content_text": "News| 15:04 WIB",
+      "date_published": "2026-12-30T00:00:00Z",
+      "image": "https://media.suara.com/pictures/336x188/2026/12/30/16707-gubernur-dki-jakarta-pramono-anung-dan-wakil-gubernur-rano-karno.jpg"
+    },
+    {
+      "id": "https://jateng.suara.com/read/2026/12/30/150224/4-alasan-hp-poco-f-series-sering-disebut-flagship-killer",
+      "url": "https://jateng.suara.com/read/2026/12/30/150224/4-alasan-hp-poco-f-series-sering-disebut-flagship-killer",
+      "title": "4 Alasan HP POCO F Series Sering Disebut Flagship Killer",
+      "summary": "Jawa Tengah| 15:02 WIB",
+      "content_text": "Jawa Tengah| 15:02 WIB",
+      "date_published": "2026-12-30T00:00:00Z",
+      "image": "https://media.suara.com/pictures/336x188/2026/10/05/36067-poco-f9-series.jpg"
+    },
+    {
+      "id": "https://www.suara.com/lifestyle/2026/12/30/150155/10-jenis-makanan-yang-sebaiknya-tidak-disimpan-di-dalam-kulkas-bisa-mengubah-rasa-dan-teksturnya",
+      "url": "https://www.suara.com/lifestyle/2026/12/30/150155/10-jenis-makanan-yang-sebaiknya-tidak-disimpan-di-dalam-kulkas-bisa-mengubah-rasa-dan-teksturnya",
+      "title": "10 Jenis Makanan yang Sebaiknya Tidak Disimpan di Dalam Kulkas, Bisa Mengubah Rasa dan Teksturnya",
+      "summary": "Lifestyle| 15:01 WIB",
+      "content_text": "Lifestyle| 15:01 WIB",
+      "date_published": "2026-12-30T00:00:00Z",
+      "image": "https://media.suara.com/pictures/336x188/2026/09/30/77368-ilustrasi-orang-menyimpan-tempe-dalam-kulkas-gemini-ai.jpg"
+    },
+    {
+      "id": "https://www.suara.com/yoursay/2026/12/30/150000/jebakan-survival-mode-saat-beban-hidup-membungkam-daya-kritis-masyarakat",
+      "url": "https://www.suara.com/yoursay/2026/12/30/150000/jebakan-survival-mode-saat-beban-hidup-membungkam-daya-kritis-masyarakat",
+      "title": "Jebakan Survival Mode: Saat Beban Hidup Membungkam Daya Kritis Masyarakat",
+      "summary": "Your Say| 15:00 WIB",
+      "content_text": "Your Say| 15:00 WIB",
+      "date_published": "2026-12-30T00:00:00Z",
+      "image": "https://media.suara.com/pictures/336x188/2026/12/30/37339-ilustrasi-banyak-rakyat-terjebak-dalam-survival-mode-akibat-kesulitan-ekonomi.jpg"
+    },
+    {
+      "id": "https://www.suara.com/news/2026/12/30/145958/bela-ldii-komisi-viii-dpr-sentil-mui-anda-bukan-atasan-ormas",
+      "url": "https://www.suara.com/news/2026/12/30/145958/bela-ldii-komisi-viii-dpr-sentil-mui-anda-bukan-atasan-ormas",
+      "title": "Bela LDII, Komisi VIII DPR Sentil MUI: Anda Bukan Atasan Ormas!",
+      "summary": "News| 14:59 WIB",
+      "content_text": "News| 14:59 WIB",
+      "date_published": "2026-12-30T00:00:00Z",
+      "image": "https://media.suara.com/pictures/336x188/2026/02/23/87042-wakil-ketua-komisi-viii-dpr-ri-singgih-januratmoko.jpg"
+    },
+    {
+      "id": "https://www.suara.com/news/2026/12/30/145823/bukan-demo-warga-ungkap-alasan-pedagang-blokade-jalan-kramat-jati",
+      "url": "https://www.suara.com/news/2026/12/30/145823/bukan-demo-warga-ungkap-alasan-pedagang-blokade-jalan-kramat-jati",
+      "title": "Bukan Demo, Warga Ungkap Alasan Pedagang 'Blokade' Jalan Kramat Jati",
+      "summary": "News| 14:58 WIB",
+      "content_text": "News| 14:58 WIB",
+      "date_published": "2026-12-30T00:00:00Z",
+      "image": "https://media.suara.com/pictures/336x188/2026/12/30/56172-jalan-raya-bogor-jakarta.jpg"
+    },
+    {
+      "id": "https://www.suara.com/bisnis/2026/12/30/145712/ojk-bongkar-rencana-besar-pasar-saham-indonesia-2027-bakal-berubah-total",
+      "url": "https://www.suara.com/bisnis/2026/12/30/145712/ojk-bongkar-rencana-besar-pasar-saham-indonesia-2027-bakal-berubah-total",
+      "title": "OJK Bongkar Rencana Besar, Pasar Saham Indonesia 2027 Bakal Berubah Total?",
+      "summary": "Bisnis| 14:57 WIB",
+      "content_text": "Bisnis| 14:57 WIB",
+      "date_published": "2026-12-30T00:00:00Z",
+      "image": "https://media.suara.com/pictures/336x188/2026/10/16/59063-ilustrasi-logo-idx-indonesia-stock-exchange-ilustrasi-bursa-efek.jpg"
+    },
+    {
+      "id": "https://www.suara.com/news/2026/12/30/145518/muntah-darah-jelang-sidang-pengacara-ungkap-kronologi-dropnya-kesehatan-abh-kasus-silva",
+      "url": "https://www.suara.com/news/2026/12/30/145518/muntah-darah-jelang-sidang-pengacara-ungkap-kronologi-dropnya-kesehatan-abh-kasus-silva",
+      "title": "Muntah Darah Jelang Sidang, Pengacara Ungkap Kronologi Dropnya Kesehatan ABH Kasus Silva",
+      "summary": "News| 14:55 WIB",
+      "content_text": "News| 14:55 WIB",
+      "date_published": "2026-12-30T00:00:00Z",
+      "image": "https://media.suara.com/pictures/336x188/2026/12/30/32854-kuasa-hukum-terdakwa-abh-pembunuhan-silva-hariyanto.jpg"
+    },
+    {
+      "id": "https://www.suara.com/lifestyle/2026/12/30/145000/tips-liburan-tahun-baru-saat-musim-hujan-agar-tetap-aman-dan-nyaman",
+      "url": "https://www.suara.com/lifestyle/2026/12/30/145000/tips-liburan-tahun-baru-saat-musim-hujan-agar-tetap-aman-dan-nyaman",
+      "title": "Tips Liburan Tahun Baru saat Musim Hujan agar Tetap Aman dan Nyaman",
+      "summary": "Lifestyle| 14:50 WIB",
+      "content_text": "Lifestyle| 14:50 WIB",
+      "date_published": "2026-12-30T00:00:00Z",
+      "image": "https://media.suara.com/pictures/336x188/2026/12/30/39572-ilustrasi-liburan-saat-musim-hujan-pexelssergey-sergeev.jpg"
+    },
+    {
+      "id": "https://www.suara.com/yoursay/2026/12/30/145000/anti-bawa-berat-ini-5-item-makeup-wajib-saat-liburan-agar-tetap-menawan",
+      "url": "https://www.suara.com/yoursay/2026/12/30/145000/anti-bawa-berat-ini-5-item-makeup-wajib-saat-liburan-agar-tetap-menawan",
+      "title": "Anti Bawa Berat, Ini 5 Item Makeup Wajib Saat Liburan agar Tetap Menawan",
+      "summary": "Your Say| 14:50 WIB",
+      "content_text": "Your Say| 14:50 WIB",
+      "date_published": "2026-12-30T00:00:00Z",
+      "image": "https://media.suara.com/pictures/336x188/2026/12/30/99214-ilustrasi-wanita-sedang-makeup.jpg"
+    },
+    {
+      "id": "https://www.suara.com/bisnis/2026/12/30/144658/garuda-indonesia-berencana-tambah-6-pesawat-baru-di-awal-2027",
+      "url": "https://www.suara.com/bisnis/2026/12/30/144658/garuda-indonesia-berencana-tambah-6-pesawat-baru-di-awal-2027",
+      "title": "Garuda Indonesia Berencana Tambah 6 Pesawat Baru di Awal 2027",
+      "summary": "Bisnis| 14:46 WIB",
+      "content_text": "Bisnis| 14:46 WIB",
+      "date_published": "2026-12-30T00:00:00Z",
+      "image": "https://media.suara.com/pictures/336x188/2026/08/14/13062-bandara-husein-sastranegara-bandung-ilustrasi-pesawat-garuda-ilustrasi-garuda-indonesia.jpg"
+    },
+    {
       "id": "https://www.suara.com/yoursay/2026/12/30/080000/review-the-empress-season-3-babak-penutup-penuh-air-mata-dan-pengorbanan",
       "url": "https://www.suara.com/yoursay/2026/12/30/080000/review-the-empress-season-3-babak-penutup-penuh-air-mata-dan-pengorbanan",
       "title": "Review The Empress Season 3: Babak Penutup Penuh Air Mata dan Pengorbanan",
       "summary": "Your Say| 08:00 WIB",
       "content_text": "Your Say| 08:00 WIB",
-      "date_published": "2026-12-30T00:00:00Z",
-      "image": "https://media.suara.com/pictures/336x188/2026/12/30/52606-salah-satu-adegan-di-serial-the-empress-season-3.jpg"
+      "date_published": "2026-12-30T00:00:00Z"
     },
     {
       "id": "https://www.suara.com/bisnis/2026/12/30/075323/strategi-omnichannel-dan-ekosistem-umkm-jadi-andalan-industri-fmcg-jaga-loyalitas-konsumen",
@@ -21,8 +146,7 @@
       "title": "Strategi Omnichannel dan Ekosistem UMKM Jadi Andalan Industri FMCG Jaga Loyalitas Konsumen",
       "summary": "Bisnis| 07:53 WIB",
       "content_text": "Bisnis| 07:53 WIB",
-      "date_published": "2026-12-30T00:00:00Z",
-      "image": "https://media.suara.com/pictures/336x188/2020/06/27/54656-aice.jpg"
+      "date_published": "2026-12-30T00:00:00Z"
     },
     {
       "id": "https://www.suara.com/tekno/2026/12/30/073741/cara-mengaktifkan-split-screen-di-hp-android-bisa-buka-2-aplikasi-sekaligus",
@@ -30,8 +154,7 @@
       "title": "Cara Mengaktifkan Split Screen di HP Android, Bisa Buka 2 Aplikasi Sekaligus",
       "summary": "Tekno| 07:37 WIB",
       "content_text": "Tekno| 07:37 WIB",
-      "date_published": "2026-12-30T00:00:00Z",
-      "image": "https://media.suara.com/pictures/336x188/2026/01/07/51925-ilustrasi-hp-android-rp2-3-jutaan-tanpa-iklan-2026-pexels.jpg"
+      "date_published": "2026-12-30T00:00:00Z"
     },
     {
       "id": "https://www.suara.com/tekno/2026/12/30/073305/iphone-18e-disebut-akan-dilengkapi-dengan-fitur-camera-control",
@@ -39,8 +162,7 @@
       "title": "iPhone 18e Disebut Akan Dilengkapi dengan Fitur Camera Control",
       "summary": "Tekno| 07:33 WIB",
       "content_text": "Tekno| 07:33 WIB",
-      "date_published": "2026-12-30T00:00:00Z",
-      "image": "https://media.suara.com/pictures/336x188/2026/03/03/88771-iphone-17e.jpg"
+      "date_published": "2026-12-30T00:00:00Z"
     },
     {
       "id": "https://www.suara.com/foto/2026/12/30/073000/kain-tenun-bali-unjuk-pesona-di-jalanan-kota-denpasar",
@@ -48,8 +170,7 @@
       "title": "Kain Tenun Bali Unjuk Pesona di Jalanan Kota Denpasar",
       "summary": "Foto| 07:30 WIB",
       "content_text": "Foto| 07:30 WIB",
-      "date_published": "2026-12-30T00:00:00Z",
-      "image": "https://media.suara.com/pictures/336x188/2026/12/30/99212-peragaan-busana-jalanan-di-denpasar-bali.jpg"
+      "date_published": "2026-12-30T00:00:00Z"
     },
     {
       "id": "https://www.suara.com/yoursay/2026/12/30/073000/a-certain-scientific-railgun-ungkap-judul-season-4-angkat-arc-jailbreaker",
@@ -57,8 +178,7 @@
       "title": "A Certain Scientific Railgun Ungkap Judul Season 4, Angkat Arc Jailbreaker",
       "summary": "Your Say| 07:30 WIB",
       "content_text": "Your Say| 07:30 WIB",
-      "date_published": "2026-12-30T00:00:00Z",
-      "image": "https://media.suara.com/pictures/336x188/2026/12/30/67503-a-certain-scientific-railgun-f.jpg"
+      "date_published": "2026-12-30T00:00:00Z"
     },
     {
       "id": "https://www.suara.com/lifestyle/2026/12/30/072500/tes-skd-cpns-2026-kapan-cek-jadwal-lengkap-tahapan-seleksinya",
@@ -66,8 +186,7 @@
       "title": "Tes SKD CPNS 2026 Kapan? Cek Jadwal Lengkap Tahapan Seleksinya",
       "summary": "Lifestyle| 07:25 WIB",
       "content_text": "Lifestyle| 07:25 WIB",
-      "date_published": "2026-12-30T00:00:00Z",
-      "image": "https://media.suara.com/pictures/336x188/2026/11/26/95727-cpns.jpg"
+      "date_published": "2026-12-30T00:00:00Z"
     },
     {
       "id": "https://www.suara.com/bisnis/2026/12/30/070817/rekor-tertinggi-sekaligus-kejatuhan-terburuk-sejak-1998-kilas-balik-ihsg-2026",
@@ -75,8 +194,7 @@
       "title": "Rekor Tertinggi Sekaligus Kejatuhan Terburuk Sejak 1998: Kilas Balik IHSG 2026",
       "summary": "Bisnis| 07:08 WIB",
       "content_text": "Bisnis| 07:08 WIB",
-      "date_published": "2026-12-30T00:00:00Z",
-      "image": "https://media.suara.com/pictures/336x188/2026/08/12/10051-ihsg-tembus-6400-awal-pembalikan-tren-atau-cuma-rebound.jpg"
+      "date_published": "2026-12-30T00:00:00Z"
     },
     {
       "id": "https://www.suara.com/bola/2026/12/30/070500/eks-persija-jakarta-bongkar-perubahan-arema-fc-usai-hentikan-tren-buruk-mentalitas-pemain-disorot",
@@ -84,8 +202,7 @@
       "title": "Eks Persija Jakarta Bongkar Perubahan Arema FC Usai Hentikan Tren Buruk, Mentalitas Pemain Disorot",
       "summary": "Bola| 07:05 WIB",
       "content_text": "Bola| 07:05 WIB",
-      "date_published": "2026-12-30T00:00:00Z",
-      "image": "https://media.suara.com/pictures/336x188/2026/05/11/97245-mauricio-souza.jpg"
+      "date_published": "2026-12-30T00:00:00Z"
     },
     {
       "id": "https://www.suara.com/lifestyle/2026/12/30/070118/jangan-terkena-sinar-matahari-ini-cara-menyimpan-serum-vitamin-c-agar-tidak-cepat-oksidasi",
@@ -93,8 +210,7 @@
       "title": "Jangan Terkena Sinar Matahari, Ini Cara Menyimpan Serum Vitamin C agar Tidak Cepat Oksidasi",
       "summary": "Lifestyle| 07:01 WIB",
       "content_text": "Lifestyle| 07:01 WIB",
-      "date_published": "2026-12-30T00:00:00Z",
-      "image": "https://media.suara.com/pictures/336x188/2026/04/03/78256-ilustrasi-serum-vitamin-c.jpg"
+      "date_published": "2026-12-30T00:00:00Z"
     },
     {
       "id": "https://www.suara.com/tekno/2026/12/30/070000/apakah-hp-ram-4-gb-masih-cukup-untuk-penggunaan-sehari-hari-ini-kelebihan-dan-kekurangannya",
@@ -102,8 +218,7 @@
       "title": "Apakah HP RAM 4 GB Masih Cukup untuk Penggunaan Sehari-hari? Ini Kelebihan dan Kekurangannya",
       "summary": "Tekno| 07:00 WIB",
       "content_text": "Tekno| 07:00 WIB",
-      "date_published": "2026-12-30T00:00:00Z",
-      "image": "https://media.suara.com/pictures/336x188/2025/07/18/92438-rekomendasi-hp-murah-ram-4-gb.jpg"
+      "date_published": "2026-12-30T00:00:00Z"
     },
     {
       "id": "https://www.suara.com/yoursay/2026/12/30/070000/dijamin-seru-5-rekomendasi-anime-yang-cocok-ditonton-pencinta-baseball",
@@ -111,8 +226,7 @@
       "title": "Dijamin Seru! 5 Rekomendasi Anime yang Cocok Ditonton Pencinta Baseball",
       "summary": "Your Say| 07:00 WIB",
       "content_text": "Your Say| 07:00 WIB",
-      "date_published": "2026-12-30T00:00:00Z",
-      "image": "https://media.suara.com/pictures/336x188/2026/12/30/58203-kolase-poster-anime-baseball.jpg"
+      "date_published": "2026-12-30T00:00:00Z"
     },
     {
       "id": "https://www.suara.com/lifestyle/2026/12/30/063500/5-zodiak-paling-beruntung-secara-finansial-pada-2027-rezeki-makin-lancar",
@@ -120,8 +234,7 @@
       "title": "5 Zodiak Paling Beruntung Secara Finansial pada 2027, Rezeki Makin Lancar!",
       "summary": "Lifestyle| 06:35 WIB",
       "content_text": "Lifestyle| 06:35 WIB",
-      "date_published": "2026-12-30T00:00:00Z",
-      "image": "https://media.suara.com/pictures/336x188/2026/03/28/61917-ilustrasi-zodiak-yang-diprediksi-beruntung-secara-finansial.jpg"
+      "date_published": "2026-12-30T00:00:00Z"
     },
     {
       "id": "https://www.suara.com/bola/2026/12/30/060500/legenda-malaysia-ingatkan-bojan-hodak-tak-bisa-sendirian-bangkitkan-harimau-malaya",
@@ -129,8 +242,7 @@
       "title": "Legenda Malaysia Ingatkan Bojan Hodak Tak Bisa Sendirian Bangkitkan Harimau Malaya",
       "summary": "Bola| 06:05 WIB",
       "content_text": "Bola| 06:05 WIB",
-      "date_published": "2026-12-30T00:00:00Z",
-      "image": "https://media.suara.com/pictures/336x188/2026/05/23/52097-bojan-hodak.jpg"
+      "date_published": "2026-12-30T00:00:00Z"
     },
     {
       "id": "https://www.suara.com/lifestyle/2026/12/29/221639/wajah-baru-supermarket-tak-sekadar-tempat-belanja-tapi-juga-destinasi-lifestyle",
@@ -146,118 +258,6 @@
       "title": "Tongkang 3 Kali Tabrak Intake TSM, Siapa Bertanggung Jawab atas Krisis Air Bersih Palembang?",
       "summary": "Sumsel| 22:06 WIB",
       "content_text": "Sumsel| 22:06 WIB",
-      "date_published": "2026-12-29T00:00:00Z"
-    },
-    {
-      "id": "https://jakarta.suara.com/read/2026/12/29/215101/dari-balik-jeruji-besi-anak-sulung-ungkap-putri-candrawathi-rilis-lagu-keduanya-menjadi-baru",
-      "url": "https://jakarta.suara.com/read/2026/12/29/215101/dari-balik-jeruji-besi-anak-sulung-ungkap-putri-candrawathi-rilis-lagu-keduanya-menjadi-baru",
-      "title": "Dari Balik Jeruji Besi, Anak Sulung Ungkap Putri Candrawathi Rilis Lagu Keduanya 'Menjadi Baru'",
-      "summary": "Jakarta| 21:51 WIB",
-      "content_text": "Jakarta| 21:51 WIB",
-      "date_published": "2026-12-29T00:00:00Z"
-    },
-    {
-      "id": "https://banten.suara.com/read/2026/12/29/214519/pemkot-tangsel-pastikan-hak-atlet-porprov-vii-terverifikasi-ditindaklanjuti-sesuai-aturan",
-      "url": "https://banten.suara.com/read/2026/12/29/214519/pemkot-tangsel-pastikan-hak-atlet-porprov-vii-terverifikasi-ditindaklanjuti-sesuai-aturan",
-      "title": "Pemkot Tangsel Pastikan Hak Atlet Porprov VII Terverifikasi Ditindaklanjuti Sesuai Aturan",
-      "summary": "Banten| 21:45 WIB",
-      "content_text": "Banten| 21:45 WIB",
-      "date_published": "2026-12-29T00:00:00Z"
-    },
-    {
-      "id": "https://sumsel.suara.com/read/2026/12/29/214104/kartel-ledi-terhubung-aceh-dan-4-lapas-apa-yang-belum-terungkap-dari-jaringan-narkoba-sumsel",
-      "url": "https://sumsel.suara.com/read/2026/12/29/214104/kartel-ledi-terhubung-aceh-dan-4-lapas-apa-yang-belum-terungkap-dari-jaringan-narkoba-sumsel",
-      "title": "Kartel Ledi Terhubung Aceh dan 4 Lapas, Apa yang Belum Terungkap dari Jaringan Narkoba Sumsel?",
-      "summary": "Sumsel| 21:41 WIB",
-      "content_text": "Sumsel| 21:41 WIB",
-      "date_published": "2026-12-29T00:00:00Z"
-    },
-    {
-      "id": "https://www.suara.com/news/2026/12/29/212740/menuju-transjakarta-100-persen-listrik-tantangannya-bukan-cuma-pengadaan-bus",
-      "url": "https://www.suara.com/news/2026/12/29/212740/menuju-transjakarta-100-persen-listrik-tantangannya-bukan-cuma-pengadaan-bus",
-      "title": "Menuju Transjakarta 100 Persen Listrik, Tantangannya Bukan Cuma Pengadaan Bus",
-      "summary": "News| 21:27 WIB",
-      "content_text": "News| 21:27 WIB",
-      "date_published": "2026-12-29T00:00:00Z"
-    },
-    {
-      "id": "https://kaltim.suara.com/read/2026/12/29/212622/absen-diperiksa-kejagung-pemprov-kaltim-akhirnya-akui-rudy-masud-masuk-rumah-sakit",
-      "url": "https://kaltim.suara.com/read/2026/12/29/212622/absen-diperiksa-kejagung-pemprov-kaltim-akhirnya-akui-rudy-masud-masuk-rumah-sakit",
-      "title": "Absen Diperiksa Kejagung, Pemprov Kaltim Akhirnya Akui Rudy Mas'ud Masuk Rumah Sakit",
-      "summary": "Kaltim| 21:26 WIB",
-      "content_text": "Kaltim| 21:26 WIB",
-      "date_published": "2026-12-29T00:00:00Z"
-    },
-    {
-      "id": "https://www.suara.com/bisnis/2026/12/29/210500/sinar-mas-land-luncurkan-granville-golf-view-residence-di-rancamaya-bogor",
-      "url": "https://www.suara.com/bisnis/2026/12/29/210500/sinar-mas-land-luncurkan-granville-golf-view-residence-di-rancamaya-bogor",
-      "title": "Sinar Mas Land Luncurkan Granville Golf View Residence di Rancamaya Bogor",
-      "summary": "Bisnis| 21:05 WIB",
-      "content_text": "Bisnis| 21:05 WIB",
-      "date_published": "2026-12-29T00:00:00Z"
-    },
-    {
-      "id": "https://www.suara.com/tekno/2026/12/29/210500/hp-android-kapasitas-1-tb-apakah-ada-ini-3-rekomendasi-dan-harganya",
-      "url": "https://www.suara.com/tekno/2026/12/29/210500/hp-android-kapasitas-1-tb-apakah-ada-ini-3-rekomendasi-dan-harganya",
-      "title": "HP Android Kapasitas 1 TB Apakah Ada? Ini 3 Rekomendasi dan Harganya",
-      "summary": "Tekno| 21:05 WIB",
-      "content_text": "Tekno| 21:05 WIB",
-      "date_published": "2026-12-29T00:00:00Z"
-    },
-    {
-      "id": "https://jateng.suara.com/read/2026/12/29/205952/jaga-disiplin-taruna-akpol-perwira-provost-malah-tersandung-kasus-sabu",
-      "url": "https://jateng.suara.com/read/2026/12/29/205952/jaga-disiplin-taruna-akpol-perwira-provost-malah-tersandung-kasus-sabu",
-      "title": "Jaga Disiplin Taruna Akpol, Perwira Provost Malah Tersandung Kasus Sabu",
-      "summary": "Jawa Tengah| 20:59 WIB",
-      "content_text": "Jawa Tengah| 20:59 WIB",
-      "date_published": "2026-12-29T00:00:00Z"
-    },
-    {
-      "id": "https://sulsel.suara.com/read/2026/12/29/205730/mahasiswi-dirampok-di-kamar-kos-tangan-mulut-diikat-dan-wajah-penuh-luka",
-      "url": "https://sulsel.suara.com/read/2026/12/29/205730/mahasiswi-dirampok-di-kamar-kos-tangan-mulut-diikat-dan-wajah-penuh-luka",
-      "title": "Mahasiswi Dirampok di Kamar Kos, Tangan Mulut Diikat dan Wajah Penuh Luka",
-      "summary": "Sulsel| 20:57 WIB",
-      "content_text": "Sulsel| 20:57 WIB",
-      "date_published": "2026-12-29T00:00:00Z"
-    },
-    {
-      "id": "https://www.suara.com/bisnis/2026/12/29/205510/sempat-anjlok-16-bulan-lalu-indeks-cfx10-kini-berbalik-arah",
-      "url": "https://www.suara.com/bisnis/2026/12/29/205510/sempat-anjlok-16-bulan-lalu-indeks-cfx10-kini-berbalik-arah",
-      "title": "Sempat Anjlok 16% Bulan Lalu, Indeks CFX10 Kini Berbalik Arah",
-      "summary": "Bisnis| 20:55 WIB",
-      "content_text": "Bisnis| 20:55 WIB",
-      "date_published": "2026-12-29T00:00:00Z"
-    },
-    {
-      "id": "https://www.suara.com/lifestyle/2026/12/29/205000/foundation-wardah-ada-berapa-macam-ini-3-varian-dan-bedanya",
-      "url": "https://www.suara.com/lifestyle/2026/12/29/205000/foundation-wardah-ada-berapa-macam-ini-3-varian-dan-bedanya",
-      "title": "Foundation Wardah Ada Berapa Macam? Ini 3 Varian dan Bedanya",
-      "summary": "Lifestyle| 20:50 WIB",
-      "content_text": "Lifestyle| 20:50 WIB",
-      "date_published": "2026-12-29T00:00:00Z"
-    },
-    {
-      "id": "https://kaltim.suara.com/read/2026/12/29/204918/rudy-masud-kembali-mangkir-dari-pemeriksaan-kejagung-kali-ini-karena-sakit",
-      "url": "https://kaltim.suara.com/read/2026/12/29/204918/rudy-masud-kembali-mangkir-dari-pemeriksaan-kejagung-kali-ini-karena-sakit",
-      "title": "Rudy Mas'ud Kembali Mangkir dari Pemeriksaan Kejagung, Kali Ini karena Sakit",
-      "summary": "Kaltim| 20:49 WIB",
-      "content_text": "Kaltim| 20:49 WIB",
-      "date_published": "2026-12-29T00:00:00Z"
-    },
-    {
-      "id": "https://www.suara.com/yoursay/2026/12/29/185500/5-taman-di-tengah-kota-kediri-yang-cocok-untuk-menikmati-waktu-sendiri",
-      "url": "https://www.suara.com/yoursay/2026/12/29/185500/5-taman-di-tengah-kota-kediri-yang-cocok-untuk-menikmati-waktu-sendiri",
-      "title": "5 Taman di Tengah Kota Kediri yang Cocok untuk Menikmati Waktu Sendiri",
-      "summary": "Your Say| 18:55 WIB",
-      "content_text": "Your Say| 18:55 WIB",
-      "date_published": "2026-12-29T00:00:00Z"
-    },
-    {
-      "id": "https://www.suara.com/news/2026/12/29/185346/kejagung-klaim-selamatkan-rp691-triliun-uang-negara-sepanjang-2026",
-      "url": "https://www.suara.com/news/2026/12/29/185346/kejagung-klaim-selamatkan-rp691-triliun-uang-negara-sepanjang-2026",
-      "title": "Kejagung Klaim Selamatkan Rp6,91 Triliun Uang Negara Sepanjang 2026",
-      "summary": "News| 18:53 WIB",
-      "content_text": "News| 18:53 WIB",
       "date_published": "2026-12-29T00:00:00Z"
     }
   ]
