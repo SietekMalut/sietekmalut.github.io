@@ -7,6 +7,24 @@
   "language": "id",
   "items": [
     {
+      "id": "https://www.suara.com/news/2026/12/31/225513/kasus-pembunuhan-silva-4-pelaku-abh-dituntut-20-tahun-penjara",
+      "url": "https://www.suara.com/news/2026/12/31/225513/kasus-pembunuhan-silva-4-pelaku-abh-dituntut-20-tahun-penjara",
+      "title": "Kasus Pembunuhan Silva, 4 Pelaku ABH Dituntut 20 Tahun Penjara!",
+      "summary": "News| 22:55 WIB",
+      "content_text": "News| 22:55 WIB",
+      "date_published": "2026-12-31T00:00:00Z",
+      "image": "https://media.suara.com/pictures/336x188/2026/12/28/59077-kasus-silva.jpg"
+    },
+    {
+      "id": "https://www.suara.com/news/2026/12/31/225046/suasana-malam-tahun-baru-di-malioboro-tak-ada-car-free-night-pengunjung-membludak",
+      "url": "https://www.suara.com/news/2026/12/31/225046/suasana-malam-tahun-baru-di-malioboro-tak-ada-car-free-night-pengunjung-membludak",
+      "title": "Suasana Malam Tahun Baru di Malioboro: Tak Ada Car Free Night, Pengunjung Membludak",
+      "summary": "News| 22:50 WIB",
+      "content_text": "News| 22:50 WIB",
+      "date_published": "2026-12-31T00:00:00Z",
+      "image": "https://media.suara.com/pictures/336x188/2026/12/31/56652-suasana-malam-tahun-baru-2027-di-malioboro-yogyakarta.jpg"
+    },
+    {
       "id": "https://www.suara.com/news/2026/12/31/224500/jelang-pergantian-tahun-mensesneg-ungkap-pesan-khusus-presiden-prabowo-untuk-indonesia",
       "url": "https://www.suara.com/news/2026/12/31/224500/jelang-pergantian-tahun-mensesneg-ungkap-pesan-khusus-presiden-prabowo-untuk-indonesia",
       "title": "Jelang Pergantian Tahun, Mensesneg Ungkap Pesan Khusus Presiden Prabowo untuk Indonesia",
@@ -111,8 +129,7 @@
       "title": "Malam Tahun Baru 2027, Kapolri Pastikan Situasi Aceh dan Papua Kondusif",
       "summary": "News| 20:59 WIB",
       "content_text": "News| 20:59 WIB",
-      "date_published": "2026-12-31T00:00:00Z",
-      "image": "https://media.suara.com/pictures/336x188/2026/12/24/47541-suyudi.jpg"
+      "date_published": "2026-12-31T00:00:00Z"
     },
     {
       "id": "https://www.suara.com/news/2026/12/31/205531/koruptor-cukup-bayar-denda-tak-perlu-dipenjara-efektif-atau-cuma-akal-akalan",
@@ -120,8 +137,7 @@
       "title": "Koruptor Cukup Bayar Denda Tak Perlu Dipenjara, Efektif atau Cuma Akal-akalan?",
       "summary": "News| 20:55 WIB",
       "content_text": "News| 20:55 WIB",
-      "date_published": "2026-12-31T00:00:00Z",
-      "image": "https://media.suara.com/pictures/336x188/2026/12/31/40299-wakil-ketua-kpk-johanis-tanak-usul-koruptor-tak-perlu-dipenjara-tapi-membayar-denda-berlipat.jpg"
+      "date_published": "2026-12-31T00:00:00Z"
     },
     {
       "id": "https://www.suara.com/news/2026/12/31/165111/dulu-flexing-kalung-emas-dan-mobil-mewah-istri-bandar-sabu-sumsel-kini-pakai-baju-tahanan",
@@ -241,22 +257,6 @@
       "title": "Wacana Caleg Minimal Sarjana: Saatnya Parlemen Menyusul Standar Dunia Kerja",
       "summary": "Your Say| 09:30 WIB",
       "content_text": "Your Say| 09:30 WIB",
-      "date_published": "2026-12-31T00:00:00Z"
-    },
-    {
-      "id": "https://riau.suara.com/read/2026/12/31/092432/lebih-dari-2-juta-perempuan-prasejahtera-nikmati-program-kpps-8-persen",
-      "url": "https://riau.suara.com/read/2026/12/31/092432/lebih-dari-2-juta-perempuan-prasejahtera-nikmati-program-kpps-8-persen",
-      "title": "Lebih dari 2 Juta Perempuan Prasejahtera Nikmati Program KPPS 8 Persen",
-      "summary": "Riau| 09:24 WIB",
-      "content_text": "Riau| 09:24 WIB",
-      "date_published": "2026-12-31T00:00:00Z"
-    },
-    {
-      "id": "https://www.suara.com/bisnis/2026/12/31/091757/harga-emas-antam-terus-turun-di-hari-terakhir-2026-jadi-rp2412000gram",
-      "url": "https://www.suara.com/bisnis/2026/12/31/091757/harga-emas-antam-terus-turun-di-hari-terakhir-2026-jadi-rp2412000gram",
-      "title": "Harga Emas Antam Terus Turun di Hari Terakhir 2026 Jadi Rp2.412.000/Gram",
-      "summary": "Bisnis| 09:17 WIB",
-      "content_text": "Bisnis| 09:17 WIB",
       "date_published": "2026-12-31T00:00:00Z"
     }
   ]
