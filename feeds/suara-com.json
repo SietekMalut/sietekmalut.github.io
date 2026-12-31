@@ -7,13 +7,129 @@
   "language": "id",
   "items": [
     {
+      "id": "https://www.suara.com/news/2026/12/31/224500/jelang-pergantian-tahun-mensesneg-ungkap-pesan-khusus-presiden-prabowo-untuk-indonesia",
+      "url": "https://www.suara.com/news/2026/12/31/224500/jelang-pergantian-tahun-mensesneg-ungkap-pesan-khusus-presiden-prabowo-untuk-indonesia",
+      "title": "Jelang Pergantian Tahun, Mensesneg Ungkap Pesan Khusus Presiden Prabowo untuk Indonesia",
+      "summary": "News| 22:45 WIB",
+      "content_text": "News| 22:45 WIB",
+      "date_published": "2026-12-31T00:00:00Z",
+      "image": "https://media.suara.com/pictures/336x188/2026/11/04/13419-mensesneg-prasetyo-hadi.jpg"
+    },
+    {
+      "id": "https://sumsel.suara.com/read/2026/12/31/222517/anggota-ditresnarkoba-polda-sumsel-jadi-tersangka-kartel-ledi-diduga-bocorkan-operasi-ke-pali",
+      "url": "https://sumsel.suara.com/read/2026/12/31/222517/anggota-ditresnarkoba-polda-sumsel-jadi-tersangka-kartel-ledi-diduga-bocorkan-operasi-ke-pali",
+      "title": "Anggota Ditresnarkoba Polda Sumsel Jadi Tersangka Kartel Ledi, Diduga Bocorkan Operasi",
+      "summary": "Sumsel| 22:25 WIB",
+      "content_text": "Sumsel| 22:25 WIB",
+      "date_published": "2026-12-31T00:00:00Z",
+      "image": "https://media.suara.com/pictures/336x188/2026/12/31/45656-dirtipidnarkoba-bareskrim-polri-brigjen-pol-kristian-parluhutan-siagian.jpg"
+    },
+    {
+      "id": "https://sumsel.suara.com/read/2026/12/31/215242/spanduk-protes-batu-bara-terpasang-di-ampera-warga-soroti-tongkang-dan-krisis-air-bersih-palembang",
+      "url": "https://sumsel.suara.com/read/2026/12/31/215242/spanduk-protes-batu-bara-terpasang-di-ampera-warga-soroti-tongkang-dan-krisis-air-bersih-palembang",
+      "title": "Spanduk Protes Batu Bara Terpasang di Ampera, Warga Soroti Tongkang dan Krisis Air Bersih Palembang",
+      "summary": "Sumsel| 21:52 WIB",
+      "content_text": "Sumsel| 21:52 WIB",
+      "date_published": "2026-12-31T00:00:00Z",
+      "image": "https://media.suara.com/pictures/336x188/2026/12/31/87063-kritikan-terhadap-kapal-tongkang-batu-bara-yang-melintasi-jembatan-ampera.jpg"
+    },
+    {
+      "id": "https://bogor.suara.com/read/2026/12/31/215010/hujan-guyur-ciampea-sejak-sore-arus-kendaraan-malam-tahun-baru-tetap-ramai",
+      "url": "https://bogor.suara.com/read/2026/12/31/215010/hujan-guyur-ciampea-sejak-sore-arus-kendaraan-malam-tahun-baru-tetap-ramai",
+      "title": "Hujan Guyur Ciampea Sejak Sore, Arus Kendaraan Malam Tahun Baru Tetap Ramai",
+      "summary": "Bogor| 21:50 WIB",
+      "content_text": "Bogor| 21:50 WIB",
+      "date_published": "2026-12-31T00:00:00Z",
+      "image": "https://media.suara.com/pictures/336x188/2026/12/31/52954-kondisi-lalin-di-ciampea.jpg"
+    },
+    {
+      "id": "https://jabar.suara.com/read/2026/12/31/214212/diguyur-hujan-jelang-malam-tahun-baru-2027-jalur-puncak-tetap-berlaku-normal-dua-arah",
+      "url": "https://jabar.suara.com/read/2026/12/31/214212/diguyur-hujan-jelang-malam-tahun-baru-2027-jalur-puncak-tetap-berlaku-normal-dua-arah",
+      "title": "Diguyur Hujan Jelang Malam Tahun Baru 2027, Jalur Puncak Tetap Berlaku Normal Dua Arah",
+      "summary": "Jabar| 21:42 WIB",
+      "content_text": "Jabar| 21:42 WIB",
+      "date_published": "2026-12-31T00:00:00Z",
+      "image": "https://media.suara.com/pictures/336x188/2026/12/31/16962-puncak-bogor.jpg"
+    },
+    {
+      "id": "https://bogor.suara.com/read/2026/12/31/213514/volume-kendaraan-ke-puncak-naik-20-persen-jalur-tetap-normal-dua-arah",
+      "url": "https://bogor.suara.com/read/2026/12/31/213514/volume-kendaraan-ke-puncak-naik-20-persen-jalur-tetap-normal-dua-arah",
+      "title": "Volume Kendaraan ke Puncak Naik 20 Persen, Jalur Tetap Normal Dua Arah",
+      "summary": "Bogor| 21:35 WIB",
+      "content_text": "Bogor| 21:35 WIB",
+      "date_published": "2026-12-31T00:00:00Z",
+      "image": "https://media.suara.com/pictures/336x188/2026/12/31/43812-puncak-bogor.jpg"
+    },
+    {
+      "id": "https://www.suara.com/bisnis/2026/12/31/212934/jelang-aturan-ekspor-lewat-pt-dsi-mendag-klaim-eksportir-tak-terganggu",
+      "url": "https://www.suara.com/bisnis/2026/12/31/212934/jelang-aturan-ekspor-lewat-pt-dsi-mendag-klaim-eksportir-tak-terganggu",
+      "title": "Jelang Aturan Ekspor Lewat PT DSI, Mendag Klaim Eksportir Tak Terganggu",
+      "summary": "Bisnis| 21:29 WIB",
+      "content_text": "Bisnis| 21:29 WIB",
+      "date_published": "2026-12-31T00:00:00Z",
+      "image": "https://media.suara.com/pictures/336x188/2026/12/31/19116-menteri-perdagangan-mendag-budi-santoso.jpg"
+    },
+    {
+      "id": "https://jabar.suara.com/read/2026/12/31/212702/72-ribu-kendaraan-padati-jalur-puncak",
+      "url": "https://jabar.suara.com/read/2026/12/31/212702/72-ribu-kendaraan-padati-jalur-puncak",
+      "title": "72 Ribu Kendaraan Padati Jalur Puncak",
+      "summary": "Jabar| 21:27 WIB",
+      "content_text": "Jabar| 21:27 WIB",
+      "date_published": "2026-12-31T00:00:00Z",
+      "image": "https://media.suara.com/pictures/336x188/2025/12/28/38093-puncak-bogor.jpg"
+    },
+    {
+      "id": "https://www.suara.com/news/2026/12/31/212609/aspal-basah-tak-surutkan-niat-warga-ribuan-orang-padati-bundaran-hi-demi-wali-dan-denny-caknan",
+      "url": "https://www.suara.com/news/2026/12/31/212609/aspal-basah-tak-surutkan-niat-warga-ribuan-orang-padati-bundaran-hi-demi-wali-dan-denny-caknan",
+      "title": "Aspal Basah Tak Surutkan Niat Warga, Ribuan Orang Padati Bundaran HI Demi Wali dan Denny Caknan",
+      "summary": "News| 21:26 WIB",
+      "content_text": "News| 21:26 WIB",
+      "date_published": "2026-12-31T00:00:00Z",
+      "image": "https://media.suara.com/pictures/336x188/2026/12/31/16726-suasana-meriah-di-kawasan-bundaran-hotel-indonesia-hi-jakarta-pusat-saat-malam-tahun-baru-2027.jpg"
+    },
+    {
+      "id": "https://www.suara.com/news/2026/12/31/212058/kalahkan-sepi-di-kampung-warga-luar-daerah-tumpah-ruah-nikmati-tahun-baruan-di-monas",
+      "url": "https://www.suara.com/news/2026/12/31/212058/kalahkan-sepi-di-kampung-warga-luar-daerah-tumpah-ruah-nikmati-tahun-baruan-di-monas",
+      "title": "Kalahkan Sepi di Kampung, Warga Luar Daerah Tumpah Ruah Nikmati Tahun Baruan di Monas",
+      "summary": "News| 21:20 WIB",
+      "content_text": "News| 21:20 WIB",
+      "date_published": "2026-12-31T00:00:00Z",
+      "image": "https://media.suara.com/pictures/336x188/2026/12/31/78574-suasana-meriah-malam-tahun-baru-2027-di-monas.jpg"
+    },
+    {
+      "id": "https://www.suara.com/news/2026/12/31/210837/menguji-independensi-timsel-kpu-bawaslu-di-tengah-bayang-bayang-revisi-uu-pemilu",
+      "url": "https://www.suara.com/news/2026/12/31/210837/menguji-independensi-timsel-kpu-bawaslu-di-tengah-bayang-bayang-revisi-uu-pemilu",
+      "title": "Menguji Independensi Timsel KPU-Bawaslu di Tengah Bayang-Bayang Revisi UU Pemilu",
+      "summary": "News| 21:08 WIB",
+      "content_text": "News| 21:08 WIB",
+      "date_published": "2026-12-31T00:00:00Z",
+      "image": "https://media.suara.com/pictures/336x188/2026/12/31/63585-ilustrasi-timsel-kpu-bawaslu.jpg"
+    },
+    {
+      "id": "https://www.suara.com/news/2026/12/31/205901/malam-tahun-baru-2027-kapolri-pastikan-situasi-aceh-dan-papua-kondusif",
+      "url": "https://www.suara.com/news/2026/12/31/205901/malam-tahun-baru-2027-kapolri-pastikan-situasi-aceh-dan-papua-kondusif",
+      "title": "Malam Tahun Baru 2027, Kapolri Pastikan Situasi Aceh dan Papua Kondusif",
+      "summary": "News| 20:59 WIB",
+      "content_text": "News| 20:59 WIB",
+      "date_published": "2026-12-31T00:00:00Z",
+      "image": "https://media.suara.com/pictures/336x188/2026/12/24/47541-suyudi.jpg"
+    },
+    {
+      "id": "https://www.suara.com/news/2026/12/31/205531/koruptor-cukup-bayar-denda-tak-perlu-dipenjara-efektif-atau-cuma-akal-akalan",
+      "url": "https://www.suara.com/news/2026/12/31/205531/koruptor-cukup-bayar-denda-tak-perlu-dipenjara-efektif-atau-cuma-akal-akalan",
+      "title": "Koruptor Cukup Bayar Denda Tak Perlu Dipenjara, Efektif atau Cuma Akal-akalan?",
+      "summary": "News| 20:55 WIB",
+      "content_text": "News| 20:55 WIB",
+      "date_published": "2026-12-31T00:00:00Z",
+      "image": "https://media.suara.com/pictures/336x188/2026/12/31/40299-wakil-ketua-kpk-johanis-tanak-usul-koruptor-tak-perlu-dipenjara-tapi-membayar-denda-berlipat.jpg"
+    },
+    {
       "id": "https://www.suara.com/news/2026/12/31/165111/dulu-flexing-kalung-emas-dan-mobil-mewah-istri-bandar-sabu-sumsel-kini-pakai-baju-tahanan",
       "url": "https://www.suara.com/news/2026/12/31/165111/dulu-flexing-kalung-emas-dan-mobil-mewah-istri-bandar-sabu-sumsel-kini-pakai-baju-tahanan",
       "title": "Dulu Flexing Kalung Emas dan Mobil Mewah, Istri Bandar Sabu Sumsel Kini Pakai Baju Tahanan",
       "summary": "News| 16:51 WIB",
       "content_text": "News| 16:51 WIB",
-      "date_published": "2026-12-31T00:00:00Z",
-      "image": "https://media.suara.com/pictures/336x188/2026/12/31/46169-para-tersangka-jaringan-sabu-sumsel.jpg"
+      "date_published": "2026-12-31T00:00:00Z"
     },
     {
       "id": "https://www.suara.com/yoursay/2026/12/31/165000/3-rekomendasi-face-oil-anti-aging-yang-bantu-samarkan-garis-halus",
@@ -21,8 +137,7 @@
       "title": "3 Rekomendasi Face Oil Anti-Aging yang Bantu Samarkan Garis Halus",
       "summary": "Your Say| 16:50 WIB",
       "content_text": "Your Say| 16:50 WIB",
-      "date_published": "2026-12-31T00:00:00Z",
-      "image": "https://media.suara.com/pictures/336x188/2026/12/31/54854-ilustrasi-face-oil.jpg"
+      "date_published": "2026-12-31T00:00:00Z"
     },
     {
       "id": "https://www.suara.com/bisnis/2026/12/31/164846/manfaatkan-basis-nasabah-kpr-btn-ekspansi-ke-kredit-mobil-motor",
@@ -30,8 +145,7 @@
       "title": "Manfaatkan Basis Nasabah KPR, BTN Ekspansi ke Kredit Mobil-Motor",
       "summary": "Bisnis| 16:48 WIB",
       "content_text": "Bisnis| 16:48 WIB",
-      "date_published": "2026-12-31T00:00:00Z",
-      "image": "https://media.suara.com/pictures/336x188/2025/07/08/59495-btn.jpg"
+      "date_published": "2026-12-31T00:00:00Z"
     },
     {
       "id": "https://www.suara.com/news/2026/12/31/164832/revisi-uu-pemilu-belum-kelar-tapi-timsel-sudah-dibentuk-ahmad-doli-soroti-logika-pengujian-calon",
@@ -39,8 +153,7 @@
       "title": "Revisi UU Pemilu Belum Kelar tapi Timsel Sudah Dibentuk, Ahmad Doli Soroti Logika Pengujian Calon",
       "summary": "News| 16:48 WIB",
       "content_text": "News| 16:48 WIB",
-      "date_published": "2026-12-31T00:00:00Z",
-      "image": "https://media.suara.com/pictures/336x188/2026/11/30/48177-wakil-ketua-badan-legislasi-baleg-dpr-ri-ahmad-doli-kurnia-tandjung.jpg"
+      "date_published": "2026-12-31T00:00:00Z"
     },
     {
       "id": "https://bogor.suara.com/read/2026/12/31/164825/mau-ke-puncak-saat-tahun-baru-kendaraan-dari-tol-jagorawi-bisa-dibelokkan-ke-sukabumi",
@@ -48,8 +161,7 @@
       "title": "Mau ke Puncak saat Tahun Baru? Kendaraan dari Tol Jagorawi Bisa Dibelokkan ke Sukabumi",
       "summary": "Bogor| 16:48 WIB",
       "content_text": "Bogor| 16:48 WIB",
-      "date_published": "2026-12-31T00:00:00Z",
-      "image": "https://media.suara.com/pictures/336x188/2026/02/16/73943-kepadatan-kendaraan-jalur-puncak-bogor-libur-imlek-macet-puncak.jpg"
+      "date_published": "2026-12-31T00:00:00Z"
     },
     {
       "id": "https://www.suara.com/news/2026/12/31/164514/gempa-trenggalek-m-64-rusak-bangunan-di-3-provinsi-dpr-desak-pemerintah-bergerak-cepat",
@@ -57,8 +169,7 @@
       "title": "Gempa Trenggalek M 6,4 Rusak Bangunan di 3 Provinsi, DPR Desak Pemerintah Bergerak Cepat",
       "summary": "News| 16:45 WIB",
       "content_text": "News| 16:45 WIB",
-      "date_published": "2026-12-31T00:00:00Z",
-      "image": "https://media.suara.com/pictures/336x188/2026/12/31/12229-gempa-trenggalek-68-merusak-bangunan-di-jawa-timur-dan-diy-tanpa-korban-jiwa.jpg"
+      "date_published": "2026-12-31T00:00:00Z"
     },
     {
       "id": "https://www.suara.com/news/2026/12/31/164421/kejati-kalbar-catat-penyelamatan-uang-negara-rp1732-miliar-kasus-korupsi-jadi-sorotan",
@@ -66,8 +177,7 @@
       "title": "Kejati Kalbar Catat Penyelamatan Uang Negara Rp173,2 Miliar, Kasus Korupsi Jadi Sorotan",
       "summary": "News| 16:44 WIB",
       "content_text": "News| 16:44 WIB",
-      "date_published": "2026-12-31T00:00:00Z",
-      "image": "https://media.suara.com/pictures/336x188/2026/12/31/97055-kepala-kejati-kalbar-emilwan-ridwan.jpg"
+      "date_published": "2026-12-31T00:00:00Z"
     },
     {
       "id": "https://www.suara.com/news/2026/12/31/164030/jelang-malam-tahun-baru-2027-the-jakmania-mulai-padati-bundaran-hi",
@@ -75,8 +185,7 @@
       "title": "Jelang Malam Tahun Baru 2027, The Jakmania Mulai Padati Bundaran HI",
       "summary": "News| 16:40 WIB",
       "content_text": "News| 16:40 WIB",
-      "date_published": "2026-12-31T00:00:00Z",
-      "image": "https://media.suara.com/pictures/336x188/2026/12/31/86540-the-jakmania-mulai-padati-panggung-utama-bundaran-hi.jpg"
+      "date_published": "2026-12-31T00:00:00Z"
     },
     {
       "id": "https://www.suara.com/yoursay/2026/12/31/164000/tahun-baruan-ke-mana-pertanyaan-yang-tidak-selalu-mudah-dijawab",
@@ -84,8 +193,7 @@
       "title": "Tahun Baruan ke Mana? Pertanyaan yang Tidak Selalu Mudah Dijawab",
       "summary": "Your Say| 16:40 WIB",
       "content_text": "Your Say| 16:40 WIB",
-      "date_published": "2026-12-31T00:00:00Z",
-      "image": "https://media.suara.com/pictures/336x188/2026/12/31/69921-ilustrasi-perayaan-tahun-baru-magnific.jpg"
+      "date_published": "2026-12-31T00:00:00Z"
     },
     {
       "id": "https://bogor.suara.com/read/2026/12/31/163950/puncak-bogor-tanpa-car-free-night-saat-tahun-baru-2027-polisi-siapkan-pengalihan-arus",
@@ -93,8 +201,7 @@
       "title": "Puncak Bogor Tanpa Car Free Night saat Tahun Baru 2027, Polisi Siapkan Pengalihan Arus",
       "summary": "Bogor| 16:39 WIB",
       "content_text": "Bogor| 16:39 WIB",
-      "date_published": "2026-12-31T00:00:00Z",
-      "image": "https://media.suara.com/pictures/336x188/2026/03/19/40172-arus-mudik-di-puncak-bogor.jpg"
+      "date_published": "2026-12-31T00:00:00Z"
     },
     {
       "id": "https://www.suara.com/lifestyle/2026/12/31/163418/doa-awal-tahun-dan-akhir-tahun-dibaca-kapan-ini-waktu-yang-tepat",
@@ -102,8 +209,7 @@
       "title": "Doa Awal Tahun dan Akhir Tahun Dibaca Kapan? Ini Waktu yang Tepat",
       "summary": "Lifestyle| 16:34 WIB",
       "content_text": "Lifestyle| 16:34 WIB",
-      "date_published": "2026-12-31T00:00:00Z",
-      "image": "https://media.suara.com/pictures/336x188/2026/12/31/78478-ilustrasi-berdoa.jpg"
+      "date_published": "2026-12-31T00:00:00Z"
     },
     {
       "id": "https://jakarta.suara.com/read/2026/12/31/163311/bisnis-ingin-panjang-umur-rhenald-kasali-ungkap-pelajaran-dari-bri",
@@ -111,8 +217,7 @@
       "title": "Bisnis Ingin Panjang Umur? Rhenald Kasali Ungkap Pelajaran dari BRI",
       "summary": "Jakarta| 16:33 WIB",
       "content_text": "Jakarta| 16:33 WIB",
-      "date_published": "2026-12-31T00:00:00Z",
-      "image": "https://media.suara.com/pictures/336x188/2026/10/23/62140-gedung-bri.jpg"
+      "date_published": "2026-12-31T00:00:00Z"
     },
     {
       "id": "https://lampung.suara.com/read/2026/12/31/163310/catat-akses-ke-tugu-adipura-bandar-lampung-dialihkan-malam-tahun-baru-2027-cek-rutenya",
@@ -120,8 +225,7 @@
       "title": "Catat! Akses ke Tugu Adipura Bandar Lampung Dialihkan Malam Tahun Baru 2027, Cek Rutenya",
       "summary": "Lampung| 16:33 WIB",
       "content_text": "Lampung| 16:33 WIB",
-      "date_published": "2026-12-31T00:00:00Z",
-      "image": "https://media.suara.com/pictures/336x188/2026/12/31/39848-pengalihan-arus-lalu-lintas-tugu-adipura.jpg"
+      "date_published": "2026-12-31T00:00:00Z"
     },
     {
       "id": "https://riau.suara.com/read/2026/12/31/162911/mau-bisnis-tetap-eksis-lintas-generasi-ini-pelajaran-berharga-dari-bri",
@@ -129,8 +233,7 @@
       "title": "Mau Bisnis Tetap Eksis Lintas Generasi? Ini Pelajaran Berharga dari BRI",
       "summary": "Riau| 16:29 WIB",
       "content_text": "Riau| 16:29 WIB",
-      "date_published": "2026-12-31T00:00:00Z",
-      "image": "https://media.suara.com/pictures/336x188/2026/03/20/16674-ilustrasi-pelayanan-bri.jpg"
+      "date_published": "2026-12-31T00:00:00Z"
     },
     {
       "id": "https://www.suara.com/yoursay/2026/12/31/093000/wacana-caleg-minimal-sarjana-saatnya-parlemen-menyusul-standar-dunia-kerja",
@@ -155,110 +258,6 @@
       "summary": "Bisnis| 09:17 WIB",
       "content_text": "Bisnis| 09:17 WIB",
       "date_published": "2026-12-31T00:00:00Z"
-    },
-    {
-      "id": "https://www.suara.com/bisnis/2026/12/31/091412/ai-bisa-bantu-analisis-saham-investor-tetap-perlu-waspadai-sinyal-beli-dan-jual",
-      "url": "https://www.suara.com/bisnis/2026/12/31/091412/ai-bisa-bantu-analisis-saham-investor-tetap-perlu-waspadai-sinyal-beli-dan-jual",
-      "title": "AI Bisa Bantu Analisis Saham, Investor Tetap Perlu Waspadai Sinyal Beli dan Jual",
-      "summary": "Bisnis| 09:14 WIB",
-      "content_text": "Bisnis| 09:14 WIB",
-      "date_published": "2026-12-31T00:00:00Z"
-    },
-    {
-      "id": "https://www.suara.com/bisnis/2026/12/31/090803/jadwal-review-indeks-msci-2027-mei-jadi-penentu-status-ihsg",
-      "url": "https://www.suara.com/bisnis/2026/12/31/090803/jadwal-review-indeks-msci-2027-mei-jadi-penentu-status-ihsg",
-      "title": "Jadwal Review Indeks MSCI 2027, Mei Jadi Penentu Status IHSG",
-      "summary": "Bisnis| 09:08 WIB",
-      "content_text": "Bisnis| 09:08 WIB",
-      "date_published": "2026-12-31T00:00:00Z"
-    },
-    {
-      "id": "https://www.suara.com/bisnis/2026/12/31/090117/ketinggalan-krl-terakhir-saat-tahun-baru-penumpang-bisa-menginap-di-stasiun",
-      "url": "https://www.suara.com/bisnis/2026/12/31/090117/ketinggalan-krl-terakhir-saat-tahun-baru-penumpang-bisa-menginap-di-stasiun",
-      "title": "Ketinggalan KRL Terakhir Saat Tahun Baru, Penumpang Bisa Menginap di Stasiun?",
-      "summary": "Bisnis| 09:01 WIB",
-      "content_text": "Bisnis| 09:01 WIB",
-      "date_published": "2026-12-31T00:00:00Z"
-    },
-    {
-      "id": "https://www.suara.com/yoursay/2026/12/31/090000/happiness-is-homemade-saat-rumah-jadi-pilihan-terbaik-menyambut-tahun-baru",
-      "url": "https://www.suara.com/yoursay/2026/12/31/090000/happiness-is-homemade-saat-rumah-jadi-pilihan-terbaik-menyambut-tahun-baru",
-      "title": "Happiness is Homemade: Saat Rumah Jadi Pilihan Terbaik Menyambut Tahun Baru",
-      "summary": "Your Say| 09:00 WIB",
-      "content_text": "Your Say| 09:00 WIB",
-      "date_published": "2026-12-31T00:00:00Z"
-    },
-    {
-      "id": "https://www.suara.com/bisnis/2026/12/31/085310/btpn-mau-delisting-ojk-buka-suara",
-      "url": "https://www.suara.com/bisnis/2026/12/31/085310/btpn-mau-delisting-ojk-buka-suara",
-      "title": "BTPN Mau Delisting, OJK Buka Suara",
-      "summary": "Bisnis| 08:53 WIB",
-      "content_text": "Bisnis| 08:53 WIB",
-      "date_published": "2026-12-31T00:00:00Z"
-    },
-    {
-      "id": "https://www.suara.com/bisnis/2026/12/31/084853/gelontorkan-dana-rp1664-triliun-prajogo-pangestu-beli-saham-tpia",
-      "url": "https://www.suara.com/bisnis/2026/12/31/084853/gelontorkan-dana-rp1664-triliun-prajogo-pangestu-beli-saham-tpia",
-      "title": "Gelontorkan Dana Rp16,64 Triliun, Prajogo Pangestu Beli Saham TPIA",
-      "summary": "Bisnis| 08:48 WIB",
-      "content_text": "Bisnis| 08:48 WIB",
-      "date_published": "2026-12-31T00:00:00Z"
-    },
-    {
-      "id": "https://www.suara.com/news/2026/12/31/083529/modif-tangki-hingga-rusak-segel-modus-licik-penimbun-10-ribu-liter-bbm-di-inhu-dibongkar-polisi",
-      "url": "https://www.suara.com/news/2026/12/31/083529/modif-tangki-hingga-rusak-segel-modus-licik-penimbun-10-ribu-liter-bbm-di-inhu-dibongkar-polisi",
-      "title": "Modif Tangki hingga Rusak Segel! Modus Licik Penimbun 10 Ribu Liter BBM di Inhu Dibongkar Polisi",
-      "summary": "News| 08:35 WIB",
-      "content_text": "News| 08:35 WIB",
-      "date_published": "2026-12-31T00:00:00Z"
-    },
-    {
-      "id": "https://www.suara.com/bisnis/2026/12/31/083144/ojk-siapkan-kejutan-untuk-investor-ada-apa-di-balik-penutupan-bursa-2026",
-      "url": "https://www.suara.com/bisnis/2026/12/31/083144/ojk-siapkan-kejutan-untuk-investor-ada-apa-di-balik-penutupan-bursa-2026",
-      "title": "OJK Siapkan Kejutan untuk Investor, Ada Apa di Balik Penutupan Bursa 2026?",
-      "summary": "Bisnis| 08:31 WIB",
-      "content_text": "Bisnis| 08:31 WIB",
-      "date_published": "2026-12-31T00:00:00Z"
-    },
-    {
-      "id": "https://www.suara.com/yoursay/2026/12/31/083000/ayah-aku-mau-cerita-antara-keluarga-kebenaran-dan-keadilan",
-      "url": "https://www.suara.com/yoursay/2026/12/31/083000/ayah-aku-mau-cerita-antara-keluarga-kebenaran-dan-keadilan",
-      "title": "Ayah, Aku Mau Cerita: Antara Keluarga, Kebenaran, dan Keadilan",
-      "summary": "Your Say| 08:30 WIB",
-      "content_text": "Your Say| 08:30 WIB",
-      "date_published": "2026-12-31T00:00:00Z"
-    },
-    {
-      "id": "https://www.suara.com/lifestyle/2026/12/31/081049/perbedaan-lip-cream-matte-vs-lip-mousse-vs-lip-tint-mana-yang-paling-nyaman-dipakai",
-      "url": "https://www.suara.com/lifestyle/2026/12/31/081049/perbedaan-lip-cream-matte-vs-lip-mousse-vs-lip-tint-mana-yang-paling-nyaman-dipakai",
-      "title": "Perbedaan Lip Cream Matte vs Lip Mousse vs Lip Tint, Mana yang Paling Nyaman Dipakai?",
-      "summary": "Lifestyle| 08:10 WIB",
-      "content_text": "Lifestyle| 08:10 WIB",
-      "date_published": "2026-12-31T00:00:00Z"
-    },
-    {
-      "id": "https://www.suara.com/yoursay/2026/12/31/080000/review-jumanji-open-world-penutup-trilogi-yang-kocak-dan-penuh-nostalgia",
-      "url": "https://www.suara.com/yoursay/2026/12/31/080000/review-jumanji-open-world-penutup-trilogi-yang-kocak-dan-penuh-nostalgia",
-      "title": "Review Jumanji: Open World, Penutup Trilogi yang Kocak dan Penuh Nostalgia!",
-      "summary": "Your Say| 08:00 WIB",
-      "content_text": "Your Say| 08:00 WIB",
-      "date_published": "2026-12-31T00:00:00Z"
-    },
-    {
-      "id": "https://jateng.suara.com/read/2026/12/30/221324/makanan-viral-tak-sekadar-tren-ayam-gulung-ini-bidik-pasar-malaysia-dan-perluas-bisnis-di-semarang",
-      "url": "https://jateng.suara.com/read/2026/12/30/221324/makanan-viral-tak-sekadar-tren-ayam-gulung-ini-bidik-pasar-malaysia-dan-perluas-bisnis-di-semarang",
-      "title": "Makanan Viral Tak Sekadar Tren, Ayam Gulung Ini Bidik Pasar Malaysia dan Perluas Bisnis di Semarang",
-      "summary": "Jawa Tengah| 22:13 WIB",
-      "content_text": "Jawa Tengah| 22:13 WIB",
-      "date_published": "2026-12-30T00:00:00Z"
-    },
-    {
-      "id": "https://sumsel.suara.com/read/2026/12/30/220249/kartel-ledi-pali-memanas-propam-periksa-polisi-dan-telusuri-asal-usul-harta-personel",
-      "url": "https://sumsel.suara.com/read/2026/12/30/220249/kartel-ledi-pali-memanas-propam-periksa-polisi-dan-telusuri-asal-usul-harta-personel",
-      "title": "Kartel Ledi PALI Memanas, Propam Periksa Polisi dan Telusuri Asal-usul Harta Personel",
-      "summary": "Sumsel| 22:02 WIB",
-      "content_text": "Sumsel| 22:02 WIB",
-      "date_published": "2026-12-30T00:00:00Z"
     }
   ]
 }
