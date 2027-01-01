@@ -5,7 +5,7 @@
     <link>https://www.tagar.id</link>
     <description>Situs berita online Indonesia Tagar News, sajikan kabar terkini dari Jakarta dan daerah, beragam rubrik dan cerita menarik.</description>
     <language>id</language>
-    <lastBuildDate>Fri, 01 Jan 2027 03:47:43 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:05:13 GMT</lastBuildDate>
     <pubDate>Fri, 01 Jan 2027 03:44:00 GMT</pubDate>
     <ttl>30</ttl>
     <generator>SietekMalut RSS Feed Generator</generator>
@@ -59,6 +59,16 @@
       <dc:creator>Mila Yefriza</dc:creator>
       <category>Travel</category>
       <enclosure url="https://www.tagar.id/uploads/2027/01/01/1798770995029-warm-modern-hotel-bedroom-edited.jpg" type="image/jpeg" length="0"/>
+    </item>
+    <item>
+      <title>Pielmoist Dorong Kesadaran Orang Tua Terhadap Pentingnya Perawatan Kulit Buah Hati Sejak Dini</title>
+      <link>https://www.tagar.id/pielmoist-dorong-kesadaran-orang-tua-terhadap-pentingnya-perawatan-kulit-buah-hati-sejak-dini</link>
+      <guid isPermaLink="false">https://www.tagar.id/pielmoist-dorong-kesadaran-orang-tua-terhadap-pentingnya-perawatan-kulit-buah-hati-sejak-dini</guid>
+      <pubDate>Fri, 01 Jan 2027 01:23:00 GMT</pubDate>
+      <description>Merawat kulit bayi dan anak- anak menjadi salah satu hal yang perlu diperhatikan setiap orang tua. Karena kulit mereka lebih tipis dan sensitif dibanding kulit orang dewasa, mereka lebih rentan terhadap iritasi, infeksi, dan polusi.</description>
+      <dc:creator>Mila Yefriza</dc:creator>
+      <category>Sehat</category>
+      <enclosure url="https://www.tagar.id/uploads/2027/01/01/1798771387164-whatsapp-image-2027-01-01-at-07-42-edited.jpg" type="image/jpeg" length="0"/>
     </item>
     <item>
       <title>Meja Dapur Bebas Noda dan Tahan Lama: Begini Caranya!</title>
@@ -299,16 +309,6 @@
       <dc:creator>Syaiful W Harahap</dc:creator>
       <category>Bola</category>
       <enclosure url="https://www.tagar.id/uploads/2026/12/28/1798416448027-pedro-cetak-hat-trick-edited.jpg" type="image/jpeg" length="0"/>
-    </item>
-    <item>
-      <title>Arsenal Dipaksa Crystal Palace Main Imbang di Liga Premier Inggris 2026/2027</title>
-      <link>https://www.tagar.id/arsenal-dipaksa-crystal-palace-main-imbang-di-liga-premier-inggris-2026-2027</link>
-      <guid isPermaLink="false">https://www.tagar.id/arsenal-dipaksa-crystal-palace-main-imbang-di-liga-premier-inggris-2026-2027</guid>
-      <pubDate>Sun, 27 Dec 2026 23:50:00 GMT</pubDate>
-      <description>Selama lebih dari 70 menit, Arsenal dibuat frustrasi oleh penampilan impresif tuan rumah</description>
-      <dc:creator>Syaiful W Harahap</dc:creator>
-      <category>Bola</category>
-      <enclosure url="https://www.tagar.id/uploads/2026/12/28/1798415410967-disasi-edited.jpg" type="image/jpeg" length="0"/>
     </item>
   </channel>
 </rss>
